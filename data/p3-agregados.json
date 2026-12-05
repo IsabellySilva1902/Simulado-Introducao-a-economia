@@ -25,27 +25,40 @@
    "c": 0,
    "p": "PIB = bens e serviços FINAIS, produzidos DENTRO do país, num PERÍODO.",
    "ficha": {
-    "titulo": "O que é o PIB",
+    "titulo": "Contabilidade Social — definição do PIB",
     "topicos": [
      {
-      "rotulo": "Finais",
-      "texto": "Só bens e serviços **finais** (sem intermediários)."
+      "rotulo": "O que entra na conta",
+      "texto": "O **PIB** é o valor monetário de todos os **bens e serviços finais** produzidos na economia, medidos em dinheiro para que coisas diferentes possam ser somadas."
      },
      {
-      "rotulo": "Interno",
-      "texto": "Produzidos **dentro do território**."
+      "rotulo": "Critério geográfico (Interno)",
+      "texto": "Considera tudo o que foi produzido **dentro do território do país**, não importando se a empresa é nacional ou estrangeira."
      },
      {
-      "rotulo": "Período",
-      "texto": "É um **fluxo** (por ano, trimestre)."
+      "rotulo": "Conceito de fluxo",
+      "texto": "Mede a produção realizada **em um período determinado** (como um trimestre ou um ano), não o estoque acumulado de riqueza de anos anteriores."
+     },
+     {
+      "rotulo": "Três óticas equivalentes",
+      "texto": "O PIB pode ser calculado pela **ótica da produção** (valor adicionado), da **renda** (remuneração dos fatores) ou do **dispêndio** (gastos finais), chegando ao mesmo resultado."
      }
     ],
     "distratores": [
      {
-      "frase": "O PIB soma bens finais e intermediários",
-      "porque": "somar intermediários gera **dupla contagem**."
+      "frase": "O PIB mede a soma das quantidades físicas de bens produzidos no país, sem usar valores monetários.",
+      "porque": "Não é possível somar carros, cortes de cabelo e sacas de soja em unidades físicas; o PIB usa o valor monetário a preços de mercado."
+     },
+     {
+      "frase": "O PIB inclui apenas a produção de empresas brasileiras, excluindo multinacionais instaladas no país.",
+      "porque": "O critério do Produto Interno é territorial: tudo o que é produzido dentro das fronteiras entra no PIB, independentemente da nacionalidade do capital."
+     },
+     {
+      "frase": "O PIB contabiliza bens usados e transações financeiras, como a compra e venda de ações na bolsa.",
+      "porque": "Bens usados já foram contados no período em que foram produzidos, e ações representam apenas troca de papéis financeiros, sem produção nova."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9; Prova antiga (Questão 1 — definição e óticas do PIB) · gerada pelo NotebookLM"
    }
   },
   {
@@ -69,23 +82,36 @@
    "c": 0,
    "p": "Bem final já inclui o valor dos insumos → somar insumos = dupla contagem.",
    "ficha": {
-    "titulo": "Dupla contagem",
+    "titulo": "Contabilidade Social — bens finais e dupla contagem",
     "topicos": [
      {
-      "rotulo": "Problema",
-      "texto": "O valor do insumo já está **dentro** do preço do bem final."
+      "rotulo": "Bens finais vs. insumos",
+      "texto": "**Bens intermediários (insumos)** são usados como matéria-prima para fabricar outros produtos, enquanto **bens finais** chegam ao consumidor ou ao uso definitivo."
      },
      {
-      "rotulo": "Solução",
-      "texto": "Somar só **bens finais** ou somar os **valores adicionados**."
+      "rotulo": "Problema da dupla contagem",
+      "texto": "O preço do bem final já embute o valor de todos os insumos usados na sua fabricação; somar o insumo separado e depois o bem final contaria o mesmo valor **duas vezes**."
+     },
+     {
+      "rotulo": "Contas Nacionais vs. Matriz Insumo-Produto",
+      "texto": "O Sistema de Contas Nacionais registra apenas **bens e serviços finais** (ou a soma dos valores adicionados); quem registra as transações intermediárias é a **matriz insumo-produto**."
      }
     ],
     "distratores": [
      {
-      "frase": "Intermediários ficam fora porque não têm preço",
-      "porque": "têm preço; ficam fora para evitar **dupla contagem**."
+      "frase": "Bens intermediários ficam fora do PIB porque não têm valor econômico relevante.",
+      "porque": "Eles têm valor, mas esse valor já está integralmente incorporado no preço do bem final."
+     },
+     {
+      "frase": "Para calcular o PIB pela produção, somam-se todas as vendas brutas de todas as empresas da cadeia.",
+      "porque": "Somar o faturamento bruto de cada etapa gera dupla contagem; ou se soma só o bem final, ou se soma apenas o valor adicionado em cada etapa."
+     },
+     {
+      "frase": "O Sistema de Contas Nacionais inclui as compras intermediárias entre empresas para mostrar toda a cadeia produtiva.",
+      "porque": "Essa é a função da matriz insumo-produto; as Contas Nacionais excluem as compras intermediárias para evitar dupla contagem."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social, Questão 14 e Questão Adicional 1) · gerada pelo NotebookLM"
    }
   },
   {
@@ -133,27 +159,40 @@
    "c": 0,
    "p": "Valor adicionado = venda - compra de insumos. PIB = soma dos valores adicionados = bem final.",
    "ficha": {
-    "titulo": "Valor adicionado",
+    "titulo": "PIB e Valor Adicionado — cálculo na cadeia produtiva",
     "topicos": [
      {
-      "rotulo": "Fórmula",
-      "texto": "**VA = venda - insumos comprados**."
+      "rotulo": "O que o PIB mede",
+      "texto": "O **Produto Interno Bruto (PIB)** contabiliza apenas **bens e serviços finais**, evitando que insumos usados no meio do caminho sejam somados mais de uma vez."
      },
      {
-      "rotulo": "Cadeia",
-      "texto": "100 + **60** + 90 = **250** = preço do pão."
+      "rotulo": "Como evitar a dupla contagem",
+      "texto": "Para não ocorrer **dupla contagem**, excluem-se as compras intermediárias e soma-se apenas o **valor adicionado** em cada etapa da produção."
      },
      {
-      "rotulo": "Erro comum",
-      "texto": "Somar as vendas (510) é **dupla contagem**."
+      "rotulo": "Fórmula do valor adicionado",
+      "texto": "Em qualquer etapa, o **valor adicionado** é a diferença entre o **valor da venda** e o **gasto com insumos** comprados de outras empresas: na farinha, por exemplo, vende-se por 160 após comprar 100 de trigo, gerando **60**."
+     },
+     {
+      "rotulo": "Dois caminhos, mesmo resultado",
+      "texto": "Somar o **valor adicionado** de todas as etapas (100 + 60 + 90 = 250) dá exatamente o mesmo valor do **bem final** vendido ao consumidor (250)."
      }
     ],
     "distratores": [
      {
-      "frase": "O PIB é a soma de todas as vendas",
-      "porque": "isso conta o trigo **três vezes**."
+      "frase": "Para achar a contribuição total ao PIB, basta somar o faturamento de todas as etapas da cadeia produtiva.",
+      "porque": "Isso gera dupla contagem, pois o valor do trigo e da farinha já está embutido no preço do pão final."
+     },
+     {
+      "frase": "O valor adicionado de uma empresa intermediária é igual ao total que ela recebe pelas suas vendas.",
+      "porque": "Do valor vendido é preciso descontar o custo dos insumos comprados da etapa anterior."
+     },
+     {
+      "frase": "Bens intermediários entram integralmente no cálculo do PIB, assim como os bens finais.",
+      "porque": "O sistema de contas nacionais inclui apenas bens e serviços finais; insumos intermediários aparecem na matriz insumo-produto."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
    }
   },
   {
@@ -177,27 +216,36 @@
    "c": 0,
    "p": "VA = venda - insumo. Some os VAs ou pegue o preço do bem final.",
    "ficha": {
-    "titulo": "VA da camisa",
+    "titulo": "Contabilidade Social — valor adicionado na cadeia produtiva",
     "topicos": [
      {
-      "rotulo": "Algodão",
-      "texto": "VA = **40**."
+      "rotulo": "Ótica da produção",
+      "texto": "Calcula o PIB somando o **valor adicionado (VA)** em cada etapa produtiva, garantindo que os insumos não sejam contados mais de uma vez."
      },
      {
-      "rotulo": "Tecelagem",
-      "texto": "100 - 40 = **60**."
+      "rotulo": "Fórmula do Valor Adicionado",
+      "texto": "Em qualquer empresa da cadeia, **VA = Valor das Vendas − Valor dos Insumos Intermediários** comprados de outras empresas."
      },
      {
-      "rotulo": "Confecção",
-      "texto": "180 - 100 = **80**. Total = **180**."
+      "rotulo": "Equivalência na cadeia",
+      "texto": "A **soma dos valores adicionados** de todas as etapas (matéria-prima + indústria + comércio) é sempre **igual ao preço do bem final** vendido ao consumidor."
      }
     ],
     "distratores": [
      {
-      "frase": "VA da confecção = 180",
-      "porque": "180 é a **venda**; desconte o tecido (100)."
+      "frase": "O valor adicionado de uma empresa é igual ao preço total pelo qual ela vende seu produto.",
+      "porque": "Esse é o valor bruto da produção; para achar o valor adicionado, é obrigatório descontar o que ela gastou comprando insumos de etapas anteriores."
+     },
+     {
+      "frase": "A contribuição total da cadeia para o PIB é a soma dos valores de venda de todas as etapas.",
+      "porque": "Somar todas as vendas gera dupla contagem; a contribuição ao PIB é só a soma dos valores adicionados (que equivale ao preço final)."
+     },
+     {
+      "frase": "Na soma dos valores adicionados, há dupla contagem se juntarmos o valor adicionado da fabricante de peças com o da montadora.",
+      "porque": "Não há dupla contagem justamente porque o valor adicionado já excluiu as compras intermediárias de peças."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social, Questão Adicional 1); Prova antiga (Questão 1 — Ótica da Produção) · gerada pelo NotebookLM"
    }
   },
   {
@@ -221,27 +269,46 @@
    "c": 0,
    "p": "Despesa agregada = C + I + G + (X - M).",
    "ficha": {
-    "titulo": "Ótica da despesa",
+    "titulo": "PIB pela ótica da despesa — Componentes do dispêndio agregado",
     "topicos": [
      {
-      "rotulo": "Fórmula",
-      "texto": "**PIB = C + I + G + (X - M)**."
+      "rotulo": "Ótica do dispêndio",
+      "texto": "Mede o PIB somando todos os gastos efetuados na economia com **bens e serviços finais** durante o período."
      },
      {
-      "rotulo": "Conta",
-      "texto": "500 + 150 + 200 + 20 = **870**."
+      "rotulo": "Equação da despesa",
+      "texto": "A fórmula geral é **PIB = C + I + G + (X − M)**, reunindo os gastos de famílias, empresas, governo e setor externo.",
+      "sub": [
+       {
+        "rotulo": "Famílias (C) e Empresas (I)",
+        "texto": "**C** representa o consumo das famílias e **I** reúne a formação bruta de capital fixo e a variação de estoques das empresas."
+       },
+       {
+        "rotulo": "Governo (G) e Setor Externo (X − M)",
+        "texto": "**G** mede os gastos públicos com bens e serviços, e **(X − M)** soma as exportações e desconta as importações."
+       }
+      ]
      },
      {
-      "rotulo": "Importações",
-      "texto": "Entram com sinal **negativo**."
+      "rotulo": "Equivalência das óticas",
+      "texto": "As três óticas de cálculo (**produção**, **renda** e **despesa**) medem o mesmo fluxo econômico e levam exatamente ao mesmo valor de PIB."
      }
     ],
     "distratores": [
      {
-      "frase": "Importações somam no PIB",
-      "porque": "foram produzidas **fora**; subtraem."
+      "frase": "Pela ótica da despesa, somam-se consumo, investimento, gastos do governo, exportações e importações.",
+      "porque": "As importações (M) devem ser subtraídas, e não somadas, pois correspondem a bens produzidos fora do país."
+     },
+     {
+      "frase": "A compra de ações na bolsa entra no componente Investimento (I) do PIB.",
+      "porque": "Na contabilidade social, investimento significa formação de capital físico e estoques, não aplicação financeira."
+     },
+     {
+      "frase": "As óticas da produção, da renda e da despesa geram valores diferentes para o PIB.",
+      "porque": "As três óticas são formas equivalentes de mensurar a mesma produção e resultam no mesmo PIB."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social) e Cap. 10 (Mercado de Bens e Serviços); Prova antiga (Questão 1) · gerada pelo NotebookLM"
    }
   },
   {
@@ -265,23 +332,54 @@
    "c": 0,
    "p": "Renda agregada = soma de todas as remunerações dos fatores.",
    "ficha": {
-    "titulo": "Ótica da renda",
+    "titulo": "Contabilidade Social — PIB pela ótica da renda (cálculo)",
     "topicos": [
      {
-      "rotulo": "Fórmula",
-      "texto": "**Salários + juros + aluguéis + lucros**."
+      "rotulo": "Ótica da renda",
+      "texto": "Mede tudo o que foi produzido na economia somando as **remunerações pagas às famílias** que são donas dos fatores de produção."
      },
      {
-      "rotulo": "Conta",
-      "texto": "400 + 60 + 40 + 150 = **650**."
+      "rotulo": "Os quatro componentes",
+      "texto": "A **renda agregada** reúne os pagamentos de cada fator produtivo:",
+      "sub": [
+       {
+        "rotulo": "Salários",
+        "texto": "Remuneração do fator **trabalho**."
+       },
+       {
+        "rotulo": "Juros",
+        "texto": "Remuneração do fator **capital**."
+       },
+       {
+        "rotulo": "Aluguéis",
+        "texto": "Remuneração do fator **terra** (recursos naturais e imóveis)."
+       },
+       {
+        "rotulo": "Lucros",
+        "texto": "Remuneração da **capacidade empresarial** (inclui dividendos)."
+       }
+      ]
+     },
+     {
+      "rotulo": "Economia simples",
+      "texto": "Quando não há governo nem transações com o exterior, não existem impostos indiretos, subsídios nem renda enviada ao exterior, então a **renda agregada iguala exatamente o PIB**."
      }
     ],
     "distratores": [
      {
-      "frase": "Lucro não entra na renda",
-      "porque": "lucro é a remuneração da **capacidade empresarial**."
+      "frase": "Na ótica da renda, somam-se apenas os salários e os juros, deixando os lucros de fora.",
+      "porque": "Os lucros também são remuneração de um fator de produção (o capital/empresariado) e precisam entrar na conta para fechar a igualdade com o produto."
+     },
+     {
+      "frase": "É preciso subtrair os aluguéis e os juros porque são despesas das empresas.",
+      "porque": "O que é custo para a empresa é renda para a família dona do fator; na contabilidade social, todas essas remunerações são somadas."
+     },
+     {
+      "frase": "Em uma economia sem governo e sem setor externo, a renda agregada é menor que o PIB.",
+      "porque": "Sem governo e sem exterior, PIB a preços de mercado, PIB a custo de fatores e Renda Nacional Bruta têm exatamente o mesmo valor."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 1 (Fluxo Circular) e Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
    }
   },
   {
@@ -305,31 +403,50 @@
    "c": 0,
    "p": "DA = C + I + G + X - M.",
    "ficha": {
-    "titulo": "Despesa agregada",
+    "titulo": "Despesa Agregada — componentes da economia aberta com governo",
     "topicos": [
      {
-      "rotulo": "C",
-      "texto": "**Consumo** das famílias."
+      "rotulo": "Fórmula completa",
+      "texto": "Em uma **economia aberta e com governo**, a **Despesa Agregada (DA)** reúne os gastos de quatro setores: **DA = C + I + G + X - M**."
      },
      {
-      "rotulo": "I",
-      "texto": "**Investimento** das empresas."
+      "rotulo": "Gastos internos",
+      "texto": "Reúne os dispêndios realizados dentro do país por famílias, empresas e setor público.",
+      "sub": [
+       {
+        "rotulo": "Consumo (C)",
+        "texto": "Despesas das **famílias** com bens e serviços finais."
+       },
+       {
+        "rotulo": "Investimento (I)",
+        "texto": "Gastos das **empresas** em bens de capital e variação de estoques (não inclui compra de ações)."
+       },
+       {
+        "rotulo": "Gastos do governo (G)",
+        "texto": "Compras governamentais de bens e serviços, excluindo **transferências** (como aposentadorias) e **subsídios**."
+       }
+      ]
      },
      {
-      "rotulo": "G",
-      "texto": "**Gastos** do governo com bens e serviços."
-     },
-     {
-      "rotulo": "X - M",
-      "texto": "Exportações **menos** importações."
+      "rotulo": "Setor externo (X - M)",
+      "texto": "As **exportações (X)** somam porque são demanda externa por produtos nacionais, enquanto as **importações (M)** são subtraídas por serem gastos com produção estrangeira."
      }
     ],
     "distratores": [
      {
-      "frase": "Transferências entram em G",
-      "porque": "transferência **não** é compra de bem ou serviço."
+      "frase": "Incluir a poupança (S) ou os impostos (T) diretamente na soma da despesa agregada.",
+      "porque": "**Poupança** e **impostos** são **vazamentos** do fluxo de renda, e não componentes de gasto da **Despesa Agregada**."
+     },
+     {
+      "frase": "Somar as importações (M) junto com as exportações (X) na fórmula da DA.",
+      "porque": "As **importações** não geram produção interna; elas já estão embutidas em **C**, **I** ou **G** e precisam ser **subtraídas**."
+     },
+     {
+      "frase": "Considerar apenas C + I + G para uma economia aberta.",
+      "porque": "**C + I + G** vale apenas para uma **economia fechada**; havendo comércio exterior, é obrigatório incluir **(X - M)**."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos — Cap. 10 (Mercado de Bens e Serviços) · gerada pelo NotebookLM"
    }
   },
   {
@@ -350,27 +467,40 @@
    ],
    "p": "Produto ≡ Renda ≡ Despesa.",
    "ficha": {
-    "titulo": "Três óticas, um valor",
+    "titulo": "Cálculo do PIB — equivalência das três óticas",
     "topicos": [
      {
-      "rotulo": "Produto",
-      "texto": "Soma dos **valores adicionados**."
+      "rotulo": "Identidade básica",
+      "texto": "O PIB pode ser medido por três caminhos diferentes que sempre chegam exatamente ao mesmo valor: **Produto ≡ Renda ≡ Despesa**. Como tudo o que é produzido gera uma renda equivalente e é comprado ou estocado por alguém, as três óticas são apenas ângulos distintos do mesmo fluxo."
      },
      {
-      "rotulo": "Renda",
-      "texto": "**Salários + juros + aluguéis + lucros**."
+      "rotulo": "Ótica do Produto",
+      "texto": "Soma os **valores adicionados** por todos os setores da economia, ou seja, o valor bruto da produção descontadas as compras intermediárias, evitando a dupla contagem."
      },
      {
-      "rotulo": "Despesa",
-      "texto": "**C + I + G + X - M**."
+      "rotulo": "Ótica da Renda",
+      "texto": "Soma todas as **remunerações dos fatores de produção** geradas no processo produtivo: **salários** (trabalho), **juros** (capital), **aluguéis** (terra e imóveis) e **lucros** (capacidade empresarial)."
+     },
+     {
+      "rotulo": "Ótica da Despesa",
+      "texto": "Soma os gastos com bens e serviços finais na economia, expressa pela equação **C + I + G + (X - M)** (Consumo das famílias, Investimento, Gastos do governo e exportações líquidas)."
      }
     ],
     "distratores": [
      {
-      "frase": "Cada ótica dá um PIB diferente",
-      "porque": "por definição, são **iguais**."
+      "frase": "As três óticas do PIB dão resultados diferentes, sendo necessário escolher a mais precisa para cada país.",
+      "porque": "As três óticas são contabilmente idênticas e resultam no mesmo valor final; a escolha de qual calcular primeiro depende apenas da disponibilidade de dados."
+     },
+     {
+      "frase": "Pela ótica do produto, soma-se o faturamento total de todas as empresas da economia.",
+      "porque": "Somar o faturamento total geraria dupla contagem de matérias-primas; pela ótica do produto, somam-se apenas os valores adicionados."
+     },
+     {
+      "frase": "Pela ótica da renda, contabilizam-se apenas os salários pagos aos trabalhadores.",
+      "porque": "Além dos salários, a ótica da renda inclui juros, aluguéis e lucros, que remuneram todos os fatores de produção."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social) e Cap. 1 (Fluxo Circular); Prova antiga (questão 1 sobre as óticas do PIB) · gerada pelo NotebookLM"
    }
   },
   {
@@ -394,27 +524,50 @@
    "c": 0,
    "p": "Produto, renda e despesa (dispêndio).",
    "ficha": {
-    "titulo": "As 3 óticas do PIB",
+    "titulo": "PIB — definição e nomenclatura das três óticas",
     "topicos": [
      {
-      "rotulo": "Produto",
-      "texto": "Quanto se **produziu** (valor adicionado)."
+      "rotulo": "O que o PIB mede",
+      "texto": "Representa o **valor monetário de todos os bens e serviços finais** produzidos dentro do território de um país em determinado período."
      },
      {
-      "rotulo": "Renda",
-      "texto": "Quanto se **pagou** aos fatores."
+      "rotulo": "As três óticas oficiais",
+      "texto": "A Contabilidade Social organiza o cálculo do PIB em três perspectivas que não se confundem nem se repetem:",
+      "sub": [
+       {
+        "rotulo": "Ótica da produção (ou do produto)",
+        "texto": "Olha para o lado de quem **produz**, medindo o valor adicionado pelos setores produtivos."
+       },
+       {
+        "rotulo": "Ótica da renda",
+        "texto": "Olha para quem **recebe** os rendimentos gerados na produção (salários, juros, aluguéis e lucros)."
+       },
+       {
+        "rotulo": "Ótica do dispêndio (ou da despesa)",
+        "texto": "Olha para quem **gasta** na compra dos bens e serviços finais produzidos."
+       }
+      ]
      },
      {
-      "rotulo": "Despesa",
-      "texto": "Quanto se **gastou** em bens finais."
+      "rotulo": "Sinônimos em prova",
+      "texto": "Nas questões da disciplina, **ótica da despesa** aparece frequentemente com o nome de **ótica do dispêndio**, e **ótica do produto** como **ótica da produção**."
      }
     ],
     "distratores": [
      {
-      "frase": "Uma das óticas é a do lucro",
-      "porque": "o lucro é **parte** da ótica da renda."
+      "frase": "As três óticas de cálculo do PIB são a ótica da produção, a ótica do lucro e a ótica do consumo.",
+      "porque": "Lucro é apenas uma parcela da ótica da renda, e consumo é apenas um dos componentes da ótica da despesa (dispêndio)."
+     },
+     {
+      "frase": "O PIB pode ser calculado pela ótica fiscal, ótica monetária e ótica cambial.",
+      "porque": "Esses termos se referem a instrumentos de política econômica, e não às óticas de cálculo da Contabilidade Social."
+     },
+     {
+      "frase": "A ótica do dispêndio é uma quarta abordagem, distinta da ótica da despesa.",
+      "porque": "Dispêndio e despesa são sinônimos na Contabilidade Social e designam a mesma ótica de gastos finais."
      }
-    ]
+    ],
+    "fonte": "Prova antiga (questão 1: ótica da produção, ótica da renda e ótica do dispêndio); Vasconcellos, Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
    }
   },
   {
@@ -435,23 +588,40 @@
    ],
    "p": "Entra só o que foi PRODUZIDO no período. Usados e transferências ficam fora.",
    "ficha": {
-    "titulo": "Entra ou não no PIB",
+    "titulo": "PIB — O que entra e o que fica de fora",
     "topicos": [
      {
-      "rotulo": "Entra",
-      "texto": "Bens e serviços **finais produzidos no período** (carro novo, consulta)."
+      "rotulo": "Regra do período",
+      "texto": "O PIB mede o valor monetário apenas do que foi **produzido no período** analisado; bens **usados** já entraram na conta do ano em que foram fabricados e não são contados de novo."
      },
      {
-      "rotulo": "Não entra",
-      "texto": "**Usados** (já contados), **transferências** (aposentadoria, bolsas), aplicações financeiras."
+      "rotulo": "Bens e serviços finais",
+      "texto": "Entram tanto **bens materiais** novos quanto **serviços** prestados no período, ficando de fora os insumos intermediários para evitar **dupla contagem**."
+     },
+     {
+      "rotulo": "Transferências do governo",
+      "texto": "Pagamentos sem contrapartida direta de produção ou serviço no período, como **aposentadorias e pensões**, são **transferências** e não alteram o Produto Nacional."
+     },
+     {
+      "rotulo": "Transações financeiras",
+      "texto": "Operações puramente financeiras, como compra de **ações** ou títulos, também ficam fora por não representarem criação de bens ou serviços novos."
      }
     ],
     "distratores": [
      {
-      "frase": "Aposentadoria entra em G",
-      "porque": "é **transferência**: ninguém produziu nada em troca."
+      "frase": "A revenda de um bem usado entra no PIB do ano em que foi revendido.",
+      "porque": "Bens usados já foram contabilizados no período de sua fabricação; incluí-los na revenda geraria dupla contagem."
+     },
+     {
+      "frase": "Aposentadorias pagas pelo governo entram no PIB como gasto público.",
+      "porque": "São transferências diretas de renda sem produção nova de bens ou serviços, por isso são excluídas do PIB."
+     },
+     {
+      "frase": "Apenas bens físicos entram no cálculo do PIB, ficando os serviços de fora.",
+      "porque": "O PIB soma o valor monetário de todos os bens e serviços finais produzidos na economia."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social); Prova antiga (Questão 1) · gerada pelo NotebookLM"
    }
   },
   {
@@ -475,23 +645,36 @@
    "c": 0,
    "p": "Transferência = pagamento sem contrapartida de produção (aposentadoria, bolsa).",
    "ficha": {
-    "titulo": "Gasto do governo x transferência",
+    "titulo": "Contabilidade Social — transferências do governo vs. gastos públicos",
     "topicos": [
      {
-      "rotulo": "Gasto (G)",
-      "texto": "Compra bens ou paga serviços: **entra** no PIB."
+      "rotulo": "Gastos públicos (G) que entram no PIB",
+      "texto": "Quando o governo compra bens ou presta serviços diretamente (como **manutenção de estradas**, **vacinação** ou **cursos de alfabetização**), há produção real e o valor **entra no PIB**."
      },
      {
-      "rotulo": "Transferência",
-      "texto": "Paga **sem contrapartida** de produção: aposentadoria, bolsa-auxílio. **Não** entra."
+      "rotulo": "Transferências (Tr) que ficam fora",
+      "texto": "**Transferências diretas** (como **aposentadorias**, **pensões** e **bolsas de estudo**) são pagamentos sem contrapartida de produção de bens ou serviços no período."
+     },
+     {
+      "rotulo": "Por que são excluídas",
+      "texto": "Embora apareçam nas contas do governo, as transferências apenas **redistribuem renda** existente e não alteram o Produto Nacional; só entram no PIB depois, se e quando as famílias gastarem esse dinheiro em consumo."
      }
     ],
     "distratores": [
      {
-      "frase": "Salário de professor público é transferência",
-      "porque": "paga um **serviço** prestado: é G."
+      "frase": "Todo gasto do governo entra no componente G do PIB, inclusive aposentadorias e pensões.",
+      "porque": "Apenas compras de bens e serviços entram no PIB; transferências sem contrapartida produtiva são excluídas."
+     },
+     {
+      "frase": "Cursos de alfabetização e campanhas de vacinação são transferências porque o cidadão não paga por eles.",
+      "porque": "São serviços públicos efetivamente produzidos pelo governo (com uso de trabalho e insumos), por isso integram o PIB e não são transferências."
+     },
+     {
+      "frase": "Os gastos de empresas estatais produtivas são contabilizados como gastos diretos do governo no PIB.",
+      "porque": "Na contabilidade social, empresas estatais pertencem ao setor produtivo (empresas), não à administração pública."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social, Questão 13 e Questão Adicional 2) · gerada pelo NotebookLM"
    }
   },
   {
@@ -515,27 +698,46 @@
    "c": 0,
    "p": "Intermediário = usado para produzir outro bem e consumido no processo.",
    "ficha": {
-    "titulo": "Intermediário x final",
+    "titulo": "PIB e bens intermediários — evitando a dupla contagem",
     "topicos": [
      {
-      "rotulo": "Intermediário",
-      "texto": "Insumo **consumido** na produção (farinha, tecido)."
+      "rotulo": "Bens finais vs. intermediários",
+      "texto": "O Sistema de Contas Nacionais computa **apenas bens e serviços finais**, excluindo as compras intermediárias da cadeia produtiva:",
+      "sub": [
+       {
+        "rotulo": "Bem intermediário",
+        "texto": "É o insumo ou matéria-prima **usado para produzir outro bem** e totalmente consumido ou transformado no processo produtivo."
+       },
+       {
+        "rotulo": "Bem final",
+        "texto": "É o produto adquirido pelo **consumidor final** ou destinado ao investimento, sem passar por nova transformação para revenda."
+       }
+      ]
      },
      {
-      "rotulo": "Final",
-      "texto": "Consumo (pão) ou **bem de capital** (forno)."
+      "rotulo": "Risco de dupla contagem",
+      "texto": "O valor da matéria-prima já está embutido no preço do produto final; somar os dois separadamente faria o mesmo valor ser contado duas vezes no PIB."
      },
      {
-      "rotulo": "Atenção",
-      "texto": "Máquina **não** é intermediário: é investimento."
+      "rotulo": "Contas Nacionais vs. Matriz",
+      "texto": "Diferentemente da **matriz insumo-produto**, que retrata toda a cadeia e inclui transações intermediárias, o cálculo do PIB nas Contas Nacionais considera somente o **valor adicionado** ou os **bens finais**."
      }
     ],
     "distratores": [
      {
-      "frase": "O forno da padaria é bem intermediário",
-      "porque": "não é gasto na produção: é **bem de capital** (investimento)."
+      "frase": "Toda compra feita por uma empresa entra diretamente no PIB como despesa de produção.",
+      "porque": "Compras de insumos e matérias-primas que serão transformados e revendidos são bens intermediários e ficam fora do cálculo direto do PIB."
+     },
+     {
+      "frase": "Um produto como farinha ou açúcar é sempre bem intermediário, quem quer que o compre.",
+      "porque": "A classificação depende do destino: se uma família compra para consumo próprio, é bem final; se uma empresa compra para fabricar outro produto, é bem intermediário."
+     },
+     {
+      "frase": "Para calcular o PIB, somam-se todas as transações intermediárias junto com as vendas finais.",
+      "porque": "Incluir transações intermediárias gera dupla contagem; quem registra as transações intermediárias é a matriz insumo-produto, não o PIB."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social — Questão 14 e Questões Adicionais 1) · gerada pelo NotebookLM"
    }
   },
   {
@@ -559,27 +761,46 @@
    "c": 0,
    "p": "Interno x Nacional = renda líquida enviada ao exterior (RLEE).",
    "ficha": {
-    "titulo": "Interno x Nacional",
+    "titulo": "PIB e PNB — Território nacional vs. renda dos residentes",
     "topicos": [
      {
-      "rotulo": "Interno",
-      "texto": "Produzido **dentro do território**."
+      "rotulo": "PIB vs. PNB",
+      "texto": "A diferença está no critério: o **PIB** olha para o **território** onde se produz, enquanto o **PNB** olha para a **residência/nacionalidade** de quem recebe a renda.",
+      "sub": [
+       {
+        "rotulo": "PIB (Interno)",
+        "texto": "Mede tudo o que foi produzido **dentro das fronteiras** do país, incluindo a produção de empresas estrangeiras instaladas aqui."
+       },
+       {
+        "rotulo": "PNB (Nacional)",
+        "texto": "Mede a renda que efetivamente pertence aos **residentes** do país, somando o que fatores nacionais produzem aqui e no exterior."
+       }
+      ]
      },
      {
-      "rotulo": "Nacional",
-      "texto": "Renda dos fatores dos **residentes**, onde quer que estejam."
+      "rotulo": "Renda Líquida Enviada ao Exterior (RLEE)",
+      "texto": "É a ponte entre os dois indicadores, calculada como a **renda enviada** ao exterior menos a **renda recebida** do exterior."
      },
      {
-      "rotulo": "Fórmula",
-      "texto": "**PNB = PIB - RLEE**."
+      "rotulo": "Relação entre eles",
+      "texto": "Vale a identidade **PIB = PNB + RLEE** (ou **PNB = PIB − RLEE**); se o país remete mais renda para fora do que recebe, o **PIB é maior que o PNB**."
      }
     ],
     "distratores": [
      {
-      "frase": "PIB e PNB diferem pelas exportações e importações",
-      "porque": "diferem pela **renda líquida de fatores externos**."
+      "frase": "A diferença entre PIB e PNB é o saldo entre exportações e importações.",
+      "porque": "Exportações e importações formam a balança comercial; o que separa PIB de PNB é a renda líquida de fatores externos (RLEE)."
+     },
+     {
+      "frase": "O PIB inclui a renda de empresas nacionais obtida no exterior e exclui empresas estrangeiras no país.",
+      "porque": "Isso define o PNB; o PIB contabiliza toda a produção realizada dentro do território nacional."
+     },
+     {
+      "frase": "Se o país envia mais renda ao exterior do que recebe, seu PNB supera o PIB.",
+      "porque": "Quando há remessa líquida positiva ao exterior, parte da renda gerada internamente pertence a não residentes, tornando o PIB maior que o PNB."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
    }
   },
   {
@@ -603,23 +824,36 @@
    "c": 0,
    "p": "RLEE = enviada - recebida. PNB = PIB - RLEE.",
    "ficha": {
-    "titulo": "Do PIB ao PNB",
+    "titulo": "Contabilidade Social — conversão do PIB em PNB",
     "topicos": [
      {
-      "rotulo": "RLEE",
-      "texto": "Enviada - recebida = 80 - 30 = **50**."
+      "rotulo": "Interno vs. Nacional",
+      "texto": "O **PIB (Interno)** mede o que foi produzido dentro das fronteiras do país, enquanto o **PNB (Nacional)** mede a renda que efetivamente pertence aos residentes do país."
      },
      {
-      "rotulo": "PNB",
-      "texto": "PIB - RLEE = **950**."
+      "rotulo": "RLEE (Renda Líquida Enviada ao Exterior)",
+      "texto": "Calcula-se fazendo **RLEE = Renda Enviada ao Exterior − Renda Recebida do Exterior** (lucros, juros, dividendos e royalties)."
+     },
+     {
+      "rotulo": "Fórmula de passagem",
+      "texto": "Como a renda enviada sai do país e a recebida entra, a conta fica **PNB = PIB − RLEE** (ou, olhando pelo lado oposto, **PIB = PNB + RLEE**)."
      }
     ],
     "distratores": [
      {
-      "frase": "PNB = PIB + RLEE",
-      "porque": "a renda **enviada** pertence a estrangeiros: subtrai."
+      "frase": "A RLEE é a diferença entre exportações e importações de mercadorias.",
+      "porque": "Exportações menos importações formam o saldo da Balança Comercial; a RLEE trata apenas de rendas de fatores (juros, lucros, royalties)."
+     },
+     {
+      "frase": "Para achar o PNB a partir do PIB, deve-se sempre somar a RLEE.",
+      "porque": "Se a RLEE for positiva (saiu mais renda do que entrou), essa renda pertence a estrangeiros e deve ser subtraída do PIB para chegar ao PNB."
+     },
+     {
+      "frase": "Para calcular a RLEE, soma-se a renda enviada com a renda recebida do exterior.",
+      "porque": "Trata-se de um saldo líquido: subtrai-se a renda que entrou da renda que saiu."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social, Questões 3, 7 e 9) · gerada pelo NotebookLM"
    }
   },
   {
@@ -643,23 +877,36 @@
    "c": 0,
    "p": "Envia mais do que recebe → RLEE > 0 → PIB > PNB.",
    "ficha": {
-    "titulo": "RLEE positiva",
+    "titulo": "Contabilidade Social — relação entre PIB e PNB em países remetentes de renda",
     "topicos": [
      {
-      "rotulo": "Brasil",
-      "texto": "Envia mais renda do que recebe: **RLEE > 0**."
+      "rotulo": "Sinal da RLEE",
+      "texto": "Quando um país remete ao exterior mais rendas de fatores (lucros, juros, royalties) do que recebe, a **RLEE é positiva** (**RE > RR**)."
      },
      {
-      "rotulo": "Resultado",
-      "texto": "**PIB > PNB**."
+      "rotulo": "Efeito sobre PIB e PNB",
+      "texto": "Pela identidade **PNB = PIB − RLEE**, se a RLEE é maior que zero, parte do que foi produzido aqui dentro vai remunerar capital estrangeiro, fazendo o **PIB ser maior que o PNB**."
+     },
+     {
+      "rotulo": "Caso típico brasileiro",
+      "texto": "Economias abertas que recebem muitos investimentos externos e empréstimos costumam ter **PIB > PNB** por causa da remessa líquida de lucros e juros para fora."
      }
     ],
     "distratores": [
      {
-      "frase": "Enviar renda é o mesmo que importar",
-      "porque": "renda de fatores ≠ compra de **mercadorias**."
+      "frase": "Se o país envia mais renda do que recebe, o PNB é maior que o PIB.",
+      "porque": "É o inverso: como parte da produção interna vai para o exterior, o que sobra para os nacionais (PNB) é menor que o produzido dentro do país (PIB)."
+     },
+     {
+      "frase": "Remessas de lucros e juros ao exterior não alteram a diferença entre PIB e PNB.",
+      "porque": "Essas remessas formam justamente a RLEE, que é o único termo que separa o produto interno do produto nacional."
+     },
+     {
+      "frase": "Se o país envia mais renda ao exterior do que recebe, suas exportações são necessariamente menores que as importações.",
+      "porque": "Movimento de renda de fatores (juros e lucros) é diferente do saldo comercial de bens; não se pode concluir nada sobre a balança comercial só pela RLEE."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social, Questões 3 e 7) · gerada pelo NotebookLM"
    }
   },
   {
@@ -683,23 +930,46 @@
    "c": 0,
    "p": "pm = cf + impostos indiretos - subsídios.",
    "ficha": {
-    "titulo": "pm x cf",
+    "titulo": "Contabilidade Social — preço de mercado vs. custo de fatores",
     "topicos": [
      {
-      "rotulo": "Preço de mercado",
-      "texto": "Inclui **impostos indiretos** e desconta **subsídios**."
+      "rotulo": "Diferença entre os dois conceitos",
+      "texto": "O produto a **preços de mercado (pm)** é o valor pago pelo consumidor na prateleira, enquanto o produto a **custo de fatores (cf)** é o valor que efetivamente remunera os fatores de produção."
      },
      {
-      "rotulo": "Custo de fatores",
-      "texto": "**PIBcf = PIBpm - Ti + Sub** = **900**."
+      "rotulo": "Papel do governo nos preços",
+      "texto": "Dois instrumentos separam o custo de produção do preço final:",
+      "sub": [
+       {
+        "rotulo": "Impostos indiretos (Ti)",
+        "texto": "Incidem sobre produção e vendas (como ICMS e IPI) e **aumentam** o preço de mercado em relação ao custo de fatores."
+       },
+       {
+        "rotulo": "Subsídios (Sub)",
+        "texto": "Transferências do governo às empresas que **reduzem** o preço de mercado abaixo do custo dos fatores."
+       }
+      ]
+     },
+     {
+      "rotulo": "Fórmula de conversão",
+      "texto": "Como **pm = cf + Ti − Sub**, para fazer o caminho inverso e achar o custo de fatores fazemos **PIBcf = PIBpm − Ti + Sub**."
      }
     ],
     "distratores": [
      {
-      "frase": "Para chegar ao custo de fatores, tiram-se os impostos diretos",
-      "porque": "são os **indiretos** (o livro marca isso como erro)."
+      "frase": "Para passar de preços de mercado para custo de fatores, subtraem-se os impostos diretos e somam-se os subsídios.",
+      "porque": "A diferença entre pm e cf depende apenas dos impostos indiretos (sobre produtos/vendas), nunca dos impostos diretos (sobre renda e riqueza)."
+     },
+     {
+      "frase": "O PIB a custo de fatores é sempre obtido somando os impostos indiretos ao PIB a preços de mercado.",
+      "porque": "Os impostos indiretos já estão dentro do preço de mercado; para voltar ao custo de fatores, é preciso subtraí-los."
+     },
+     {
+      "frase": "Os subsídios devem ser subtraídos do PIB a preços de mercado para se chegar ao PIB a custo de fatores.",
+      "porque": "Os subsídios baratearam o preço na loja, então precisam ser somados de volta para revelar o custo real dos fatores."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social, Questões 2, 4, 9 e Questão Adicional 1) · gerada pelo NotebookLM"
    }
   },
   {
@@ -723,27 +993,36 @@
    "c": 0,
    "p": "Líquido = bruto - depreciação.",
    "ficha": {
-    "titulo": "Bruto x líquido",
+    "titulo": "Agregados macroeconômicos — Bruto vs. Líquido (PIL)",
     "topicos": [
      {
-      "rotulo": "Bruto",
-      "texto": "Inclui a **depreciação**."
+      "rotulo": "Bruto vs. Líquido",
+      "texto": "A diferença entre qualquer agregado **Bruto** e seu equivalente **Líquido** (como PIB e PIL, ou PNB e PNL) é exatamente a **depreciação** do capital fixo."
      },
      {
-      "rotulo": "Líquido",
-      "texto": "**Bruto - depreciação**."
+      "rotulo": "O que é depreciação",
+      "texto": "Representa o **desgaste físico ou obsolescência** de máquinas, equipamentos e prédios utilizados na produção durante o período."
      },
      {
-      "rotulo": "Conta",
-      "texto": "1.000 - 70 = **930**."
+      "rotulo": "Fórmula de conversão",
+      "texto": "Para obter o **Produto Interno Líquido (PIL)**, subtrai-se a depreciação do PIB: **PIL = PIB - Depreciação** (e, no sentido inverso, **Bruto = Líquido + Depreciação**)."
      }
     ],
     "distratores": [
      {
-      "frase": "Líquido = bruto - impostos",
-      "porque": "bruto x líquido é sobre **depreciação**."
+      "frase": "Para encontrar o Produto Interno Líquido (PIL), deve-se somar a depreciação ao PIB.",
+      "porque": "O produto bruto já inclui o valor destinado a repor o desgaste; para chegar ao líquido, é preciso subtrair a depreciação."
+     },
+     {
+      "frase": "A passagem de Produto Bruto para Produto Líquido é feita descontando os impostos indiretos e somando os subsídios.",
+      "porque": "Impostos indiretos e subsídios convertem preços de mercado em custo de fatores; o que converte bruto em líquido é a depreciação."
+     },
+     {
+      "frase": "Para calcular o PIL, subtrai-se do PIB a renda líquida enviada ao exterior.",
+      "porque": "A renda líquida enviada ao exterior faz a passagem de Produto Interno para Produto Nacional, não de Bruto para Líquido."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social — Questões 1, 2, 9 e Questões Adicionais 2c) · gerada pelo NotebookLM"
    }
   },
   {
@@ -767,23 +1046,36 @@
    "c": 0,
    "p": "Sem governo: pm = cf. Sem exterior: interno = nacional.",
    "ficha": {
-    "titulo": "Quando os agregados coincidem",
+    "titulo": "Contabilidade Social — economia sem governo e sem exterior",
     "topicos": [
      {
-      "rotulo": "Sem governo",
-      "texto": "Sem impostos indiretos e subsídios: **pm = cf**."
+      "rotulo": "Sem governo (pm = cf)",
+      "texto": "Se não existe governo, não há **impostos indiretos (Ti)** nem **subsídios (Sub)**. Sem essa diferença, o produto a **preços de mercado** fica igual ao produto a **custo de fatores** (**PIBpm = PIBcf**)."
      },
      {
-      "rotulo": "Sem exterior",
-      "texto": "Sem RLEE: **interno = nacional**."
+      "rotulo": "Sem exterior (Interno = Nacional)",
+      "texto": "Sem transações com o resto do mundo, a **renda líquida de fatores externos** é zero. Assim, tudo o que é produzido dentro do território pertence aos residentes (**PIB = RNB**)."
+     },
+     {
+      "rotulo": "Igualdade completa",
+      "texto": "Unindo as duas hipóteses, desaparecem as diferenças entre mercado/fatores e interno/nacional, resultando em **PIBpm = PIBcf = RNB**."
      }
     ],
     "distratores": [
      {
-      "frase": "PIBpm é sempre maior que PIBcf",
-      "porque": "só se houver **impostos indiretos** maiores que subsídios."
+      "frase": "Mesmo sem governo, o PIBpm é maior que o PIBcf por causa dos lucros das empresas.",
+      "porque": "A diferença entre **pm** e **cf** decorre exclusivamente de **impostos indiretos líquidos de subsídios**; lucros já fazem parte do custo de fatores."
+     },
+     {
+      "frase": "Sem transações com o exterior, o PIB continua diferente da RNB.",
+      "porque": "A única diferença entre **PIB** (interno) e **RNB/PNB** (nacional) é a **renda líquida de fatores externos**, que é nula em uma economia fechada."
+     },
+     {
+      "frase": "Economia sem governo e sem exterior também torna o Produto Bruto igual ao Líquido.",
+      "porque": "A diferença entre **Bruto** e **Líquido** é a **depreciação** do capital físico, que continua existindo mesmo sem governo e sem setor externo."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos — Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
    }
   },
   {
@@ -807,27 +1099,40 @@
    "c": 0,
    "p": "Líquido → bruto: + depreciação. cf → pm: + Ti - Sub. Nacional → interno: + RLEE.",
    "ficha": {
-    "titulo": "Caminho entre os agregados",
+    "titulo": "Contabilidade Social — passagem do PNLcf ao PIBpm",
     "topicos": [
      {
-      "rotulo": "cf → pm",
-      "texto": "**+ impostos indiretos - subsídios**: 300 + 60 - 10 = 350."
+      "rotulo": "De Líquido para Bruto",
+      "texto": "Para sair de um agregado **líquido** e chegar ao **bruto**, soma-se a **depreciação (d)**, que mede o desgaste do estoque de capital no período."
      },
      {
-      "rotulo": "Líquido → bruto",
-      "texto": "**+ depreciação**: 350 + 50 = 400."
+      "rotulo": "De Custo de Fatores (cf) para Preços de Mercado (pm)",
+      "texto": "Somam-se os **impostos indiretos (Ti)** e subtraem-se os **subsídios (Sub)**, pois os tributos sobre vendas encarecem o preço final e os subsídios o barateiam."
      },
      {
-      "rotulo": "Nacional → interno",
-      "texto": "**+ RLEE**: 400 + 40 = **440**."
+      "rotulo": "De Nacional para Interno",
+      "texto": "Soma-se a **Renda Líquida Enviada ao Exterior (RLEE)** ao produto nacional. Como o **PIB** mede tudo o que foi produzido **dentro do país**, a renda enviada a proprietários externos faz parte dele."
+     },
+     {
+      "rotulo": "Fórmula resumida",
+      "texto": "Aplicando as três passagens juntas, chega-se a: **PIBpm = PNLcf + Ti - Sub + d + RLEE**."
      }
     ],
     "distratores": [
      {
-      "frase": "Para ir do nacional ao interno, subtrai a RLEE",
-      "porque": "PIB = PNB **+** RLEE."
+      "frase": "Subtrair a depreciação para ir do produto líquido para o bruto.",
+      "porque": "O produto **bruto** é sempre maior ou igual ao **líquido**; subtrai-se a depreciação para ir de bruto a líquido, e **soma-se** no caminho inverso."
+     },
+     {
+      "frase": "Subtrair os impostos indiretos e somar os subsídios para chegar a preços de mercado.",
+      "porque": "Os **preços de mercado (pm)** já incluem tributos e descontam subsídios; portanto, de **cf** para **pm** faz-se **+ Ti - Sub**."
+     },
+     {
+      "frase": "Subtrair a Renda Líquida Enviada ao Exterior (RLEE) do PNB para achar o PIB.",
+      "porque": "**PIB = PNB + RLEE**; se o país envia mais renda ao exterior do que recebe, o **PIB é maior que o PNB**."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos — Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
    }
   },
   {
@@ -883,27 +1188,40 @@
    "c": 0,
    "p": "G = PIB - C - I - (X - M).",
    "ficha": {
-    "titulo": "Achar o componente que falta",
+    "titulo": "Despesa Agregada — cálculo por resíduo e saldo externo",
     "topicos": [
      {
-      "rotulo": "Fórmula",
-      "texto": "**PIB = C + I + G + (X - M)**."
+      "rotulo": "Identidade contábil do PIB",
+      "texto": "Pela **ótica do dispêndio**, o **PIB** equivale à soma de tudo o que foi gasto na economia: **PIB = C + I + G + (X - M)**."
      },
      {
-      "rotulo": "Saldo externo",
-      "texto": "X - M = **20**."
+      "rotulo": "Saldo externo (X - M)",
+      "texto": "Representa as **exportações líquidas**, obtidas subtraindo as **importações (M)** das **exportações (X)**. Se **X > M**, há **superávit** comercial; se **X < M**, há **déficit**."
      },
      {
-      "rotulo": "G",
-      "texto": "1.000 - 600 - 150 - 20 = **230**."
+      "rotulo": "Cálculo por resíduo",
+      "texto": "Quando falta apenas um componente na tabela (como os **gastos do governo, G**), basta isolá-lo na equação: **G = PIB - C - I - (X - M)**."
+     },
+     {
+      "rotulo": "Atenção ao sinal de (X - M)",
+      "texto": "Calcule primeiro o **saldo externo (X - M)** com o sinal correto antes de subtrair do PIB, evitando somar ou subtrair as importações duas vezes."
      }
     ],
     "distratores": [
      {
-      "frase": "X - M = X + M",
-      "porque": "importações **subtraem**."
+      "frase": "Somar as importações (M) ao total de gastos internos para achar o PIB.",
+      "porque": "As **importações** são bens produzidos fora do país e representam um **vazamento** de renda; por isso, devem ser **subtraídas**."
+     },
+     {
+      "frase": "Calcular o saldo externo fazendo M - X em vez de X - M.",
+      "porque": "O saldo externo mede a entrada líquida de demanda pelo comércio exterior, sendo sempre **Exportações menos Importações (X - M)**."
+     },
+     {
+      "frase": "Esquecer de subtrair o saldo externo (X - M) ao isolar os gastos do governo (G).",
+      "porque": "Em uma **economia aberta**, parte do PIB vem da demanda externa líquida; ignorar **(X - M)** distorce o valor residual de **G**."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos — Cap. 9 (Contabilidade Social) e Cap. 10 (Mercado de Bens e Serviços) · gerada pelo NotebookLM"
    }
   },
   {
@@ -921,23 +1239,36 @@
    ],
    "p": "M sai porque C, I e G incluem compras de produtos estrangeiros.",
    "ficha": {
-    "titulo": "Por que - M",
+    "titulo": "PIB pela ótica da despesa — por que subtrair as importações (M)",
     "topicos": [
      {
-      "rotulo": "Problema",
-      "texto": "C, I e G incluem compras de produtos **estrangeiros**."
+      "rotulo": "Fórmula do dispêndio",
+      "texto": "Numa economia aberta, a despesa agregada é dada por **PIB = C + I + G + X − M**, somando consumo das famílias, investimento, gastos do governo e **exportações líquidas (X − M)**."
      },
      {
-      "rotulo": "Solução",
-      "texto": "Subtrair **M** para ficar só com o produzido **no país**."
+      "rotulo": "Por que M entra negativo",
+      "texto": "Os gastos com **consumo (C), investimento (I) e governo (G)** já incluem compras de bens e serviços vindos do exterior, por isso **subtraímos as importações (M)** para medir apenas o que foi produzido dentro do país."
+     },
+     {
+      "rotulo": "Vazamento de renda",
+      "texto": "No fluxo econômico, as importações funcionam como um **vazamento de renda** para o exterior, reduzindo a demanda agregada por produção doméstica."
      }
     ],
     "distratores": [
      {
-      "frase": "Importações aumentam o PIB",
-      "porque": "foram produzidas **fora**."
+      "frase": "As importações entram com sinal negativo porque representam prejuízo contábil para as empresas nacionais.",
+      "porque": "O sinal negativo serve para **expurgar a produção estrangeira** que já foi somada dentro de C, I e G, e não para medir lucro ou prejuízo."
+     },
+     {
+      "frase": "Se um país importa mais, o PIB pela ótica da despesa aumenta automaticamente porque há mais mercadorias disponíveis.",
+      "porque": "Mais importações significam maior parcela de gasto indo para **bens produzidos fora do país**, o que não eleva o produto interno."
+     },
+     {
+      "frase": "Basta somar C + I + G + X para obter o PIB, sem precisar descontar M.",
+      "porque": "Sem subtrair **M**, o resultado incluiria bens e serviços produzidos no exterior que estão embutidos em C, I e G."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social) e Cap. 10 (Mercado de Bens e Serviços) · gerada pelo NotebookLM"
    }
   },
   {
@@ -955,23 +1286,40 @@
    ],
    "p": "Usado = produção de outro ano. Só a comissão do corretor (serviço) entra.",
    "ficha": {
-    "titulo": "Bens usados e o PIB",
+    "titulo": "PIB e bens usados — critério do período corrente",
     "topicos": [
      {
-      "rotulo": "Usado",
-      "texto": "Já foi contado no ano em que foi **produzido**."
+      "rotulo": "Produção do próprio período",
+      "texto": "O PIB mede exclusivamente o que foi **produzido no período analisado** (geralmente um ano), e não simples trocas de dono de bens já existentes."
      },
      {
-      "rotulo": "O que entra",
-      "texto": "Só o **serviço** novo (ex.: comissão do corretor)."
+      "rotulo": "Venda de bens usados",
+      "texto": "A revenda de um **bem usado** (como um imóvel antigo ou um carro seminovo) **não entra no PIB** do ano da venda, pois sua produção já foi contabilizada no ano em que foi construído ou fabricado."
+     },
+     {
+      "rotulo": "O que entra na transação",
+      "texto": "Se houver intermediação no período atual, apenas o **serviço novo prestado no ano** (como a **comissão do corretor**) entra no PIB, porque representa geração de renda e serviço no período corrente."
+     },
+     {
+      "rotulo": "Atenção em questões 'ISTO PORQUE'",
+      "texto": "Analise cada assertiva separadamente: muitas vezes a segunda frase traz a regra correta do PIB justamente para evidenciar que a primeira afirmação é falsa."
      }
     ],
     "distratores": [
      {
-      "frase": "Toda venda entra no PIB",
-      "porque": "só a **produção do período**."
+      "frase": "A venda de um imóvel usado entra no PIB do ano em que é negociado porque movimenta dinheiro na economia.",
+      "porque": "O PIB mede nova produção de bens e serviços no período, e não a transferência de patrimônio produzido em anos anteriores."
+     },
+     {
+      "frase": "Na revenda de um bem usado, nem a comissão do corretor deve ser somada ao PIB.",
+      "porque": "A corretagem é um serviço efetivamente prestado no ano corrente, por isso o valor da comissão entra no PIB."
+     },
+     {
+      "frase": "Se o bem usado for vendido com lucro em relação ao preço original, todo o valor da revenda entra no PIB.",
+      "porque": "Valorização de um ativo já existente não representa produção física ou serviço novo gerado no período."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social — conceito de produto do período) · gerada pelo NotebookLM"
    }
   },
   {
@@ -995,23 +1343,46 @@
    "c": 0,
    "p": "Macro = economia inteira (PIB, inflação, desemprego). Micro = mercados e agentes.",
    "ficha": {
-    "titulo": "Micro x macro",
+    "titulo": "Microeconomia vs. Macroeconomia — identificação de variáveis",
     "topicos": [
      {
-      "rotulo": "Macro",
-      "texto": "Agregados: **PIB, renda nacional, inflação, desemprego, investimento total**."
+      "rotulo": "Divisão da Economia",
+      "texto": "A teoria econômica divide-se em dois grandes ramos conforme o nível de análise: **mercados individuais** ou **economia como um todo**.",
+      "sub": [
+       {
+        "rotulo": "Microeconomia",
+        "texto": "Analisa **mercados específicos** e o comportamento individual de consumidores e empresas, usando a hipótese **coeteris paribus** (tudo o mais constante)."
+       },
+       {
+        "rotulo": "Macroeconomia",
+        "texto": "Analisa os **grandes agregados** econômicos, olhando para o desempenho global do país."
+       }
+      ]
      },
      {
-      "rotulo": "Micro",
-      "texto": "Um **mercado**, uma **empresa**, um **consumidor**."
+      "rotulo": "Variáveis macroeconômicas típicas",
+      "texto": "Pertencem à macroeconomia o **PIB** (produto e renda nacionais), o **nível geral de preços (inflação)**, a **taxa de desemprego** do país, as **taxas de juros** e o **câmbio**."
+     },
+     {
+      "rotulo": "Variáveis microeconômicas típicas",
+      "texto": "Ficam na microeconomia o **preço de um produto específico**, a **produção de uma firma**, a **demanda de um bem** ou os **custos** de um setor."
      }
     ],
     "distratores": [
      {
-      "frase": "O preço de um bem é variável macro",
-      "porque": "é de **um** mercado: micro."
+      "frase": "A macroeconomia analisa mercados específicos, enquanto a microeconomia analisa os grandes agregados.",
+      "porque": "Os conceitos estão invertidos: mercados específicos são objeto da microeconomia, e os grandes agregados pertencem à macroeconomia."
+     },
+     {
+      "frase": "A variação no preço de um único produto, como o pão ou o leite, é uma variável macroeconômica.",
+      "porque": "Preço de um bem isolado é microeconômico; a macroeconomia estuda o nível geral de preços (inflação)."
+     },
+     {
+      "frase": "A hipótese coeteris paribus é a base principal da macroeconomia.",
+      "porque": "Essa hipótese de manter tudo o mais constante é fundamental para o entendimento da microeconomia."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 2 e Cap. 8; prova antiga (fundamentos) · gerada pelo NotebookLM"
    }
   },
   {
@@ -1030,23 +1401,46 @@
    ],
    "p": "Macro = todo; micro = partes.",
    "ficha": {
-    "titulo": "O que a macro estuda",
+    "titulo": "Macroeconomia — estudo dos grandes agregados",
     "topicos": [
      {
-      "rotulo": "Macro",
-      "texto": "Economia **como um todo** (agregados)."
+      "rotulo": "Macroeconomia vs. Microeconomia",
+      "texto": "A divisão básica da economia separa a análise do **todo** da análise das **partes** individuais.",
+      "sub": [
+       {
+        "rotulo": "Macroeconomia",
+        "texto": "Estuda a economia como um todo por meio de **grandes agregados**, observando o comportamento conjunto de famílias, empresas, governo e setor externo."
+       },
+       {
+        "rotulo": "Microeconomia",
+        "texto": "Analisa **mercados específicos** e decisões individuais de consumidores e firmas, usando com frequência a hipótese **coeteris paribus**."
+       }
+      ]
      },
      {
-      "rotulo": "Micro",
-      "texto": "**Mercados específicos**, empresas e consumidores."
+      "rotulo": "Principais variáveis macroeconômicas",
+      "texto": "São exemplos típicos de variáveis macroeconômicas o **PIB**, o **nível geral de preços (inflação)**, o **nível de emprego (desemprego)**, a **taxa de juros** e a **taxa de câmbio**."
+     },
+     {
+      "rotulo": "O que é microeconômico",
+      "texto": "Preços e quantidades de **um produto específico** ou a escolha de uma firma isolada pertencem à **microeconomia**, mesmo quando afetam o dia a dia das pessoas."
      }
     ],
     "distratores": [
      {
-      "frase": "Preço de um produto é macro",
-      "porque": "é de **um** mercado."
+      "frase": "A macroeconomia analisa mercados específicos, enquanto a microeconomia analisa os grandes agregados.",
+      "porque": "A definição está invertida: **macro** olha os grandes agregados e **micro** olha mercados específicos."
+     },
+     {
+      "frase": "O preço de um alimento específico em um mercado local é uma variável macroeconômica.",
+      "porque": "O preço de um bem isolado é tema da **microeconomia**; a macroeconomia acompanha o **nível geral de preços**."
+     },
+     {
+      "frase": "A hipótese coeteris paribus é a ferramenta central exclusiva da macroeconomia.",
+      "porque": "Na divisão tradicional, a hipótese **coeteris paribus** é fundamental para o entendimento da **microeconomia**."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 2 (Demanda, Oferta e Equilíbrio de Mercado) e Cap. 8 (Fundamentos de Teoria e Política Macroeconômica); Provas antigas · gerada pelo NotebookLM"
    }
   },
   {
@@ -1070,23 +1464,40 @@
    "c": 0,
    "p": "O PIB mede produção de mercado; trabalho doméstico não pago fica de fora.",
    "ficha": {
-    "titulo": "Limites do PIB",
+    "titulo": "Contabilidade Social — atividades fora do mercado e trabalho doméstico",
     "topicos": [
      {
-      "rotulo": "Fica fora",
-      "texto": "Trabalho doméstico **não remunerado**, voluntariado."
+      "rotulo": "Fronteira da produção no PIB",
+      "texto": "O PIB mede a **produção de mercado**, ou seja, bens e serviços que passam por uma **transação monetária** ou têm preço de mercado definido."
      },
      {
-      "rotulo": "Entra",
-      "texto": "O mesmo serviço quando é **contratado e pago**."
+      "rotulo": "Trabalho doméstico não remunerado",
+      "texto": "Serviços feitos para a própria família sem pagamento (como limpar a própria casa ou cozinhar para si) **não entram no PIB**, mesmo gerando bem-estar."
+     },
+     {
+      "rotulo": "Comparação com serviço contratado",
+      "texto": "Se o mesmo serviço doméstico for feito por uma **trabalhadora contratada e paga**, passa a haver transação de mercado e o valor **entra no PIB**."
+     },
+     {
+      "rotulo": "Exceções imputadas",
+      "texto": "Algumas rendas implícitas entram por estimativa nas contas nacionais, como o **aluguel estimado** de imóveis ocupados pelo proprietário ou cedidos a caseiros."
      }
     ],
     "distratores": [
      {
-      "frase": "Todo trabalho entra no PIB",
-      "porque": "só o que tem **valor de mercado**."
+      "frase": "Todo trabalho que gera utilidade ou limpeza entra no PIB, mesmo sem remuneração.",
+      "porque": "Sem pagamento ou registro de mercado, o trabalho doméstico não entra na contabilidade do PIB."
+     },
+     {
+      "frase": "O aluguel estimado de imóvel próprio nunca é computado no Produto Nacional por não haver pagamento em dinheiro.",
+      "porque": "Diferente do trabalho doméstico não pago, o aluguel imputado é uma exceção tradicionalmente estimada e incluída no Produto Nacional."
+     },
+     {
+      "frase": "Atividades da economia informal têm o mesmo tratamento do trabalho doméstico não pago por serem todas ilegais.",
+      "porque": "A economia informal envolve atividades regulares de mercado sem registro ou com sonegação; já a economia subterrânea envolve atividades ilegais, e o trabalho doméstico não pago é apenas produção fora do mercado."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social, Questão 12 e Questão Adicional 2) · gerada pelo NotebookLM"
    }
   },
   {
@@ -1138,27 +1549,40 @@
    "c": 0,
    "p": "VA = VBP - consumo intermediário. PIB = soma dos VA.",
    "ficha": {
-    "titulo": "PIB pelos setores",
+    "titulo": "PIB pela ótica da produção — Valor adicionado e consumo intermediário",
     "topicos": [
      {
-      "rotulo": "VA",
-      "texto": "**VBP - consumo intermediário**."
+      "rotulo": "Ótica da produção",
+      "texto": "Calcula o PIB somando o **Valor Adicionado (VA)** de todos os setores produtivos da economia (como agropecuária, indústria e serviços)."
      },
      {
-      "rotulo": "Indústria",
-      "texto": "500 - 200 = **300**."
+      "rotulo": "VBP vs. Consumo Intermediário",
+      "texto": "O **Valor Bruto da Produção (VBP)** é o faturamento total do setor, enquanto o **Consumo Intermediário (CI)** reúne os insumos comprados de outros setores."
      },
      {
-      "rotulo": "PIB",
-      "texto": "150 + 300 + 300 = **750**."
+      "rotulo": "Cálculo do Valor Adicionado",
+      "texto": "Obtém-se pela fórmula **VA = VBP − CI**, isolando apenas a riqueza nova criada em cada etapa produtiva."
+     },
+     {
+      "rotulo": "Por que não somar o VBP",
+      "texto": "Somar diretamente o VBP de todos os setores provocaria **dupla contagem**, pois o valor das matérias-primas seria contado várias vezes na cadeia."
      }
     ],
     "distratores": [
      {
-      "frase": "PIB = soma dos VBP",
-      "porque": "o VBP inclui insumos: **dupla contagem**."
+      "frase": "O PIB pela ótica da produção é a soma direta do Valor Bruto da Produção de todos os setores.",
+      "porque": "Somar o VBP causa dupla contagem ao incluir repetidamente o valor dos bens intermediários."
+     },
+     {
+      "frase": "O Valor Adicionado é calculado somando o consumo intermediário ao valor bruto da produção.",
+      "porque": "O consumo intermediário deve ser subtraído do VBP (VA = VBP − CI) para excluir os insumos de terceiros."
+     },
+     {
+      "frase": "O consumo intermediário entra no cálculo final do PIB junto com o valor adicionado.",
+      "porque": "As contas nacionais somam apenas os valores adicionados (bens finais), deixando as transações intermediárias de fora."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social); Prova antiga (Questão 1) · gerada pelo NotebookLM"
    }
   },
   {
@@ -1177,23 +1601,40 @@
    ],
    "p": "G = compras de bens e serviços. Transferências ficam fora.",
    "ficha": {
-    "titulo": "O que é G",
+    "titulo": "Gastos do governo (G) — compras vs. transferências",
     "topicos": [
      {
-      "rotulo": "Entra",
-      "texto": "**Salários de servidores ativos**, compras de bens, obras."
+      "rotulo": "O que entra em G",
+      "texto": "Na contabilidade social, os **gastos do governo (G)** — ou consumo final das administrações públicas — reúnem apenas as **compras de bens e serviços** feitas pelo setor público, como manutenção de estradas, vacinação em massa e salários de servidores da ativa."
      },
      {
-      "rotulo": "Não entra",
-      "texto": "**Transferências**: aposentadorias, bolsas, auxílios."
+      "rotulo": "O que fica de fora",
+      "texto": "As **transferências diretas**, como aposentadorias, pensões, bolsas de estudo e assistência previdenciária, são excluídas do cálculo do produto porque **não representam contrapartida de produção** de bens ou serviços no período."
+     },
+     {
+      "rotulo": "Subsídios e juros",
+      "texto": "**Subsídios ao setor privado** e **juros da dívida pública** também aparecem nos débitos do governo, mas ficam separados do consumo final das administrações públicas na apuração do PIB."
+     },
+     {
+      "rotulo": "Empresas estatais",
+      "texto": "Os gastos das **empresas estatais** não entram como gastos do governo na contabilidade social, pois são tratados no setor produtivo empresarial."
      }
     ],
     "distratores": [
      {
-      "frase": "Aposentadoria é gasto do governo no PIB",
-      "porque": "é **transferência**."
+      "frase": "Aposentadorias e bolsas pagas pelo governo entram em G porque são despesas públicas.",
+      "porque": "São **transferências diretas** sem prestação de serviço ou geração de novo produto, por isso não entram no PIB."
+     },
+     {
+      "frase": "Qualquer pagamento feito pela administração pública altera diretamente o Produto Nacional.",
+      "porque": "Transferências aparecem no orçamento e no mercado, mas **não alteram o Produto Nacional**."
+     },
+     {
+      "frase": "Gastos de empresas estatais são contabilizados dentro dos gastos do governo (G).",
+      "porque": "Na contabilidade social, despesas de estatais **não são classificadas como gastos do governo**."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
    }
   },
   {
@@ -1211,23 +1652,46 @@
    ],
    "p": "Somar vendas de toda a cadeia = contar insumos mais de uma vez.",
    "ficha": {
-    "titulo": "Por que há dupla contagem",
+    "titulo": "Cálculo do PIB — o problema da dupla contagem",
     "topicos": [
      {
-      "rotulo": "Cadeia",
-      "texto": "Trigo → farinha → pão: cada preço **inclui** o anterior."
+      "rotulo": "O que é dupla contagem",
+      "texto": "É o erro de somar o valor das vendas de **bens intermediários** (insumos) junto com o valor do **bem final**, inflando artificialmente o **PIB**."
      },
      {
-      "rotulo": "Certo",
-      "texto": "Somar **valores adicionados** ou só o **bem final**."
+      "rotulo": "Por que ocorre na cadeia produtiva",
+      "texto": "O preço de um bem final (como o **pão**) já embute o custo da **farinha**, que por sua vez já embute o preço do **trigo**."
+     },
+     {
+      "rotulo": "Como evitar o erro",
+      "texto": "Pela **ótica da produção**, existem duas formas corretas de calcular o PIB sem repetir insumos:",
+      "sub": [
+       {
+        "rotulo": "Bens e serviços finais",
+        "texto": "Considerar apenas o valor do **produto final** vendido ao consumidor, ignorando as transações intermediárias."
+       },
+       {
+        "rotulo": "Valor adicionado",
+        "texto": "Somar apenas a **riqueza nova** gerada em cada etapa (valor da produção menos o custo dos insumos comprados de outras empresas)."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "As duas são verdadeiras, mas não se complementam",
-      "porque": "a segunda é **o motivo** da primeira."
+      "frase": "O sistema de contas nacionais inclui as transações com bens intermediários no cálculo do PIB.",
+      "porque": "Quem registra as transações intermediárias é a **matriz insumo-produto**; as contas nacionais computam apenas **bens finais** ou **valores adicionados**."
+     },
+     {
+      "frase": "Somar o valor adicionado de cada etapa também gera dupla contagem.",
+      "porque": "Ao calcular o **valor adicionado**, cada empresa desconta suas **compras intermediárias**, eliminando qualquer repetição."
+     },
+     {
+      "frase": "A dupla contagem subestima o valor real do PIB.",
+      "porque": "Contar o mesmo insumo várias vezes ao longo da cadeia **superestima** o PIB, fazendo a economia parecer maior do que realmente produziu."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos — Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
    }
   },
   {
@@ -1251,23 +1715,36 @@
    "c": 0,
    "p": "Renda = salários + juros + aluguéis + lucros.",
    "ficha": {
-    "titulo": "Componentes da renda agregada",
+    "titulo": "Contabilidade Social — composição da renda agregada",
     "topicos": [
      {
-      "rotulo": "Quatro partes",
-      "texto": "**Salários, juros, aluguéis, lucros**."
+      "rotulo": "Identidade Produto = Renda",
+      "texto": "No **fluxo circular da renda**, todo o valor gerado na produção de bens e serviços se transforma em **renda** paga às famílias proprietárias dos fatores."
      },
      {
-      "rotulo": "Identidade",
-      "texto": "Renda agregada = **produto agregado**."
+      "rotulo": "Quem compõe a renda agregada",
+      "texto": "A renda agregada é formada pela soma integral de **salários**, **juros**, **aluguéis** e **lucros** (incluindo dividendos distribuídos)."
+     },
+     {
+      "rotulo": "O que não é renda de fator",
+      "texto": "Pagamentos sem contrapartida de produção — como **transferências do governo** ou simples troca de ativos financeiros — ficam fora da renda agregada."
      }
     ],
     "distratores": [
      {
-      "frase": "Lucro não é renda",
-      "porque": "é a renda do **empresário**."
+      "frase": "Os lucros das empresas não entram na renda agregada porque pertencem às firmas e não às famílias.",
+      "porque": "No modelo econômico, as famílias são as proprietárias finais das empresas e recebem os lucros como remuneração da capacidade empresarial."
+     },
+     {
+      "frase": "A renda agregada é composta apenas pelos salários dos trabalhadores registrados.",
+      "porque": "Além dos salários, a renda agregada inclui juros, aluguéis e lucros, que remuneram os demais fatores de produção."
+     },
+     {
+      "frase": "No mercado de fatores de produção, as famílias demandam fatores e as empresas ofertam bens finais.",
+      "porque": "É o contrário: no mercado de fatores, as famílias ofertam trabalho, capital e terra, e as empresas demandam esses fatores pagando a renda agregada."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 1 (Questão 6 e Questão Adicional 1); Prova antiga (Questão 3 — Fluxo Circular da Renda) · gerada pelo NotebookLM"
    }
   },
   {
@@ -1291,23 +1768,50 @@
    "c": 0,
    "p": "Produto ≡ Renda ≡ Despesa.",
    "ficha": {
-    "titulo": "Identidade macroeconômica",
+    "titulo": "Cálculo do PIB — identidade produto, renda e despesa",
     "topicos": [
      {
-      "rotulo": "Regra",
-      "texto": "**Produto = Renda = Despesa**."
+      "rotulo": "As três óticas do PIB",
+      "texto": "O PIB pode ser medido por três caminhos equivalentes que chegam exatamente ao **mesmo valor final**, pois toda produção gera uma renda equivalente que financia o dispêndio.",
+      "sub": [
+       {
+        "rotulo": "Ótica da produção",
+        "texto": "Soma os **valores adicionados** em cada etapa produtiva, excluindo compras intermediárias para evitar **dupla contagem**."
+       },
+       {
+        "rotulo": "Ótica da renda",
+        "texto": "Soma as **remunerações dos fatores de produção** (salários, juros, aluguéis e lucros) geradas no processo produtivo."
+       },
+       {
+        "rotulo": "Ótica do dispêndio",
+        "texto": "Soma todos os **gastos em bens e serviços finais** realizados pelos agentes da economia (famílias, empresas, governo e setor externo)."
+       }
+      ]
      },
      {
-      "rotulo": "Uso",
-      "texto": "Sabendo **um**, sabe os **outros dois**."
+      "rotulo": "Identidade contábil",
+      "texto": "Por definição contábil, **Produto ≡ Renda ≡ Despesa**: se o valor adicionado total da economia é conhecido, a renda agregada e a despesa agregada têm **exatamente o mesmo valor**."
+     },
+     {
+      "rotulo": "Bens finais vs. intermediários",
+      "texto": "O sistema de contas nacionais considera apenas **bens e serviços finais**, diferentemente da matriz insumo-produto, que registra também as transações intermediárias."
      }
     ],
     "distratores": [
      {
-      "frase": "A renda é metade do produto",
-      "porque": "todo o produto vira **renda**."
+      "frase": "A ótica da produção costuma dar um valor maior que a da renda porque soma todas as vendas das empresas.",
+      "porque": "A ótica da produção soma apenas o **valor adicionado**, evitando dupla contagem e igualando exatamente a renda e a despesa."
+     },
+     {
+      "frase": "As três óticas oficiais de cálculo do PIB são a ótica do lucro, a ótica fiscal e a ótica monetária.",
+      "porque": "As três óticas corretas na contabilidade social são **produção, renda e dispêndio (despesa)**."
+     },
+     {
+      "frase": "A despesa agregada pode ser menor que o produto agregado no fechamento das contas nacionais.",
+      "porque": "Na contabilidade social, produto, renda e despesa formam uma **identidade** e são sempre iguais no período."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social) e Prova antiga (Contabilidade Social / PIB) · gerada pelo NotebookLM"
    }
   },
   {
@@ -1331,23 +1835,40 @@
    "c": 0,
    "p": "Saldo externo negativo reduz o PIB pela ótica da despesa.",
    "ficha": {
-    "titulo": "Saldo externo negativo",
+    "titulo": "PIB pela ótica da despesa — Efeito do saldo externo negativo",
     "topicos": [
      {
-      "rotulo": "X - M",
-      "texto": "150 - 300 = **-150**."
+      "rotulo": "Saldo externo (X − M)",
+      "texto": "Mede a diferença entre as **exportações (X)** de bens e serviços vendidos ao exterior e as **importações (M)** compradas de fora."
      },
      {
-      "rotulo": "PIB",
-      "texto": "700 + 200 + 250 - 150 = **1.000**."
+      "rotulo": "Impacto do déficit externo",
+      "texto": "Quando as **importações superam as exportações** (M > X), o saldo externo fica **negativo** e reduz o valor do PIB pela ótica da despesa."
+     },
+     {
+      "rotulo": "Por que descontar as importações",
+      "texto": "As importações representam um **vazamento** de renda para fora do país por bens que não foram produzidos internamente, por isso precisam ser subtraídas."
+     },
+     {
+      "rotulo": "Cuidado com o sinal",
+      "texto": "Na conta **C + I + G + (X − M)**, um saldo externo negativo deve ser **subtraído** do total gasto por famílias, empresas e governo, nunca somado em módulo."
      }
     ],
     "distratores": [
      {
-      "frase": "Saldo externo é sempre positivo",
-      "porque": "se M > X, é **negativo**."
+      "frase": "Quando as importações são maiores que as exportações, o saldo externo é positivo.",
+      "porque": "O saldo externo é dado por X − M; se M > X, o resultado é negativo (déficit externo)."
+     },
+     {
+      "frase": "As importações aumentam o PIB porque fazem parte do consumo das famílias.",
+      "porque": "Bens importados foram produzidos no exterior, então são subtraídos para medir apenas a produção interna."
+     },
+     {
+      "frase": "Se o saldo externo for negativo, soma-se seu valor absoluto ao consumo e ao investimento.",
+      "porque": "O sinal negativo reduz a demanda agregada interna, diminuindo o total do PIB."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social), Cap. 10 (Mercado de Bens e Serviços) e Cap. 14 (O Setor Externo) · gerada pelo NotebookLM"
    }
   },
   {
@@ -1371,27 +1892,36 @@
    "c": 0,
    "p": "Per capita = total ÷ população.",
    "ficha": {
-    "titulo": "PIB per capita",
+    "titulo": "Indicadores Agregados — produto per capita (cálculo e leitura)",
     "topicos": [
      {
-      "rotulo": "Fórmula",
-      "texto": "**PIB ÷ população**."
+      "rotulo": "Fórmula básica",
+      "texto": "O **PIB per capita** é uma média por habitante, obtida dividindo o **PIB total pela população** do país no mesmo período."
      },
      {
-      "rotulo": "Conta",
-      "texto": "2.000 bi ÷ 200 mi = **10.000**."
+      "rotulo": "Atenção às escalas",
+      "texto": "Em contas com **bilhões** e **milhões**, lembre que 1 bilhão equivale a 1.000 milhões; cortar os seis zeros dos milhões deixa o numerador multiplicado por **1.000**."
      },
      {
-      "rotulo": "Limite",
-      "texto": "É uma **média**: não mostra a distribuição da renda."
+      "rotulo": "O que ele não mede",
+      "texto": "Por ser uma média simples, o produto per capita **não mostra a distribuição de renda** nem a qualidade de vida; indicadores como o **IDH** e o **índice de Gini** avaliam melhor o desenvolvimento social."
      }
     ],
     "distratores": [
      {
-      "frase": "PIB per capita mostra como a renda está distribuída",
-      "porque": "é só uma **média**."
+      "frase": "Um PIB per capita elevado garante que toda a população tem alto padrão de vida e baixa desigualdade.",
+      "porque": "O indicador é apenas uma média aritmética; um país pode ter produto per capita razoável e ainda assim concentrar muita renda e ter IDH baixo."
+     },
+     {
+      "frase": "Ao dividir um PIB em bilhões por uma população em milhões, o resultado já sai diretamente na unidade simples sem ajuste de zeros.",
+      "porque": "Bilhões (10⁹) divididos por milhões (10⁶) resultam em milhares (10³), sendo comum errar a casa decimal na prova."
+     },
+     {
+      "frase": "O PNB per capita é um indicador mais completo de desenvolvimento humano do que o IDH.",
+      "porque": "O IDH considera saúde, educação e renda, refletindo melhor a qualidade do desenvolvimento do que um indicador puramente econômico."
      }
-    ]
+    ],
+    "fonte": "Vasconcellos, Cap. 9 e Cap. 16; Prova antiga (Questões 2, 5 e 6 — PIB, PNB per capita e IDH) · gerada pelo NotebookLM"
    }
   }
  ]
