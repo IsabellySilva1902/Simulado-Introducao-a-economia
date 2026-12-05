@@ -1,0 +1,1398 @@
+{
+ "assunto": "agregados",
+ "category": "Agregados macroeconômicos",
+ "prefixo": "P3A",
+ "fonte": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
+ "questoes": [
+  {
+   "s": "Produto agregado: definição",
+   "d": "B",
+   "q": "Questão - Produto Agregado\nO Produto Interno Bruto (PIB) de um país é:",
+   "a": [
+    "O valor dos bens e serviços finais produzidos no país em um período.",
+    "O valor de todos os bens e serviços, finais e intermediários, vendidos no país.",
+    "O valor de todas as máquinas, prédios e estradas que o país possui em uma data.",
+    "O total de dinheiro que circula na economia do país ao longo de um ano.",
+    "O valor de tudo o que as empresas do país produzem, aqui e no exterior."
+   ],
+   "j": [
+    "PIB = valor de mercado dos bens e serviços FINAIS produzidos no território num período.",
+    "Bens intermediários ficam de fora (dupla contagem).",
+    "Isso é estoque de capital; o PIB é fluxo.",
+    "Quantidade de dinheiro não é produção.",
+    "\"Interno\" = dentro do território, de empresas nacionais ou estrangeiras."
+   ],
+   "c": 0,
+   "p": "PIB = bens e serviços FINAIS, produzidos DENTRO do país, num PERÍODO.",
+   "ficha": {
+    "titulo": "O que é o PIB",
+    "topicos": [
+     {
+      "rotulo": "Finais",
+      "texto": "Só bens e serviços **finais** (sem intermediários)."
+     },
+     {
+      "rotulo": "Interno",
+      "texto": "Produzidos **dentro do território**."
+     },
+     {
+      "rotulo": "Período",
+      "texto": "É um **fluxo** (por ano, trimestre)."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "O PIB soma bens finais e intermediários",
+      "porque": "somar intermediários gera **dupla contagem**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Por que só bens finais",
+   "d": "B",
+   "q": "Questão - Produto Agregado\nPor que, no cálculo do PIB, somam-se apenas os bens e serviços FINAIS?",
+   "a": [
+    "Para evitar a dupla contagem: o valor dos insumos já está no bem final.",
+    "Porque os bens intermediários não têm preço de mercado e não podem ser medidos.",
+    "Porque os bens intermediários são sempre importados e não pertencem ao país.",
+    "Porque o governo não cobra impostos sobre os bens intermediários na economia.",
+    "Porque os bens finais são sempre mais caros que os bens intermediários."
+   ],
+   "j": [
+    "O trigo está dentro do preço da farinha, que está dentro do preço do pão. Somar tudo contaria o trigo várias vezes.",
+    "Bens intermediários têm preço; o problema é contar duas vezes.",
+    "Podem ser nacionais.",
+    "Impostos não são o motivo.",
+    "O preço não é o critério."
+   ],
+   "c": 0,
+   "p": "Bem final já inclui o valor dos insumos → somar insumos = dupla contagem.",
+   "ficha": {
+    "titulo": "Dupla contagem",
+    "topicos": [
+     {
+      "rotulo": "Problema",
+      "texto": "O valor do insumo já está **dentro** do preço do bem final."
+     },
+     {
+      "rotulo": "Solução",
+      "texto": "Somar só **bens finais** ou somar os **valores adicionados**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Intermediários ficam fora porque não têm preço",
+      "porque": "têm preço; ficam fora para evitar **dupla contagem**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Valor adicionado na cadeia do pão (cálculo)",
+   "d": "I",
+   "q": "Questão - Produto Agregado e Valor Adicionado\nO quadro abaixo mostra uma cadeia de produção. Qual é a contribuição dessa cadeia para o PIB e qual é o valor adicionado pelo moinho, respectivamente?",
+   "t": {
+    "headers": [
+     "Etapa",
+     "Compra de insumo (R$)",
+     "Venda (R$)"
+    ],
+    "rows": [
+     [
+      "Agricultor (trigo)",
+      "0",
+      "100"
+     ],
+     [
+      "Moinho (farinha)",
+      "100",
+      "160"
+     ],
+     [
+      "Padaria (pão ao consumidor)",
+      "160",
+      "250"
+     ]
+    ]
+   },
+   "a": [
+    "250; 60",
+    "510; 60",
+    "250; 160",
+    "510; 160",
+    "250; 90"
+   ],
+   "j": [
+    "PIB = valor do bem final (pão) = 250 = soma dos valores adicionados (100 + 60 + 90). Moinho: 160 - 100 = 60.",
+    "510 é a soma de todas as vendas: dupla contagem.",
+    "160 é a venda do moinho, não o que ele adicionou.",
+    "Dupla contagem e venda bruta.",
+    "90 é o valor adicionado pela padaria."
+   ],
+   "c": 0,
+   "p": "Valor adicionado = venda - compra de insumos. PIB = soma dos valores adicionados = bem final.",
+   "ficha": {
+    "titulo": "Valor adicionado",
+    "topicos": [
+     {
+      "rotulo": "Fórmula",
+      "texto": "**VA = venda - insumos comprados**."
+     },
+     {
+      "rotulo": "Cadeia",
+      "texto": "100 + **60** + 90 = **250** = preço do pão."
+     },
+     {
+      "rotulo": "Erro comum",
+      "texto": "Somar as vendas (510) é **dupla contagem**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "O PIB é a soma de todas as vendas",
+      "porque": "isso conta o trigo **três vezes**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Valor adicionado na cadeia da camisa (cálculo)",
+   "d": "I",
+   "q": "Questão - Valor Adicionado\nUm produtor vende algodão por R$ 40,00 a uma tecelagem. A tecelagem vende o tecido por R$ 100,00 a uma confecção, que vende a camisa ao consumidor por R$ 180,00. Qual é o valor adicionado pela confecção e a contribuição da cadeia para o PIB, respectivamente?",
+   "a": [
+    "R$ 80,00; R$ 180,00",
+    "R$ 180,00; R$ 320,00",
+    "R$ 60,00; R$ 180,00",
+    "R$ 80,00; R$ 320,00",
+    "R$ 100,00; R$ 180,00"
+   ],
+   "j": [
+    "Confecção: 180 - 100 = 80. PIB = bem final = 180 (= 40 + 60 + 80).",
+    "180 é a venda da confecção; 320 é a soma das vendas (dupla contagem).",
+    "60 é o valor adicionado pela tecelagem.",
+    "320 é dupla contagem.",
+    "100 é o que a confecção pagou pelo tecido."
+   ],
+   "c": 0,
+   "p": "VA = venda - insumo. Some os VAs ou pegue o preço do bem final.",
+   "ficha": {
+    "titulo": "VA da camisa",
+    "topicos": [
+     {
+      "rotulo": "Algodão",
+      "texto": "VA = **40**."
+     },
+     {
+      "rotulo": "Tecelagem",
+      "texto": "100 - 40 = **60**."
+     },
+     {
+      "rotulo": "Confecção",
+      "texto": "180 - 100 = **80**. Total = **180**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "VA da confecção = 180",
+      "porque": "180 é a **venda**; desconte o tecido (100)."
+     }
+    ]
+   }
+  },
+  {
+   "s": "PIB pela ótica da despesa (cálculo)",
+   "d": "I",
+   "q": "Questão - Despesa Agregada\nUma economia tem os seguintes dados (em bilhões de R$): Consumo das famílias (C) = 500; Investimento (I) = 150; Gastos do governo (G) = 200; Exportações (X) = 80; Importações (M) = 60. Qual é o PIB pela ótica da despesa?",
+   "a": [
+    "870",
+    "990",
+    "930",
+    "850",
+    "810"
+   ],
+   "j": [
+    "PIB = C + I + G + (X - M) = 500 + 150 + 200 + (80 - 60) = 870.",
+    "Somou as importações em vez de subtrair.",
+    "Esqueceu de subtrair as importações (somou só X).",
+    "Subtraiu as exportações e somou as importações.",
+    "Esqueceu o saldo externo e tirou 40."
+   ],
+   "c": 0,
+   "p": "Despesa agregada = C + I + G + (X - M).",
+   "ficha": {
+    "titulo": "Ótica da despesa",
+    "topicos": [
+     {
+      "rotulo": "Fórmula",
+      "texto": "**PIB = C + I + G + (X - M)**."
+     },
+     {
+      "rotulo": "Conta",
+      "texto": "500 + 150 + 200 + 20 = **870**."
+     },
+     {
+      "rotulo": "Importações",
+      "texto": "Entram com sinal **negativo**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Importações somam no PIB",
+      "porque": "foram produzidas **fora**; subtraem."
+     }
+    ]
+   }
+  },
+  {
+   "s": "PIB pela ótica da renda (cálculo)",
+   "d": "B",
+   "q": "Questão - Renda Agregada\nNuma economia simples (sem governo e sem exterior), as famílias receberam no ano (em bilhões de R$): salários = 400; juros = 60; aluguéis = 40; lucros = 150. Qual é a renda agregada dessa economia?",
+   "a": [
+    "650",
+    "500",
+    "610",
+    "550",
+    "460"
+   ],
+   "j": [
+    "Renda = salários + juros + aluguéis + lucros = 400 + 60 + 40 + 150 = 650.",
+    "Esqueceu os lucros.",
+    "Esqueceu os aluguéis.",
+    "Esqueceu juros e aluguéis.",
+    "Somou só salários e juros."
+   ],
+   "c": 0,
+   "p": "Renda agregada = soma de todas as remunerações dos fatores.",
+   "ficha": {
+    "titulo": "Ótica da renda",
+    "topicos": [
+     {
+      "rotulo": "Fórmula",
+      "texto": "**Salários + juros + aluguéis + lucros**."
+     },
+     {
+      "rotulo": "Conta",
+      "texto": "400 + 60 + 40 + 150 = **650**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Lucro não entra na renda",
+      "porque": "lucro é a remuneração da **capacidade empresarial**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Despesa agregada: definição",
+   "d": "B",
+   "q": "Questão - Despesa Agregada\nA despesa agregada de uma economia aberta e com governo é dada por:",
+   "a": [
+    "Consumo + Investimento + Gastos do governo + Exportações - Importações.",
+    "Consumo + Poupança + Impostos + Exportações - Importações.",
+    "Salários + Juros + Aluguéis + Lucros pagos aos donos dos fatores.",
+    "Consumo + Investimento + Gastos do governo + Importações - Exportações.",
+    "Consumo + Investimento + Transferências + Exportações + Importações."
+   ],
+   "j": [
+    "É a soma dos gastos com bens e serviços finais: C + I + G + (X - M).",
+    "Poupança e impostos são destinos da renda, não gastos com produto.",
+    "Isso é a ótica da renda.",
+    "Inverteu exportações e importações.",
+    "Transferências não são compra de produto, e M subtrai."
+   ],
+   "c": 0,
+   "p": "DA = C + I + G + X - M.",
+   "ficha": {
+    "titulo": "Despesa agregada",
+    "topicos": [
+     {
+      "rotulo": "C",
+      "texto": "**Consumo** das famílias."
+     },
+     {
+      "rotulo": "I",
+      "texto": "**Investimento** das empresas."
+     },
+     {
+      "rotulo": "G",
+      "texto": "**Gastos** do governo com bens e serviços."
+     },
+     {
+      "rotulo": "X - M",
+      "texto": "Exportações **menos** importações."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Transferências entram em G",
+      "porque": "transferência **não** é compra de bem ou serviço."
+     }
+    ]
+   }
+  },
+  {
+   "s": "As três óticas (I a IV)",
+   "d": "I",
+   "q": "Questão - Agregados Macroeconômicos\nLeia as afirmativas:\nI. Pela ótica do produto, o PIB é a soma dos valores adicionados por todos os setores.\nII. Pela ótica da renda, o PIB é a soma de salários, juros, aluguéis e lucros.\nIII. Pela ótica da despesa, o PIB é C + I + G + (X - M).\nIV. As três óticas dão resultados diferentes, por isso é preciso escolher uma.\nEstão corretas as afirmativas:",
+   "v": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "ex": [
+    "valor adicionado",
+    "remunerações dos fatores",
+    "gastos finais",
+    "as três dão o mesmo valor"
+   ],
+   "p": "Produto ≡ Renda ≡ Despesa.",
+   "ficha": {
+    "titulo": "Três óticas, um valor",
+    "topicos": [
+     {
+      "rotulo": "Produto",
+      "texto": "Soma dos **valores adicionados**."
+     },
+     {
+      "rotulo": "Renda",
+      "texto": "**Salários + juros + aluguéis + lucros**."
+     },
+     {
+      "rotulo": "Despesa",
+      "texto": "**C + I + G + X - M**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Cada ótica dá um PIB diferente",
+      "porque": "por definição, são **iguais**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "As óticas de cálculo do PIB",
+   "d": "B",
+   "q": "Questão - Produto Agregado\nO PIB é uma importante variável macroeconômica que mede o valor de todos os bens e serviços finais produzidos em um país. Existem três óticas para o seu cálculo. São elas:",
+   "a": [
+    "Ótica do produto; ótica da renda; ótica da despesa.",
+    "Ótica do produto; ótica do lucro; ótica do consumo.",
+    "Ótica da renda; ótica fiscal; ótica monetária.",
+    "Ótica do capital; ótica do lucro; ótica da despesa.",
+    "Ótica do capital; ótica do consumo; ótica cambial."
+   ],
+   "j": [
+    "Produto (valor adicionado), renda (remunerações) e despesa ou dispêndio (gastos finais).",
+    "Lucro e consumo são só partes da renda e da despesa.",
+    "Fiscal e monetária não são óticas do PIB.",
+    "Capital e lucro não são óticas.",
+    "Não são óticas do PIB."
+   ],
+   "c": 0,
+   "p": "Produto, renda e despesa (dispêndio).",
+   "ficha": {
+    "titulo": "As 3 óticas do PIB",
+    "topicos": [
+     {
+      "rotulo": "Produto",
+      "texto": "Quanto se **produziu** (valor adicionado)."
+     },
+     {
+      "rotulo": "Renda",
+      "texto": "Quanto se **pagou** aos fatores."
+     },
+     {
+      "rotulo": "Despesa",
+      "texto": "Quanto se **gastou** em bens finais."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Uma das óticas é a do lucro",
+      "porque": "o lucro é **parte** da ótica da renda."
+     }
+    ]
+   }
+  },
+  {
+   "s": "O que entra no PIB (I a IV)",
+   "d": "I",
+   "q": "Questão - Produto Agregado\nLeia as afirmativas sobre o PIB de um ano:\nI. A compra de um carro novo, fabricado no país nesse ano, entra no PIB.\nII. A compra de um carro usado, fabricado anos antes, entra no PIB desse ano.\nIII. A aposentadoria paga pelo INSS entra no PIB como gasto do governo.\nIV. A consulta paga a um médico entra no PIB.\nEstão corretas as afirmativas:",
+   "v": [
+    true,
+    false,
+    false,
+    true
+   ],
+   "ex": [
+    "produção do ano",
+    "o carro usado já foi contado no ano em que foi feito",
+    "aposentadoria é transferência, não produção",
+    "serviço final produzido no ano"
+   ],
+   "p": "Entra só o que foi PRODUZIDO no período. Usados e transferências ficam fora.",
+   "ficha": {
+    "titulo": "Entra ou não no PIB",
+    "topicos": [
+     {
+      "rotulo": "Entra",
+      "texto": "Bens e serviços **finais produzidos no período** (carro novo, consulta)."
+     },
+     {
+      "rotulo": "Não entra",
+      "texto": "**Usados** (já contados), **transferências** (aposentadoria, bolsas), aplicações financeiras."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Aposentadoria entra em G",
+      "porque": "é **transferência**: ninguém produziu nada em troca."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Transferências do governo",
+   "d": "I",
+   "q": "Questão - Agregados e Governo\nPara a contabilidade social, qual das despesas do governo abaixo é considerada TRANSFERÊNCIA (e por isso não entra no PIB)?",
+   "a": [
+    "Pagamento de aposentadorias a servidores.",
+    "Salários dos professores das escolas públicas.",
+    "Manutenção de estradas e rodovias federais.",
+    "Compra de vacinas para uma campanha de saúde.",
+    "Construção de um novo hospital público."
+   ],
+   "j": [
+    "Aposentadoria é transferência: o governo paga sem receber um bem ou serviço em troca no período (resposta do livro).",
+    "Salário de professor paga um serviço prestado: é gasto do governo (G).",
+    "Manutenção é serviço produzido: G.",
+    "Vacinas são bens comprados: G.",
+    "Construção é investimento público."
+   ],
+   "c": 0,
+   "p": "Transferência = pagamento sem contrapartida de produção (aposentadoria, bolsa).",
+   "ficha": {
+    "titulo": "Gasto do governo x transferência",
+    "topicos": [
+     {
+      "rotulo": "Gasto (G)",
+      "texto": "Compra bens ou paga serviços: **entra** no PIB."
+     },
+     {
+      "rotulo": "Transferência",
+      "texto": "Paga **sem contrapartida** de produção: aposentadoria, bolsa-auxílio. **Não** entra."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Salário de professor público é transferência",
+      "porque": "paga um **serviço** prestado: é G."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Bem intermediário",
+   "d": "B",
+   "q": "Questão - Produto Agregado\nQual das compras abaixo NÃO entra diretamente no PIB, por ser um bem intermediário?",
+   "a": [
+    "A farinha que a padaria compra para fazer pães.",
+    "O pão que uma família compra na padaria.",
+    "O forno novo que a padaria compra para produzir.",
+    "O corte de cabelo que uma pessoa paga no salão.",
+    "A geladeira que uma família compra numa loja."
+   ],
+   "j": [
+    "A farinha é insumo: o valor dela já está no preço do pão.",
+    "O pão é bem final de consumo.",
+    "O forno é bem de capital (investimento): entra no PIB.",
+    "Serviço final de consumo.",
+    "Bem final de consumo."
+   ],
+   "c": 0,
+   "p": "Intermediário = usado para produzir outro bem e consumido no processo.",
+   "ficha": {
+    "titulo": "Intermediário x final",
+    "topicos": [
+     {
+      "rotulo": "Intermediário",
+      "texto": "Insumo **consumido** na produção (farinha, tecido)."
+     },
+     {
+      "rotulo": "Final",
+      "texto": "Consumo (pão) ou **bem de capital** (forno)."
+     },
+     {
+      "rotulo": "Atenção",
+      "texto": "Máquina **não** é intermediário: é investimento."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "O forno da padaria é bem intermediário",
+      "porque": "não é gasto na produção: é **bem de capital** (investimento)."
+     }
+    ]
+   }
+  },
+  {
+   "s": "PIB e PNB: definição",
+   "d": "I",
+   "q": "Questão - Produto Interno e Produto Nacional\nQual é a diferença entre o Produto Interno Bruto (PIB) e o Produto Nacional Bruto (PNB)?",
+   "a": [
+    "O PIB mede a produção no território; o PNB, a renda dos fatores dos residentes.",
+    "O PIB inclui a depreciação e o PNB não inclui a depreciação do capital.",
+    "O PIB é calculado a preços de mercado e o PNB, a custo de fatores.",
+    "O PIB inclui as exportações e o PNB inclui as importações do país.",
+    "O PIB mede só bens e o PNB mede bens e serviços do país."
+   ],
+   "j": [
+    "Interno = território. Nacional = fatores dos residentes. PNB = PIB - renda líquida enviada ao exterior (RLEE).",
+    "Isso é bruto x líquido.",
+    "Isso é preço de mercado x custo de fatores.",
+    "A diferença é a renda líquida de fatores externos, não X e M (o livro marca isso como erro).",
+    "Os dois incluem bens e serviços."
+   ],
+   "c": 0,
+   "p": "Interno x Nacional = renda líquida enviada ao exterior (RLEE).",
+   "ficha": {
+    "titulo": "Interno x Nacional",
+    "topicos": [
+     {
+      "rotulo": "Interno",
+      "texto": "Produzido **dentro do território**."
+     },
+     {
+      "rotulo": "Nacional",
+      "texto": "Renda dos fatores dos **residentes**, onde quer que estejam."
+     },
+     {
+      "rotulo": "Fórmula",
+      "texto": "**PNB = PIB - RLEE**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "PIB e PNB diferem pelas exportações e importações",
+      "porque": "diferem pela **renda líquida de fatores externos**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "PNB a partir do PIB (cálculo)",
+   "d": "I",
+   "q": "Questão - Produto Interno e Produto Nacional\nUm país tem PIB de R$ 1.000 bilhões. No ano, ele enviou R$ 80 bilhões de renda (lucros, juros) ao exterior e recebeu R$ 30 bilhões do exterior. Qual é a renda líquida enviada ao exterior (RLEE) e o PNB, respectivamente?",
+   "a": [
+    "R$ 50 bilhões; R$ 950 bilhões",
+    "R$ 50 bilhões; R$ 1.050 bilhões",
+    "R$ 110 bilhões; R$ 890 bilhões",
+    "R$ 80 bilhões; R$ 920 bilhões",
+    "R$ 30 bilhões; R$ 970 bilhões"
+   ],
+   "j": [
+    "RLEE = 80 - 30 = 50. PNB = PIB - RLEE = 1.000 - 50 = 950.",
+    "Somou a RLEE em vez de subtrair.",
+    "Somou enviado e recebido.",
+    "Esqueceu o que foi recebido.",
+    "Usou só o que foi recebido."
+   ],
+   "c": 0,
+   "p": "RLEE = enviada - recebida. PNB = PIB - RLEE.",
+   "ficha": {
+    "titulo": "Do PIB ao PNB",
+    "topicos": [
+     {
+      "rotulo": "RLEE",
+      "texto": "Enviada - recebida = 80 - 30 = **50**."
+     },
+     {
+      "rotulo": "PNB",
+      "texto": "PIB - RLEE = **950**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "PNB = PIB + RLEE",
+      "porque": "a renda **enviada** pertence a estrangeiros: subtrai."
+     }
+    ]
+   }
+  },
+  {
+   "s": "País que envia mais renda do que recebe",
+   "d": "I",
+   "q": "Questão - Produto Interno e Produto Nacional\nEm um país como o Brasil, que remete ao exterior mais renda (lucros, juros, royalties) do que recebe, tem-se:",
+   "a": [
+    "PIB maior que o PNB.",
+    "PIB menor que o PNB.",
+    "PIB igual ao PNB.",
+    "Importações maiores que exportações.",
+    "PIB a custo de fatores maior que o PIB a preços de mercado."
+   ],
+   "j": [
+    "PIB = PNB + RLEE. Se RLEE > 0, o PIB é maior (resposta do livro).",
+    "Seria o caso de quem recebe mais do que envia.",
+    "Só se a RLEE fosse zero.",
+    "Renda enviada não é importação de mercadorias.",
+    "Isso depende de impostos e subsídios, não da renda enviada."
+   ],
+   "c": 0,
+   "p": "Envia mais do que recebe → RLEE > 0 → PIB > PNB.",
+   "ficha": {
+    "titulo": "RLEE positiva",
+    "topicos": [
+     {
+      "rotulo": "Brasil",
+      "texto": "Envia mais renda do que recebe: **RLEE > 0**."
+     },
+     {
+      "rotulo": "Resultado",
+      "texto": "**PIB > PNB**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Enviar renda é o mesmo que importar",
+      "porque": "renda de fatores ≠ compra de **mercadorias**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Preço de mercado x custo de fatores (cálculo)",
+   "d": "I",
+   "q": "Questão - Agregados a Preços de Mercado e a Custo de Fatores\nO PIB a preços de mercado de um país é R$ 1.000 bilhões. Os impostos indiretos somam R$ 120 bilhões e os subsídios, R$ 20 bilhões. Qual é o PIB a custo de fatores?",
+   "a": [
+    "R$ 900 bilhões",
+    "R$ 1.100 bilhões",
+    "R$ 860 bilhões",
+    "R$ 880 bilhões",
+    "R$ 1.140 bilhões"
+   ],
+   "j": [
+    "PIBcf = PIBpm - impostos indiretos + subsídios = 1.000 - 120 + 20 = 900.",
+    "Somou os impostos e subtraiu os subsídios (caminho inverso).",
+    "Subtraiu os subsídios também.",
+    "Esqueceu de somar os subsídios.",
+    "Somou os dois."
+   ],
+   "c": 0,
+   "p": "pm = cf + impostos indiretos - subsídios.",
+   "ficha": {
+    "titulo": "pm x cf",
+    "topicos": [
+     {
+      "rotulo": "Preço de mercado",
+      "texto": "Inclui **impostos indiretos** e desconta **subsídios**."
+     },
+     {
+      "rotulo": "Custo de fatores",
+      "texto": "**PIBcf = PIBpm - Ti + Sub** = **900**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Para chegar ao custo de fatores, tiram-se os impostos diretos",
+      "porque": "são os **indiretos** (o livro marca isso como erro)."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Bruto x líquido (cálculo)",
+   "d": "B",
+   "q": "Questão - Produto Bruto e Líquido\nO PIB de um país é R$ 1.000 bilhões e a depreciação do capital (desgaste de máquinas e prédios) no ano foi de R$ 70 bilhões. Qual é o Produto Interno Líquido (PIL)?",
+   "a": [
+    "R$ 930 bilhões",
+    "R$ 1.070 bilhões",
+    "R$ 1.000 bilhões",
+    "R$ 700 bilhões",
+    "R$ 70 bilhões"
+   ],
+   "j": [
+    "PIL = PIB - depreciação = 1.000 - 70 = 930.",
+    "Somou a depreciação.",
+    "Esqueceu a depreciação.",
+    "Não há base para essa conta.",
+    "70 é a depreciação."
+   ],
+   "c": 0,
+   "p": "Líquido = bruto - depreciação.",
+   "ficha": {
+    "titulo": "Bruto x líquido",
+    "topicos": [
+     {
+      "rotulo": "Bruto",
+      "texto": "Inclui a **depreciação**."
+     },
+     {
+      "rotulo": "Líquido",
+      "texto": "**Bruto - depreciação**."
+     },
+     {
+      "rotulo": "Conta",
+      "texto": "1.000 - 70 = **930**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Líquido = bruto - impostos",
+      "porque": "bruto x líquido é sobre **depreciação**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Economia sem governo e sem exterior",
+   "d": "A",
+   "q": "Questão - Agregados Macroeconômicos\nSuponha uma economia em que não exista governo nem transações com o exterior. Então, sendo PIBpm o PIB a preços de mercado, PIBcf o PIB a custo de fatores e RNB a Renda Nacional Bruta:",
+   "a": [
+    "PIBpm = PIBcf = RNB",
+    "PIBpm > PIBcf > RNB",
+    "PIBpm < PIBcf < RNB",
+    "PIBpm = PIBcf > RNB",
+    "PIBpm = PIBcf < RNB"
+   ],
+   "j": [
+    "Sem governo não há impostos indiretos nem subsídios (pm = cf). Sem exterior não há renda enviada (interno = nacional). Tudo é igual (resposta do livro).",
+    "Sem impostos, pm e cf são iguais.",
+    "Sem impostos, pm e cf são iguais.",
+    "Sem exterior, interno e nacional são iguais.",
+    "Sem exterior, interno e nacional são iguais."
+   ],
+   "c": 0,
+   "p": "Sem governo: pm = cf. Sem exterior: interno = nacional.",
+   "ficha": {
+    "titulo": "Quando os agregados coincidem",
+    "topicos": [
+     {
+      "rotulo": "Sem governo",
+      "texto": "Sem impostos indiretos e subsídios: **pm = cf**."
+     },
+     {
+      "rotulo": "Sem exterior",
+      "texto": "Sem RLEE: **interno = nacional**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "PIBpm é sempre maior que PIBcf",
+      "porque": "só se houver **impostos indiretos** maiores que subsídios."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Do PNLcf ao PIBpm (cálculo)",
+   "d": "A",
+   "q": "Questão - Agregados Macroeconômicos\nNuma economia (valores hipotéticos), o Produto Nacional Líquido a custo de fatores é 300. Sabe-se que: renda líquida enviada ao exterior = 40; impostos indiretos = 60; subsídios = 10; depreciação = 50. Qual é o PIB a preços de mercado?",
+   "a": [
+    "440",
+    "360",
+    "400",
+    "460",
+    "340"
+   ],
+   "j": [
+    "PNLpm = 300 + 60 - 10 = 350. PNBpm = 350 + 50 = 400. PIBpm = 400 + 40 = 440 (mesmo caminho do livro).",
+    "Faltou somar a depreciação e a RLEE.",
+    "Faltou somar a RLEE (Nacional → Interno).",
+    "Somou os subsídios em vez de subtrair.",
+    "Subtraiu a RLEE em vez de somar."
+   ],
+   "c": 0,
+   "p": "Líquido → bruto: + depreciação. cf → pm: + Ti - Sub. Nacional → interno: + RLEE.",
+   "ficha": {
+    "titulo": "Caminho entre os agregados",
+    "topicos": [
+     {
+      "rotulo": "cf → pm",
+      "texto": "**+ impostos indiretos - subsídios**: 300 + 60 - 10 = 350."
+     },
+     {
+      "rotulo": "Líquido → bruto",
+      "texto": "**+ depreciação**: 350 + 50 = 400."
+     },
+     {
+      "rotulo": "Nacional → interno",
+      "texto": "**+ RLEE**: 400 + 40 = **440**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Para ir do nacional ao interno, subtrai a RLEE",
+      "porque": "PIB = PNB **+** RLEE."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Completar a tabela da despesa (cálculo)",
+   "d": "I",
+   "q": "Questão - Despesa Agregada\nA tabela mostra os componentes da despesa agregada de um país (em bilhões de R$). Calcule, respectivamente, os gastos do governo (G) e o saldo externo (X - M).",
+   "t": {
+    "headers": [
+     "Componente",
+     "Valor"
+    ],
+    "rows": [
+     [
+      "PIB",
+      "1.000"
+     ],
+     [
+      "Consumo das famílias (C)",
+      "600"
+     ],
+     [
+      "Investimento (I)",
+      "150"
+     ],
+     [
+      "Gastos do governo (G)",
+      ""
+     ],
+     [
+      "Exportações (X)",
+      "100"
+     ],
+     [
+      "Importações (M)",
+      "80"
+     ]
+    ]
+   },
+   "a": [
+    "230; 20",
+    "250; 20",
+    "230; 180",
+    "210; -20",
+    "250; -20"
+   ],
+   "j": [
+    "X - M = 100 - 80 = 20. G = 1.000 - 600 - 150 - 20 = 230.",
+    "Esqueceu de descontar o saldo externo.",
+    "Somou X e M.",
+    "Inverteu o saldo (M - X).",
+    "Errou os dois."
+   ],
+   "c": 0,
+   "p": "G = PIB - C - I - (X - M).",
+   "ficha": {
+    "titulo": "Achar o componente que falta",
+    "topicos": [
+     {
+      "rotulo": "Fórmula",
+      "texto": "**PIB = C + I + G + (X - M)**."
+     },
+     {
+      "rotulo": "Saldo externo",
+      "texto": "X - M = **20**."
+     },
+     {
+      "rotulo": "G",
+      "texto": "1.000 - 600 - 150 - 20 = **230**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "X - M = X + M",
+      "porque": "importações **subtraem**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Importações com sinal negativo (isto porque)",
+   "d": "I",
+   "q": "Questão - Despesa Agregada\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nNo cálculo do PIB pela ótica da despesa, as importações entram com sinal negativo.\nISTO PORQUE\nAs importações são bens e serviços produzidos fora do país, que já estão contados no consumo, no investimento ou no gasto do governo.",
+   "ip": [
+    true,
+    true,
+    true
+   ],
+   "ex": [
+    "PIB = C + I + G + X - M",
+    "C, I e G incluem gastos com produtos importados, que precisam ser retirados"
+   ],
+   "p": "M sai porque C, I e G incluem compras de produtos estrangeiros.",
+   "ficha": {
+    "titulo": "Por que - M",
+    "topicos": [
+     {
+      "rotulo": "Problema",
+      "texto": "C, I e G incluem compras de produtos **estrangeiros**."
+     },
+     {
+      "rotulo": "Solução",
+      "texto": "Subtrair **M** para ficar só com o produzido **no país**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Importações aumentam o PIB",
+      "porque": "foram produzidas **fora**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Bem usado no PIB (isto porque)",
+   "d": "I",
+   "q": "Questão - Produto Agregado\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nA venda de um apartamento usado, construído há dez anos, entra no PIB do ano em que foi vendido.\nISTO PORQUE\nO PIB mede apenas o que foi produzido no próprio período.",
+   "ip": [
+    false,
+    true,
+    false
+   ],
+   "ex": [
+    "o apartamento foi contado no PIB do ano em que foi construído",
+    "PIB = produção do período"
+   ],
+   "p": "Usado = produção de outro ano. Só a comissão do corretor (serviço) entra.",
+   "ficha": {
+    "titulo": "Bens usados e o PIB",
+    "topicos": [
+     {
+      "rotulo": "Usado",
+      "texto": "Já foi contado no ano em que foi **produzido**."
+     },
+     {
+      "rotulo": "O que entra",
+      "texto": "Só o **serviço** novo (ex.: comissão do corretor)."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Toda venda entra no PIB",
+      "porque": "só a **produção do período**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Variável microeconômica ou macroeconômica",
+   "d": "B",
+   "q": "Questão - Variáveis Macroeconômicas\nQual das variáveis abaixo é MACROECONÔMICA?",
+   "a": [
+    "A taxa de desemprego do país.",
+    "O preço do feijão numa feira.",
+    "A demanda por sapatos de uma loja.",
+    "O custo de produção de uma padaria.",
+    "O salário pago por uma empresa a um operário."
+   ],
+   "j": [
+    "Desemprego do país é um agregado: olha a economia como um todo.",
+    "Preço de um bem num mercado é micro.",
+    "Demanda de um bem numa loja é micro.",
+    "Custo de uma empresa é micro.",
+    "Salário de um trabalhador numa empresa é micro."
+   ],
+   "c": 0,
+   "p": "Macro = economia inteira (PIB, inflação, desemprego). Micro = mercados e agentes.",
+   "ficha": {
+    "titulo": "Micro x macro",
+    "topicos": [
+     {
+      "rotulo": "Macro",
+      "texto": "Agregados: **PIB, renda nacional, inflação, desemprego, investimento total**."
+     },
+     {
+      "rotulo": "Micro",
+      "texto": "Um **mercado**, uma **empresa**, um **consumidor**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "O preço de um bem é variável macro",
+      "porque": "é de **um** mercado: micro."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Macroeconomia e agregados (I, II, III)",
+   "d": "B",
+   "q": "Questão - Agregados Macroeconômicos\nAvalie as frases:\nI. A macroeconomia estuda a economia como um todo, por meio de grandes agregados.\nII. PIB, inflação e desemprego são exemplos de variáveis macroeconômicas.\nIII. O preço do tomate numa feira é um exemplo de variável macroeconômica.",
+   "v": [
+    true,
+    true,
+    false
+   ],
+   "ex": [
+    "é a definição de macro",
+    "são agregados",
+    "é preço de um mercado específico: micro"
+   ],
+   "p": "Macro = todo; micro = partes.",
+   "ficha": {
+    "titulo": "O que a macro estuda",
+    "topicos": [
+     {
+      "rotulo": "Macro",
+      "texto": "Economia **como um todo** (agregados)."
+     },
+     {
+      "rotulo": "Micro",
+      "texto": "**Mercados específicos**, empresas e consumidores."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Preço de um produto é macro",
+      "porque": "é de **um** mercado."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Trabalho doméstico e o PIB",
+   "d": "I",
+   "q": "Questão - Produto Agregado\nQual das atividades abaixo NÃO entra no PIB?",
+   "a": [
+    "Uma pessoa limpando a própria casa, sem receber por isso.",
+    "O serviço de uma faxineira contratada e paga por uma família.",
+    "A produção de móveis por uma fábrica para vender às famílias.",
+    "O serviço de transporte de passageiros de uma empresa de ônibus.",
+    "A construção de uma escola pública paga pelo governo."
+   ],
+   "j": [
+    "Trabalho doméstico não remunerado não passa pelo mercado e não é medido no PIB.",
+    "Serviço pago: entra.",
+    "Bem final produzido: entra.",
+    "Serviço final: entra.",
+    "Investimento público: entra."
+   ],
+   "c": 0,
+   "p": "O PIB mede produção de mercado; trabalho doméstico não pago fica de fora.",
+   "ficha": {
+    "titulo": "Limites do PIB",
+    "topicos": [
+     {
+      "rotulo": "Fica fora",
+      "texto": "Trabalho doméstico **não remunerado**, voluntariado."
+     },
+     {
+      "rotulo": "Entra",
+      "texto": "O mesmo serviço quando é **contratado e pago**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Todo trabalho entra no PIB",
+      "porque": "só o que tem **valor de mercado**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "PIB pela produção com consumo intermediário (cálculo)",
+   "d": "A",
+   "q": "Questão - Produto Agregado\nA tabela mostra o valor bruto da produção (VBP) e o consumo intermediário (CI) de cada setor de uma economia (em bilhões de R$). Calcule, respectivamente, o PIB e o valor adicionado pela indústria.",
+   "t": {
+    "headers": [
+     "Setor",
+     "VBP",
+     "Consumo intermediário",
+     "Valor adicionado"
+    ],
+    "rows": [
+     [
+      "Agropecuária",
+      "200",
+      "50",
+      "150"
+     ],
+     [
+      "Indústria",
+      "500",
+      "200",
+      ""
+     ],
+     [
+      "Serviços",
+      "400",
+      "100",
+      "300"
+     ]
+    ]
+   },
+   "a": [
+    "750; 300",
+    "1.100; 300",
+    "750; 500",
+    "1.100; 500",
+    "350; 300"
+   ],
+   "j": [
+    "Indústria: 500 - 200 = 300. PIB = 150 + 300 + 300 = 750.",
+    "1.100 é a soma dos VBP (dupla contagem).",
+    "500 é o VBP da indústria, não o valor adicionado.",
+    "Dupla contagem e VBP.",
+    "350 é a soma do consumo intermediário."
+   ],
+   "c": 0,
+   "p": "VA = VBP - consumo intermediário. PIB = soma dos VA.",
+   "ficha": {
+    "titulo": "PIB pelos setores",
+    "topicos": [
+     {
+      "rotulo": "VA",
+      "texto": "**VBP - consumo intermediário**."
+     },
+     {
+      "rotulo": "Indústria",
+      "texto": "500 - 200 = **300**."
+     },
+     {
+      "rotulo": "PIB",
+      "texto": "150 + 300 + 300 = **750**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "PIB = soma dos VBP",
+      "porque": "o VBP inclui insumos: **dupla contagem**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Gastos do governo (I, II, III)",
+   "d": "I",
+   "q": "Questão - Despesa Agregada\nSobre os gastos do governo (G) na despesa agregada, avalie as frases:\nI. O salário pago a uma professora da rede pública entra em G.\nII. A aposentadoria paga pelo INSS entra em G.\nIII. A compra de vacinas pelo Ministério da Saúde entra em G.",
+   "v": [
+    true,
+    false,
+    true
+   ],
+   "ex": [
+    "paga um serviço prestado",
+    "é transferência, sem contrapartida de produção",
+    "compra de bens"
+   ],
+   "p": "G = compras de bens e serviços. Transferências ficam fora.",
+   "ficha": {
+    "titulo": "O que é G",
+    "topicos": [
+     {
+      "rotulo": "Entra",
+      "texto": "**Salários de servidores ativos**, compras de bens, obras."
+     },
+     {
+      "rotulo": "Não entra",
+      "texto": "**Transferências**: aposentadorias, bolsas, auxílios."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Aposentadoria é gasto do governo no PIB",
+      "porque": "é **transferência**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Dupla contagem (isto porque)",
+   "d": "I",
+   "q": "Questão - Produto Agregado\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nSomar o valor das vendas do trigo, da farinha e do pão superestima o PIB.\nISTO PORQUE\nO valor do trigo já está incluído no preço da farinha, e o da farinha já está incluído no preço do pão.",
+   "ip": [
+    true,
+    true,
+    true
+   ],
+   "ex": [
+    "é a dupla contagem",
+    "é o motivo da dupla contagem"
+   ],
+   "p": "Somar vendas de toda a cadeia = contar insumos mais de uma vez.",
+   "ficha": {
+    "titulo": "Por que há dupla contagem",
+    "topicos": [
+     {
+      "rotulo": "Cadeia",
+      "texto": "Trigo → farinha → pão: cada preço **inclui** o anterior."
+     },
+     {
+      "rotulo": "Certo",
+      "texto": "Somar **valores adicionados** ou só o **bem final**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "As duas são verdadeiras, mas não se complementam",
+      "porque": "a segunda é **o motivo** da primeira."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Renda agregada (marque a incorreta)",
+   "d": "B",
+   "q": "Questão - Renda Agregada\nSobre a renda agregada, marque a opção INCORRETA:",
+   "a": [
+    "Os lucros das empresas não fazem parte da renda agregada.",
+    "Os salários pagos aos trabalhadores fazem parte da renda agregada.",
+    "Os aluguéis pagos pelo uso de imóveis fazem parte da renda agregada.",
+    "Os juros pagos pelo uso do capital fazem parte da renda agregada.",
+    "A renda agregada é igual ao produto agregado da economia."
+   ],
+   "j": [
+    "Esta é a INCORRETA: lucro é a remuneração da capacidade empresarial e faz parte da renda.",
+    "Verdadeira.",
+    "Verdadeira.",
+    "Verdadeira.",
+    "Verdadeira: produto ≡ renda."
+   ],
+   "c": 0,
+   "p": "Renda = salários + juros + aluguéis + lucros.",
+   "ficha": {
+    "titulo": "Componentes da renda agregada",
+    "topicos": [
+     {
+      "rotulo": "Quatro partes",
+      "texto": "**Salários, juros, aluguéis, lucros**."
+     },
+     {
+      "rotulo": "Identidade",
+      "texto": "Renda agregada = **produto agregado**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Lucro não é renda",
+      "porque": "é a renda do **empresário**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Identidade produto = renda = despesa (cálculo)",
+   "d": "B",
+   "q": "Questão - Agregados Macroeconômicos\nO produto agregado de uma economia, medido pela ótica da produção (soma dos valores adicionados), foi de R$ 800 bilhões no ano. Quanto valem, respectivamente, a renda agregada e a despesa agregada desse ano?",
+   "a": [
+    "R$ 800 bilhões; R$ 800 bilhões",
+    "R$ 800 bilhões; R$ 1.600 bilhões",
+    "R$ 400 bilhões; R$ 400 bilhões",
+    "Não dá para saber sem mais dados",
+    "R$ 1.600 bilhões; R$ 800 bilhões"
+   ],
+   "j": [
+    "Pela identidade produto ≡ renda ≡ despesa, os três valem 800.",
+    "A despesa é igual ao produto.",
+    "Não se divide o produto entre renda e despesa.",
+    "A identidade garante os valores.",
+    "A renda é igual ao produto."
+   ],
+   "c": 0,
+   "p": "Produto ≡ Renda ≡ Despesa.",
+   "ficha": {
+    "titulo": "Identidade macroeconômica",
+    "topicos": [
+     {
+      "rotulo": "Regra",
+      "texto": "**Produto = Renda = Despesa**."
+     },
+     {
+      "rotulo": "Uso",
+      "texto": "Sabendo **um**, sabe os **outros dois**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "A renda é metade do produto",
+      "porque": "todo o produto vira **renda**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "PIB com saldo externo negativo (cálculo)",
+   "d": "I",
+   "q": "Questão - Despesa Agregada\nUm país tem (em bilhões de R$): C = 700; I = 200; G = 250; X = 150; M = 300. Qual é o PIB e o saldo externo (X - M), respectivamente?",
+   "a": [
+    "1.000; -150",
+    "1.300; 150",
+    "1.600; -150",
+    "1.000; 150",
+    "1.150; -150"
+   ],
+   "j": [
+    "X - M = 150 - 300 = -150. PIB = 700 + 200 + 250 - 150 = 1.000.",
+    "Inverteu o saldo.",
+    "Somou X e M.",
+    "O saldo é negativo.",
+    "Esqueceu o saldo externo."
+   ],
+   "c": 0,
+   "p": "Saldo externo negativo reduz o PIB pela ótica da despesa.",
+   "ficha": {
+    "titulo": "Saldo externo negativo",
+    "topicos": [
+     {
+      "rotulo": "X - M",
+      "texto": "150 - 300 = **-150**."
+     },
+     {
+      "rotulo": "PIB",
+      "texto": "700 + 200 + 250 - 150 = **1.000**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Saldo externo é sempre positivo",
+      "porque": "se M > X, é **negativo**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Produto per capita (cálculo)",
+   "d": "B",
+   "q": "Questão - Produto Agregado\nUm país tem PIB de R$ 2.000 bilhões e população de 200 milhões de pessoas. Qual é o PIB per capita?",
+   "a": [
+    "R$ 10.000,00",
+    "R$ 1.000,00",
+    "R$ 100.000,00",
+    "R$ 10,00",
+    "R$ 400.000,00"
+   ],
+   "j": [
+    "PIB per capita = 2.000.000.000.000 ÷ 200.000.000 = 10.000.",
+    "Errou as casas.",
+    "Errou as casas.",
+    "Dividiu bilhões por milhões sem converter.",
+    "Multiplicou em vez de dividir."
+   ],
+   "c": 0,
+   "p": "Per capita = total ÷ população.",
+   "ficha": {
+    "titulo": "PIB per capita",
+    "topicos": [
+     {
+      "rotulo": "Fórmula",
+      "texto": "**PIB ÷ população**."
+     },
+     {
+      "rotulo": "Conta",
+      "texto": "2.000 bi ÷ 200 mi = **10.000**."
+     },
+     {
+      "rotulo": "Limite",
+      "texto": "É uma **média**: não mostra a distribuição da renda."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "PIB per capita mostra como a renda está distribuída",
+      "porque": "é só uma **média**."
+     }
+    ]
+   }
+  }
+ ]
+}

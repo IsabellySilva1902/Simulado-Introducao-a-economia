@@ -83,7 +83,7 @@
       <span class="text-2xl" aria-hidden="true">📈</span>
       <div>
         <h1 class="font-bold text-lg leading-tight">Simulado de {{NOME}}</h1>
-        <p class="text-xs text-slate-500 dark:text-slate-400 leading-tight">Estilo ENAMED / prova de residência</p>
+        <p id="header-sub" class="text-xs text-slate-500 dark:text-slate-400 leading-tight"></p>
       </div>
     </div>
     <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
@@ -108,6 +108,11 @@
 
   <!-- ===================== HOME ===================== -->
   <section id="screen-home" class="screen active fade-in">
+
+    <div class="mb-6">
+      <p class="text-sm font-medium text-slate-600 dark:text-slate-300 mb-2">Qual prova você quer treinar?</p>
+      <div id="prova-switch" class="grid grid-cols-2 gap-2"></div>
+    </div>
 
     <div id="resume-banner" class="hidden mb-6 rounded-xl border border-amber-300 bg-amber-50 dark:bg-amber-900/30 dark:border-amber-700 p-4 flex flex-col sm:flex-row sm:items-center gap-3 justify-between">
       <div>
@@ -425,6 +430,10 @@
     </div>
     <div class="space-y-4 text-sm text-slate-600 dark:text-slate-300">
       <div>
+        <p class="font-medium text-slate-800 dark:text-slate-100">0. Escolha a prova</p>
+        <p>No topo da página inicial, toque em <strong>Prova 2</strong> ou <strong>Prova 3</strong>. Cada prova tem suas questões e guarda o seu próprio progresso (Exportar e Apagar valem só para a prova escolhida).</p>
+      </div>
+      <div>
         <p class="font-medium text-slate-800 dark:text-slate-100">1. Escolha os assuntos</p>
         <p>Marque só os assuntos que quer treinar, ou use "Marcar todos".</p>
       </div>
@@ -491,7 +500,17 @@
    ========================================================================= */
 </script>
 <script>
-const QUESTIONS_DATABASE = {{BANCO}};
+const BANCO_COMPLETO = {{BANCO}};
+/* Prova escolhida (botões Prova 2 / Prova 3): vem de ?prova=N ou da última escolha salva. */
+const PROVAS = {{PROVAS}};
+const PROVA_ATUAL = (function () {
+  const ids = PROVAS.map((p) => p.id);
+  const u = new URLSearchParams(location.search).get("prova");
+  if (ids.includes(u)) { try { localStorage.setItem("simfc_{{STORAGE}}_prova", u); } catch (e) {} return u; }
+  try { const s = localStorage.getItem("simfc_{{STORAGE}}_prova"); if (ids.includes(s)) return s; } catch (e) {}
+  return PROVAS[PROVAS.length - 1].id;
+})();
+const QUESTIONS_DATABASE = BANCO_COMPLETO.filter((q) => q.prova === PROVA_ATUAL);
 </script>
 <script>
 /* =========================================================================
@@ -503,7 +522,7 @@ const QUESTIONS_DATABASE = {{BANCO}};
 /* =========================================================================
    0. CONSTANTES / STORAGE
    ========================================================================= */
-const STORAGE_SUBJECT = "{{STORAGE}}"; // identificador unico: isola o localStorage entre simulados hospedados no mesmo dominio
+const STORAGE_SUBJECT = PROVA_ATUAL === PROVAS[0].id ? "{{STORAGE}}" : "{{STORAGE}}-p" + PROVA_ATUAL; // identificador unico: isola o localStorage entre simulados hospedados no mesmo dominio
 const LS_KEYS = {
   seen: `simfc_${STORAGE_SUBJECT}_seen_ids`,
   history: `simfc_${STORAGE_SUBJECT}_history`,
@@ -516,6 +535,24 @@ const LS_KEYS = {
   soProf: `simfc_${STORAGE_SUBJECT}_so_prof`, // caixinha "so estilo do professor" marcada
 };
 const HISTORY_MAX = 50;
+
+(function desenharProvas() {
+  const box = document.getElementById("prova-switch");
+  const atual = PROVAS.find((p) => p.id === PROVA_ATUAL);
+  document.getElementById("header-sub").textContent = atual.titulo + " · " + atual.sub;
+  box.innerHTML = PROVAS.map((p) => {
+    const on = p.id === PROVA_ATUAL;
+    return `<button type="button" data-prova="${p.id}" class="text-left rounded-xl border-2 px-4 py-3 transition-colors ${on
+      ? "border-brand-600 bg-brand-50 dark:bg-brand-900/30" : "border-slate-200 dark:border-slate-700 hover:border-brand-400"}">
+      <span class="block font-semibold ${on ? "text-brand-700 dark:text-brand-300" : ""}">${on ? "✅ " : ""}${p.titulo}</span>
+      <span class="block text-xs text-slate-500 dark:text-slate-400">${p.sub} · ${BANCO_COMPLETO.filter((q) => q.prova === p.id).length} questões</span>
+    </button>`;
+  }).join("");
+  box.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
+    if (b.dataset.prova === PROVA_ATUAL) return;
+    const u = new URL(location.href); u.searchParams.set("prova", b.dataset.prova); location.href = u.toString();
+  }));
+})();
 
 function lsGet(key, fallback) {
   try {
@@ -2227,7 +2264,7 @@ function exportProgress() {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = `progresso-{{STORAGE}}-${new Date().toISOString().slice(0, 10)}.json`;
+  a.download = `progresso-${STORAGE_SUBJECT}-${new Date().toISOString().slice(0, 10)}.json`;
   a.click();
   URL.revokeObjectURL(url);
   toast("Progresso exportado.", "ok");

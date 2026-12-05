@@ -1,0 +1,833 @@
+{
+ "assunto": "invpoup",
+ "category": "Investimento e poupança agregada",
+ "prefixo": "P3I",
+ "fonte": "Vasconcellos, Economia Micro e Macro, cap. 9 (questão 1 e adicional 1) e cap. 10 (questão 2) · modelo: provas antigas da disciplina.",
+ "questoes": [
+  {
+   "s": "Investimento: definição",
+   "d": "B",
+   "q": "Questão - Conceito de Investimento\nEm macroeconomia, investimento significa:",
+   "a": [
+    "Gasto em máquinas, construções e aumento dos estoques das empresas.",
+    "Compra de ações, títulos ou poupança feita pelas famílias nos bancos.",
+    "Qualquer gasto das famílias com bens que duram muitos anos.",
+    "Dinheiro guardado em casa ou na conta corrente para usar no futuro.",
+    "Pagamento de salários, juros e aluguéis às famílias pelas empresas."
+   ],
+   "j": [
+    "Investimento = aumento do estoque de capital físico: formação bruta de capital fixo + variação de estoques.",
+    "Aplicação financeira não é investimento no sentido macroeconômico (o livro marca isso como erro).",
+    "Bens duráveis das famílias (geladeira, carro) são consumo.",
+    "Isso é poupança/entesouramento.",
+    "Isso é renda dos fatores."
+   ],
+   "c": 0,
+   "p": "Investimento macro = capital físico (máquinas, construções) + estoques.",
+   "ficha": {
+    "titulo": "O que é investimento",
+    "topicos": [
+     {
+      "rotulo": "É",
+      "texto": "**Formação bruta de capital fixo** (máquinas, equipamentos, construções) + **variação de estoques**."
+     },
+     {
+      "rotulo": "Não é",
+      "texto": "Compra de **ações, títulos**, depósitos: são aplicações financeiras."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Comprar ações é investimento",
+      "porque": "só troca a posse de um papel; **não cria capital físico**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "O que não é investimento",
+   "d": "B",
+   "q": "Questão - Conceito de Investimento\nQual das operações abaixo NÃO é investimento no sentido da contabilidade social?",
+   "a": [
+    "Uma pessoa compra ações de uma empresa na bolsa de valores.",
+    "Uma fábrica compra uma máquina nova para a linha de produção.",
+    "Uma construtora ergue um prédio novo de escritórios.",
+    "Um supermercado aumenta o estoque de mercadorias no fim do ano.",
+    "Uma empresa de ônibus compra novos ônibus para a frota."
+   ],
+   "j": [
+    "Compra de ações é aplicação financeira: não aumenta o estoque de capital do país.",
+    "Máquina nova: investimento.",
+    "Construção nova: investimento.",
+    "Variação de estoques: investimento.",
+    "Ônibus novos são bens de capital: investimento."
+   ],
+   "c": 0,
+   "p": "Aplicação financeira ≠ investimento.",
+   "ficha": {
+    "titulo": "Investimento x aplicação financeira",
+    "topicos": [
+     {
+      "rotulo": "Investimento",
+      "texto": "Cria **capital físico** ou aumenta **estoques**."
+     },
+     {
+      "rotulo": "Aplicação financeira",
+      "texto": "Ações, títulos, CDB: **não** é investimento na macro."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Investir na bolsa é investimento macroeconômico",
+      "porque": "no sentido da contabilidade social, **não**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Classificar investimento (I a IV)",
+   "d": "I",
+   "q": "Questão - Conceito de Investimento\nLeia as afirmativas e identifique o que é investimento no sentido macroeconômico:\nI. Uma empresa compra um computador novo para o escritório.\nII. Uma família compra títulos do Tesouro Direto.\nIII. Uma indústria constrói um novo galpão.\nIV. Uma loja aumenta o estoque de mercadorias.\nSão investimento as situações:",
+   "v": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "ex": [
+    "bem de capital",
+    "aplicação financeira",
+    "construção nova",
+    "variação de estoques"
+   ],
+   "p": "Investimento: bens de capital, construções e estoques.",
+   "ficha": {
+    "titulo": "Teste: cria capital ou estoque?",
+    "topicos": [
+     {
+      "rotulo": "Sim",
+      "texto": "Computador, galpão, máquinas, **aumento de estoques**."
+     },
+     {
+      "rotulo": "Não",
+      "texto": "**Títulos, ações**, poupança no banco."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Comprar títulos do Tesouro é investimento",
+      "porque": "é **aplicação financeira**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Formação de capital = investimento líquido",
+   "d": "I",
+   "q": "Questão - Investimento\nEm Economia, \"formação de capital\" significa especificamente:",
+   "a": [
+    "Investimento líquido.",
+    "Poupança das famílias.",
+    "Compra de qualquer mercadoria nova.",
+    "Venda de novas ações ao público.",
+    "Tomada de dinheiro emprestado."
+   ],
+   "j": [
+    "Formação de capital = investimento menos a depreciação do período (resposta do livro).",
+    "Poupança financia o investimento, mas não é formação de capital.",
+    "Mercadoria de consumo não é capital.",
+    "Emissão de ações é operação financeira.",
+    "Empréstimo é operação financeira."
+   ],
+   "c": 0,
+   "p": "Formação de capital = investimento líquido = bruto - depreciação.",
+   "ficha": {
+    "titulo": "Formação de capital",
+    "topicos": [
+     {
+      "rotulo": "Definição",
+      "texto": "**Investimento líquido**."
+     },
+     {
+      "rotulo": "Conta",
+      "texto": "**Investimento bruto - depreciação**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Formação de capital é poupança",
+      "porque": "poupança **financia**; formação de capital é o **investimento líquido**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Investimento bruto e líquido (cálculo)",
+   "d": "I",
+   "q": "Questão - Investimento\nNum ano, as empresas de um país fizeram R$ 200 bilhões de formação bruta de capital fixo e aumentaram seus estoques em R$ 30 bilhões. A depreciação do capital foi de R$ 50 bilhões. Qual é o investimento bruto e o investimento líquido, respectivamente?",
+   "a": [
+    "R$ 230 bilhões; R$ 180 bilhões",
+    "R$ 200 bilhões; R$ 150 bilhões",
+    "R$ 230 bilhões; R$ 280 bilhões",
+    "R$ 180 bilhões; R$ 230 bilhões",
+    "R$ 280 bilhões; R$ 230 bilhões"
+   ],
+   "j": [
+    "Bruto = FBCF + estoques = 200 + 30 = 230. Líquido = 230 - 50 = 180.",
+    "Faltou a variação de estoques.",
+    "Somou a depreciação em vez de subtrair.",
+    "Trocou bruto e líquido.",
+    "Somou a depreciação ao bruto."
+   ],
+   "c": 0,
+   "p": "Bruto = FBCF + Δestoques. Líquido = bruto - depreciação.",
+   "ficha": {
+    "titulo": "Investimento bruto x líquido",
+    "topicos": [
+     {
+      "rotulo": "Bruto",
+      "texto": "**FBCF + variação de estoques** = 230."
+     },
+     {
+      "rotulo": "Líquido",
+      "texto": "**Bruto - depreciação** = 180."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Estoques não entram no investimento",
+      "porque": "variação de estoques **é** investimento."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Investimento igual à depreciação (isto porque)",
+   "d": "I",
+   "q": "Questão - Investimento\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nSe o investimento bruto de um ano é igual à depreciação, o estoque de capital do país não aumenta.\nISTO PORQUE\nNesse caso, o investimento líquido é igual a zero: o investimento só repõe o capital desgastado.",
+   "ip": [
+    true,
+    true,
+    true
+   ],
+   "ex": [
+    "o estoque fica igual",
+    "líquido = bruto - depreciação = 0"
+   ],
+   "p": "Investimento líquido = variação do estoque de capital.",
+   "ficha": {
+    "titulo": "Investimento de reposição",
+    "topicos": [
+     {
+      "rotulo": "Bruto = depreciação",
+      "texto": "Só **repõe** o desgaste."
+     },
+     {
+      "rotulo": "Líquido = 0",
+      "texto": "Estoque de capital **não cresce**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Todo investimento aumenta o estoque de capital",
+      "porque": "a parte que **repõe** a depreciação não aumenta."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Poupança: definição",
+   "d": "B",
+   "q": "Questão - Poupança Agregada\nNuma economia sem governo, a poupança das famílias é:",
+   "a": [
+    "A parte da renda que não é gasta com consumo (S = Y - C).",
+    "O dinheiro que as empresas gastam com máquinas e construções.",
+    "O total da renda recebida pelas famílias no período.",
+    "A soma de todos os bens que as famílias possuem.",
+    "O dinheiro que o país recebe do exterior pelas exportações."
+   ],
+   "j": [
+    "Poupança = renda - consumo.",
+    "Isso é investimento.",
+    "Isso é a renda total (Y).",
+    "Isso é riqueza, um estoque.",
+    "Isso são exportações."
+   ],
+   "c": 0,
+   "p": "S = Y - C.",
+   "ficha": {
+    "titulo": "Poupança",
+    "topicos": [
+     {
+      "rotulo": "Fórmula",
+      "texto": "**S = Y - C** (sem governo)."
+     },
+     {
+      "rotulo": "Tipo",
+      "texto": "É um **fluxo** (por período)."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Poupança é o que as empresas gastam em máquinas",
+      "porque": "isso é **investimento**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Poupança e investimento (cálculo)",
+   "d": "B",
+   "q": "Questão - Poupança e Investimento\nNuma economia fechada e sem governo, a renda é de R$ 800 bilhões e o consumo, de R$ 600 bilhões. Qual é a poupança e o investimento, respectivamente?",
+   "a": [
+    "R$ 200 bilhões; R$ 200 bilhões",
+    "R$ 200 bilhões; R$ 600 bilhões",
+    "R$ 600 bilhões; R$ 200 bilhões",
+    "R$ 1.400 bilhões; R$ 200 bilhões",
+    "R$ 200 bilhões; R$ 800 bilhões"
+   ],
+   "j": [
+    "S = 800 - 600 = 200. Em economia fechada e sem governo, I = S = 200.",
+    "600 é o consumo.",
+    "Trocou: 600 é consumo.",
+    "Somou renda e consumo.",
+    "800 é a renda."
+   ],
+   "c": 0,
+   "p": "Fechada e sem governo: I = S = Y - C.",
+   "ficha": {
+    "titulo": "I = S na economia simples",
+    "topicos": [
+     {
+      "rotulo": "Poupança",
+      "texto": "800 - 600 = **200**."
+     },
+     {
+      "rotulo": "Investimento",
+      "texto": "**I = S** = 200."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "O investimento é o consumo",
+      "porque": "investimento é a produção **não consumida**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Identidade I = S (isto porque)",
+   "d": "I",
+   "q": "Questão - Poupança e Investimento\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nNuma economia fechada e sem governo, o investimento é igual à poupança.\nISTO PORQUE\nA parte da produção que não é consumida é o investimento, e a parte da renda que não é consumida é a poupança; como produto = renda, as duas são iguais.",
+   "ip": [
+    true,
+    true,
+    true
+   ],
+   "ex": [
+    "é a identidade I = S",
+    "Y = C + I e Y = C + S, logo I = S"
+   ],
+   "p": "Y = C + I (produto) e Y = C + S (renda) → I = S.",
+   "ficha": {
+    "titulo": "Por que I = S",
+    "topicos": [
+     {
+      "rotulo": "Produto",
+      "texto": "**Y = C + I**."
+     },
+     {
+      "rotulo": "Renda",
+      "texto": "**Y = C + S**."
+     },
+     {
+      "rotulo": "Logo",
+      "texto": "**I = S** (fechada e sem governo)."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "I = S vale em qualquer economia",
+      "porque": "com governo e exterior entram **Sg** e **Sext**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Poupança privada, do governo e investimento (cálculo)",
+   "d": "A",
+   "q": "Questão - Poupança Agregada\nNuma economia fechada com governo (em bilhões de R$): renda (Y) = 1.000; consumo (C) = 600; impostos (T) = 200; gastos do governo (G) = 250. Calcule, respectivamente, a poupança privada, a poupança do governo e o investimento.",
+   "a": [
+    "200; -50; 150",
+    "400; -50; 350",
+    "200; 50; 250",
+    "400; 50; 450",
+    "200; -50; 250"
+   ],
+   "j": [
+    "Sp = Y - T - C = 1.000 - 200 - 600 = 200. Sg = T - G = 200 - 250 = -50. I = Sp + Sg = 150.",
+    "Esqueceu de tirar os impostos da renda das famílias.",
+    "Sg é T - G = -50 (déficit).",
+    "Errou Sp e o sinal de Sg.",
+    "I = 200 + (-50) = 150."
+   ],
+   "c": 0,
+   "p": "Sp = Y - T - C; Sg = T - G; I = Sp + Sg.",
+   "ficha": {
+    "titulo": "Poupança com governo",
+    "topicos": [
+     {
+      "rotulo": "Privada",
+      "texto": "**Sp = Y - T - C** = 200."
+     },
+     {
+      "rotulo": "Governo",
+      "texto": "**Sg = T - G** = -50 (déficit)."
+     },
+     {
+      "rotulo": "Investimento",
+      "texto": "**I = Sp + Sg** = 150."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Déficit do governo aumenta a poupança",
+      "porque": "déficit é poupança do governo **negativa**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Poupança externa (I, II, III)",
+   "d": "A",
+   "q": "Questão - Poupança Agregada\nNuma economia aberta, avalie as frases:\nI. O investimento pode ser financiado pela poupança privada, pela poupança do governo e pela poupança externa.\nII. A poupança externa aparece quando o país gasta mais com o exterior do que recebe (déficit externo).\nIII. O investimento só pode ser financiado pela poupança das famílias do próprio país.",
+   "v": [
+    true,
+    true,
+    false
+   ],
+   "ex": [
+    "I = Sp + Sg + Sext",
+    "o resto do mundo financia o país",
+    "governo e exterior também financiam"
+   ],
+   "p": "I = Sp + Sg + Sext.",
+   "ficha": {
+    "titulo": "As três poupanças",
+    "topicos": [
+     {
+      "rotulo": "Privada",
+      "texto": "**Famílias e empresas**."
+     },
+     {
+      "rotulo": "Governo",
+      "texto": "**T - G**."
+     },
+     {
+      "rotulo": "Externa",
+      "texto": "Déficit externo: o resto do mundo **financia** o país."
+     },
+     {
+      "rotulo": "Identidade",
+      "texto": "**I = Sp + Sg + Sext**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Só a poupança das famílias financia o investimento",
+      "porque": "também a do **governo** e a **externa**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Poupança é fluxo, riqueza é estoque",
+   "d": "I",
+   "q": "Questão - Poupança Agregada\nMarque a opção CORRETA sobre poupança e riqueza:",
+   "a": [
+    "A poupança é um fluxo de um período; a riqueza acumulada é um estoque.",
+    "A poupança é um estoque; a riqueza acumulada é um fluxo de um período.",
+    "A poupança e a riqueza são a mesma coisa, só com nomes diferentes.",
+    "A poupança só existe quando o dinheiro fica parado em casa.",
+    "A poupança de um ano é sempre igual ao total de riqueza do país."
+   ],
+   "j": [
+    "Poupança = parte da renda de um período não consumida (fluxo). Riqueza = o acumulado numa data (estoque).",
+    "Inverteu.",
+    "São diferentes: uma alimenta a outra.",
+    "Poupança pode estar aplicada, inclusive em bancos.",
+    "A riqueza é o acumulado de muitos anos."
+   ],
+   "c": 0,
+   "p": "Fluxo (poupança) alimenta o estoque (riqueza).",
+   "ficha": {
+    "titulo": "Poupança x riqueza",
+    "topicos": [
+     {
+      "rotulo": "Poupança",
+      "texto": "**Fluxo**: por período."
+     },
+     {
+      "rotulo": "Riqueza",
+      "texto": "**Estoque**: numa data."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Poupança é estoque",
+      "porque": "é medida **por período**: fluxo."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Variação de estoques (cálculo)",
+   "d": "I",
+   "q": "Questão - Investimento\nUma fábrica produziu 100 geladeiras no ano, cada uma valendo R$ 2.000,00, e vendeu 80. As 20 que sobraram ficaram em estoque. Qual é o valor da produção da fábrica no ano e quanto dela é investimento em estoques, respectivamente?",
+   "a": [
+    "R$ 200.000,00; R$ 40.000,00",
+    "R$ 160.000,00; R$ 40.000,00",
+    "R$ 200.000,00; R$ 0,00",
+    "R$ 160.000,00; R$ 0,00",
+    "R$ 200.000,00; R$ 160.000,00"
+   ],
+   "j": [
+    "Produção = 100 × 2.000 = 200.000. O que não foi vendido (20 × 2.000 = 40.000) é investimento em estoques.",
+    "O PIB mede a produção (100), não só as vendas.",
+    "O estoque acumulado é investimento.",
+    "Errou os dois.",
+    "160.000 são as vendas (consumo)."
+   ],
+   "c": 0,
+   "p": "Produzido e não vendido = investimento em estoques.",
+   "ficha": {
+    "titulo": "Estoques são investimento",
+    "topicos": [
+     {
+      "rotulo": "Produção",
+      "texto": "100 × 2.000 = **200.000**."
+     },
+     {
+      "rotulo": "Vendas",
+      "texto": "80 × 2.000 = 160.000 (consumo)."
+     },
+     {
+      "rotulo": "Estoques",
+      "texto": "20 × 2.000 = **40.000** (investimento)."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "O que não foi vendido não entra no PIB",
+      "porque": "entra como **investimento em estoques**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Imóvel residencial novo",
+   "d": "A",
+   "q": "Questão - Investimento\nNa contabilidade social, como é classificada a construção de uma casa nova, comprada por uma família no ano em que foi construída?",
+   "a": [
+    "Investimento (construção nova aumenta o estoque de capital).",
+    "Consumo das famílias, como a compra de uma geladeira.",
+    "Transferência, porque a família só troca dinheiro pela casa.",
+    "Aplicação financeira, porque o imóvel pode ser vendido depois.",
+    "Não entra no PIB, porque a casa vai durar muitos anos."
+   ],
+   "j": [
+    "Construções novas, inclusive residenciais, fazem parte da formação bruta de capital fixo.",
+    "Bens duráveis como geladeira são consumo; construções são investimento.",
+    "Houve produção de um bem novo.",
+    "Imóvel é bem real, não financeiro.",
+    "Entra no ano em que foi construída."
+   ],
+   "c": 0,
+   "p": "Construção nova = formação bruta de capital fixo.",
+   "ficha": {
+    "titulo": "Construção nova",
+    "topicos": [
+     {
+      "rotulo": "Classificação",
+      "texto": "**Investimento** (FBCF)."
+     },
+     {
+      "rotulo": "Atenção",
+      "texto": "Imóvel **usado** não entra no PIB do ano."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Casa nova é consumo das famílias",
+      "porque": "construção nova é **investimento**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Quem poupa e quem investe (I, II, III)",
+   "d": "A",
+   "q": "Questão - Poupança e Investimento\nAvalie as frases:\nI. Quem decide poupar são, principalmente, as famílias.\nII. Quem decide investir são, principalmente, as empresas.\nIII. Como poupança e investimento são decididos sempre pelas mesmas pessoas, os valores planejados são sempre iguais.",
+   "v": [
+    true,
+    true,
+    false
+   ],
+   "ex": [
+    "poupança vem da renda das famílias",
+    "investimento é decisão das empresas",
+    "são decididos por agentes diferentes; o planejado pode diferir, só o realizado se iguala"
+   ],
+   "p": "Agentes diferentes poupam e investem; o sistema financeiro faz a ponte.",
+   "ficha": {
+    "titulo": "Poupar e investir: agentes diferentes",
+    "topicos": [
+     {
+      "rotulo": "Famílias",
+      "texto": "**Poupam**."
+     },
+     {
+      "rotulo": "Empresas",
+      "texto": "**Investem**."
+     },
+     {
+      "rotulo": "Planejado x realizado",
+      "texto": "O **planejado** pode diferir; o **realizado** é sempre igual (identidade)."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Poupança e investimento planejados são sempre iguais",
+      "porque": "são decididos por **agentes diferentes**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Desejo de poupar mais",
+   "d": "A",
+   "q": "Questão - Poupança e Investimento\nNuma economia em que o investimento não depende da renda, os indivíduos passam a desejar poupar mais em todos os níveis de renda. No novo equilíbrio:",
+   "a": [
+    "A renda diminui e a poupança realizada fica igual à de antes.",
+    "A renda e a poupança realizada aumentam juntas.",
+    "O investimento realizado fica maior que a poupança realizada.",
+    "O investimento realizado fica menor que a poupança realizada.",
+    "A poupança aumenta e o consumo cai, mas a renda fica igual."
+   ],
+   "j": [
+    "Com investimento constante, a poupança realizada tem de continuar igual a ele. Poupar mais reduz o consumo e a renda cai até a poupança voltar ao mesmo valor (resposta do livro).",
+    "A renda cai, não sobe.",
+    "No equilíbrio, I = S.",
+    "No equilíbrio, I = S.",
+    "A renda não fica igual: ela cai."
+   ],
+   "c": 0,
+   "p": "Paradoxo da parcimônia: tentar poupar mais derruba a renda, e a poupança final não muda.",
+   "ficha": {
+    "titulo": "Paradoxo da parcimônia",
+    "topicos": [
+     {
+      "rotulo": "Desejo",
+      "texto": "Poupar **mais** em cada nível de renda."
+     },
+     {
+      "rotulo": "Efeito",
+      "texto": "Consumo cai → **renda cai**."
+     },
+     {
+      "rotulo": "Resultado",
+      "texto": "Poupança **realizada** = investimento, que não mudou."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Poupar mais aumenta a renda do país",
+      "porque": "sem mais investimento, a renda **cai**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Depreciação: definição",
+   "d": "B",
+   "q": "Questão - Investimento\nNa contabilidade social, depreciação é:",
+   "a": [
+    "O desgaste das máquinas e prédios durante o período.",
+    "A queda do valor da moeda por causa da inflação no período.",
+    "A queda dos preços das ações das empresas na bolsa de valores.",
+    "A diferença entre o que o país exporta e o que importa.",
+    "O dinheiro que as famílias deixam de gastar com consumo."
+   ],
+   "j": [
+    "Depreciação = perda de valor do capital pelo uso e pelo tempo. É o que separa o bruto do líquido.",
+    "Isso é perda de poder de compra (inflação).",
+    "Isso é desvalorização financeira.",
+    "Isso é saldo comercial.",
+    "Isso é poupança."
+   ],
+   "c": 0,
+   "p": "Depreciação = desgaste do capital → bruto - depreciação = líquido.",
+   "ficha": {
+    "titulo": "Depreciação",
+    "topicos": [
+     {
+      "rotulo": "O que é",
+      "texto": "**Desgaste** do capital no período."
+     },
+     {
+      "rotulo": "Uso",
+      "texto": "**Líquido = bruto - depreciação** (produto e investimento)."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Depreciação é a inflação",
+      "porque": "é o **desgaste** do capital físico."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Estoque de capital no fim do ano (cálculo)",
+   "d": "I",
+   "q": "Questão - Investimento\nA tabela mostra dados de um país (em bilhões de R$). Calcule, respectivamente, o investimento líquido e o estoque de capital no fim do ano.",
+   "t": {
+    "headers": [
+     "Item",
+     "Valor"
+    ],
+    "rows": [
+     [
+      "Estoque de capital no início do ano",
+      "1.000"
+     ],
+     [
+      "Investimento bruto no ano",
+      "150"
+     ],
+     [
+      "Depreciação no ano",
+      "60"
+     ]
+    ]
+   },
+   "a": [
+    "90; 1.090",
+    "150; 1.150",
+    "90; 1.150",
+    "210; 1.210",
+    "60; 1.060"
+   ],
+   "j": [
+    "Líquido = 150 - 60 = 90. Estoque final = 1.000 + 90 = 1.090.",
+    "Esqueceu a depreciação.",
+    "O estoque cresce pelo investimento líquido, não pelo bruto.",
+    "Somou a depreciação.",
+    "60 é a depreciação."
+   ],
+   "c": 0,
+   "p": "Estoque final = estoque inicial + investimento líquido.",
+   "ficha": {
+    "titulo": "Investimento (fluxo) muda o capital (estoque)",
+    "topicos": [
+     {
+      "rotulo": "Fórmula",
+      "texto": "**Ilíq = Ibruto - depreciação**; **Kfinal = Kinicial + Ilíq**."
+     },
+     {
+      "rotulo": "Líquido",
+      "texto": "150 - 60 = **90**."
+     },
+     {
+      "rotulo": "Estoque final",
+      "texto": "1.000 + 90 = **1.090**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "O estoque cresce o investimento bruto",
+      "porque": "parte dele só **repõe** a depreciação."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Ações e investimento (isto porque)",
+   "d": "I",
+   "q": "Questão - Conceito de Investimento\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nComprar ações de uma empresa na bolsa de valores é investimento no sentido macroeconômico.\nISTO PORQUE\nA compra de ações na bolsa aumenta diretamente o estoque de máquinas do país.",
+   "ip": [
+    false,
+    false,
+    false
+   ],
+   "ex": [
+    "é aplicação financeira, não investimento",
+    "só troca a posse de um papel entre pessoas"
+   ],
+   "p": "Bolsa = troca de papéis. Investimento = capital físico novo.",
+   "ficha": {
+    "titulo": "Ações não são investimento macro",
+    "topicos": [
+     {
+      "rotulo": "Compra de ações",
+      "texto": "Troca a **posse** de um papel."
+     },
+     {
+      "rotulo": "Investimento",
+      "texto": "Só quando surgem **máquinas, construções ou estoques** novos."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Comprar ações aumenta as máquinas do país",
+      "porque": "o papel muda de dono; nenhuma máquina nova é feita."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Taxa de poupança (cálculo)",
+   "d": "B",
+   "q": "Questão - Poupança Agregada\nNuma economia, a renda é de R$ 1.000 bilhões e o consumo, de R$ 800 bilhões. Qual é a poupança e a taxa de poupança (propensão a poupar), respectivamente?",
+   "a": [
+    "R$ 200 bilhões; 20%",
+    "R$ 800 bilhões; 80%",
+    "R$ 200 bilhões; 25%",
+    "R$ 1.800 bilhões; 20%",
+    "R$ 200 bilhões; 80%"
+   ],
+   "j": [
+    "S = 1.000 - 800 = 200. Taxa = 200 ÷ 1.000 = 20%.",
+    "800 é o consumo; 80% é a propensão a consumir.",
+    "Dividiu pela poupança pelo consumo (200/800); o certo é pela renda.",
+    "Somou renda e consumo.",
+    "80% é a parte consumida."
+   ],
+   "c": 0,
+   "p": "Taxa de poupança = S ÷ Y.",
+   "ficha": {
+    "titulo": "Taxa de poupança",
+    "topicos": [
+     {
+      "rotulo": "Poupança",
+      "texto": "**S = Y - C** = 200."
+     },
+     {
+      "rotulo": "Taxa",
+      "texto": "**S ÷ Y** = 20%."
+     },
+     {
+      "rotulo": "Par",
+      "texto": "Propensão a consumir (80%) + a poupar (20%) = 100%."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Taxa de poupança = S ÷ C",
+      "porque": "divide-se pela **renda**."
+     }
+    ]
+   }
+  }
+ ]
+}

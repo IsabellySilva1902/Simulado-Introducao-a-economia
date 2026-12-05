@@ -1,0 +1,1205 @@
+{
+ "assunto": "fluxo",
+ "category": "Fluxo circular da renda",
+ "prefixo": "P3F",
+ "fonte": "Vasconcellos, Economia Micro e Macro, caps. 8 e 9 · modelo: prova antiga de Macro (questão 3, Figura 1 do fluxo circular).",
+ "questoes": [
+  {
+   "s": "Figura: o que é a seta 1",
+   "d": "B",
+   "fig": "fluxo",
+   "q": "Questão - Fluxo Circular da Renda\nObserve atentamente a Figura 1, que ilustra o Fluxo Circular da Renda. O que a seta 1 representa?",
+   "a": [
+    "Os bens e serviços que as empresas produzem e que chegam às famílias.",
+    "Os salários, juros, aluguéis e lucros que as empresas pagam às famílias.",
+    "Os fatores de produção (trabalho, capital e terra) que as famílias oferecem.",
+    "O dinheiro que as famílias gastam para comprar os bens e serviços.",
+    "Os impostos que as famílias e as empresas pagam ao governo."
+   ],
+   "j": [
+    "A seta 1 sai das empresas, passa pelo mercado de bens e serviços e chega às famílias: são os produtos (fluxo real).",
+    "Isso é a seta 4, que passa pelo mercado de fatores.",
+    "Isso é a seta 3, das famílias para as empresas pelo mercado de fatores.",
+    "Isso é a seta 2, das famílias para as empresas pelo mercado de bens.",
+    "O modelo da figura não tem governo."
+   ],
+   "c": 0,
+   "p": "Siga a seta: de onde sai, por qual mercado passa e onde chega.",
+   "ficha": {
+    "titulo": "As 4 setas do fluxo circular",
+    "topicos": [
+     {
+      "rotulo": "Seta 1",
+      "texto": "**Bens e serviços**: empresas → mercado de bens → famílias (real)."
+     },
+     {
+      "rotulo": "Seta 2",
+      "texto": "**Despesa de consumo** (R$): famílias → mercado de bens → empresas (monetário)."
+     },
+     {
+      "rotulo": "Seta 3",
+      "texto": "**Fatores de produção**: famílias → mercado de fatores → empresas (real)."
+     },
+     {
+      "rotulo": "Seta 4",
+      "texto": "**Renda** (salários, juros, aluguéis, lucros): empresas → famílias (monetário)."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "A seta 1 é o pagamento pelos produtos",
+      "porque": "o pagamento é a seta **2**; a 1 é o produto em si."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Figura: o que é a seta 4",
+   "d": "B",
+   "fig": "fluxo",
+   "q": "Questão - Fluxo Circular da Renda\nDe acordo com a Figura 1, a seta 4, que sai das empresas, passa pelo mercado de fatores de produção e chega às famílias, representa:",
+   "a": [
+    "A remuneração dos fatores: salários, juros, aluguéis e lucros.",
+    "Os bens e serviços produzidos pelas empresas para as famílias.",
+    "O trabalho, o capital e a terra que as famílias oferecem.",
+    "Os gastos das famílias com a compra de bens de consumo.",
+    "A poupança que as famílias depositam no sistema financeiro."
+   ],
+   "j": [
+    "Pelo mercado de fatores, as empresas pagam às famílias pelo uso dos fatores: é a renda (fluxo monetário).",
+    "Isso é a seta 1, pelo mercado de bens.",
+    "Isso é a seta 3, que vai no sentido oposto (famílias → empresas).",
+    "Isso é a seta 2, pelo mercado de bens.",
+    "O modelo simples da figura não tem sistema financeiro."
+   ],
+   "c": 0,
+   "p": "Mercado de fatores: famílias entregam fatores (seta 3) e recebem renda (seta 4).",
+   "ficha": {
+    "titulo": "Seta 4: a renda das famílias",
+    "topicos": [
+     {
+      "rotulo": "Caminho",
+      "texto": "Empresas → **mercado de fatores** → famílias."
+     },
+     {
+      "rotulo": "Conteúdo",
+      "texto": "**Salários, juros, aluguéis e lucros** (renda)."
+     },
+     {
+      "rotulo": "Tipo",
+      "texto": "Fluxo **monetário** (nominal)."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "A seta 4 é o trabalho oferecido pelas famílias",
+      "porque": "o trabalho vai das famílias para as empresas: é a seta **3**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Figura: o que é a seta 3",
+   "d": "B",
+   "fig": "fluxo",
+   "q": "Questão - Fluxo Circular da Renda\nNa Figura 1, a seta 3 sai das famílias, passa pelo mercado de fatores de produção e chega às empresas. Ela representa:",
+   "a": [
+    "Os fatores de produção (trabalho, capital e terra) que as famílias oferecem.",
+    "A remuneração dos fatores, paga pelas empresas na forma de salários e lucros.",
+    "O dinheiro gasto pelas famílias na compra de bens e serviços de consumo.",
+    "Os bens e serviços que as empresas vendem às famílias no mercado.",
+    "Os investimentos que as empresas fazem em novas máquinas e fábricas."
+   ],
+   "j": [
+    "As famílias são donas dos fatores de produção e os oferecem às empresas: fluxo real.",
+    "Isso é a seta 4, no sentido contrário.",
+    "Isso é a seta 2, que passa pelo mercado de bens.",
+    "Isso é a seta 1.",
+    "Investimento não aparece como seta no modelo simples da figura."
+   ],
+   "c": 0,
+   "p": "Quem é dono dos fatores são as famílias; elas os oferecem às empresas.",
+   "ficha": {
+    "titulo": "Seta 3: os fatores de produção",
+    "topicos": [
+     {
+      "rotulo": "Donos",
+      "texto": "As **famílias** são proprietárias dos fatores."
+     },
+     {
+      "rotulo": "Fatores",
+      "texto": "**Trabalho, capital, terra** e capacidade empresarial."
+     },
+     {
+      "rotulo": "Tipo",
+      "texto": "Fluxo **real** (não é dinheiro)."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "As empresas ofertam fatores no mercado de fatores",
+      "porque": "as empresas **demandam** fatores; quem oferta são as famílias."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Figura: o que é a seta 2",
+   "d": "B",
+   "fig": "fluxo",
+   "q": "Questão - Fluxo Circular da Renda\nNa Figura 1, a seta 2 sai das famílias, passa pelo mercado de bens e serviços e chega às empresas. Ela representa:",
+   "a": [
+    "Os gastos (despesa) das famílias com a compra de bens e serviços.",
+    "Os bens e serviços que as empresas produzem e entregam às famílias.",
+    "Os salários, juros, aluguéis e lucros pagos pelas empresas.",
+    "O trabalho e o capital oferecidos pelas famílias às empresas.",
+    "As exportações que as empresas vendem para outros países."
+   ],
+   "j": [
+    "É o pagamento das famílias pelos produtos: fluxo monetário, que vira a receita das empresas.",
+    "Isso é a seta 1, que vai no sentido oposto.",
+    "Isso é a seta 4, pelo mercado de fatores.",
+    "Isso é a seta 3, pelo mercado de fatores.",
+    "O modelo da figura não tem setor externo."
+   ],
+   "c": 0,
+   "p": "Pelo mercado de bens: produto vai (seta 1) e dinheiro volta (seta 2).",
+   "ficha": {
+    "titulo": "Seta 2: a despesa das famílias",
+    "topicos": [
+     {
+      "rotulo": "Caminho",
+      "texto": "Famílias → **mercado de bens e serviços** → empresas."
+     },
+     {
+      "rotulo": "Conteúdo",
+      "texto": "**Despesa de consumo** em R$, que é a **receita** das empresas."
+     },
+     {
+      "rotulo": "Tipo",
+      "texto": "Fluxo **monetário**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "A seta 2 são os produtos vendidos",
+      "porque": "os produtos são a seta **1**; a 2 é o pagamento."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Figura: quais setas passam pelo mercado de fatores",
+   "d": "I",
+   "fig": "fluxo",
+   "q": "Questão - Fluxo Circular da Renda\nObserve a Figura 1. Quais setas passam pelo mercado de fatores de produção e quais vão das famílias para as empresas, respectivamente?",
+   "a": [
+    "3 e 4; 2 e 3",
+    "1 e 2; 2 e 3",
+    "3 e 4; 1 e 4",
+    "1 e 2; 1 e 4",
+    "2 e 3; 3 e 4"
+   ],
+   "j": [
+    "Pelo mercado de fatores passam a 3 (fatores) e a 4 (renda). Das famílias para as empresas vão a 2 (despesa) e a 3 (fatores).",
+    "1 e 2 passam pelo mercado de bens e serviços.",
+    "1 e 4 vão das empresas para as famílias.",
+    "Errou os dois pares.",
+    "2 e 3 são as que vão das famílias para as empresas, não as do mercado de fatores."
+   ],
+   "c": 0,
+   "p": "Mercado de bens: 1 e 2. Mercado de fatores: 3 e 4. Famílias → empresas: 2 e 3.",
+   "ficha": {
+    "titulo": "Ler a figura por mercado e por sentido",
+    "topicos": [
+     {
+      "rotulo": "Mercado de bens e serviços",
+      "texto": "Setas **1 e 2**."
+     },
+     {
+      "rotulo": "Mercado de fatores",
+      "texto": "Setas **3 e 4**."
+     },
+     {
+      "rotulo": "Famílias → empresas",
+      "texto": "Setas **2 e 3**; empresas → famílias: **1 e 4**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "As setas 1 e 2 passam pelo mercado de fatores",
+      "porque": "elas passam pelo mercado de **bens e serviços**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Situações do dia a dia na figura",
+   "d": "I",
+   "fig": "fluxo",
+   "q": "Questão - Fluxo Circular da Renda\nCom base na Figura 1, indique, respectivamente, a seta que representa cada situação:\nI) Uma família paga R$ 200,00 pelas compras do mês no supermercado.\nII) O supermercado paga o salário de uma caixa.\nIII) Um eletricista oferece seu trabalho a uma fábrica.",
+   "a": [
+    "2; 4; 3",
+    "1; 4; 3",
+    "2; 3; 4",
+    "2; 4; 1",
+    "1; 3; 4"
+   ],
+   "j": [
+    "I: despesa das famílias (seta 2). II: remuneração de fator, salário (seta 4). III: oferta de trabalho, fator de produção (seta 3).",
+    "A compra paga em dinheiro é a seta 2; a seta 1 é a mercadoria.",
+    "Salário é renda (seta 4); o trabalho é que é a seta 3.",
+    "Oferecer trabalho é fator de produção (seta 3), não produto.",
+    "Trocou as três situações."
+   ],
+   "c": 0,
+   "p": "Pergunte: é produto, dinheiro de compra, fator ou renda?",
+   "ficha": {
+    "titulo": "Situações e setas",
+    "topicos": [
+     {
+      "rotulo": "Pagar uma compra",
+      "texto": "Seta **2** (despesa)."
+     },
+     {
+      "rotulo": "Receber salário",
+      "texto": "Seta **4** (renda)."
+     },
+     {
+      "rotulo": "Oferecer trabalho",
+      "texto": "Seta **3** (fator)."
+     },
+     {
+      "rotulo": "Receber o produto",
+      "texto": "Seta **1** (bem ou serviço)."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Salário é fator de produção",
+      "porque": "salário é a **remuneração** do fator trabalho (seta 4)."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Situações do dia a dia na figura (2)",
+   "d": "I",
+   "fig": "fluxo",
+   "q": "Questão - Fluxo Circular da Renda\nCom base na Figura 1, indique, respectivamente, a seta que representa cada situação:\nI) Uma fábrica entrega geladeiras que as famílias compraram.\nII) O dono de um terreno recebe o aluguel pago por uma empresa.\nIII) Uma família aluga seu galpão para uma empresa usar na produção.",
+   "a": [
+    "1; 4; 3",
+    "2; 4; 3",
+    "1; 3; 4",
+    "1; 4; 2",
+    "3; 4; 1"
+   ],
+   "j": [
+    "I: produto chegando às famílias (seta 1). II: aluguel é renda do fator terra/imóvel (seta 4). III: o galpão é fator de produção oferecido (seta 3).",
+    "A geladeira entregue é produto (seta 1), não pagamento.",
+    "O aluguel recebido é renda (4); o galpão cedido é o fator (3).",
+    "Ceder o galpão é oferta de fator (seta 3), não despesa.",
+    "A geladeira é produto (seta 1)."
+   ],
+   "c": 0,
+   "p": "O mesmo imóvel aparece duas vezes: cedido (seta 3) e pago com aluguel (seta 4).",
+   "ficha": {
+    "titulo": "Fator e remuneração andam em sentidos opostos",
+    "topicos": [
+     {
+      "rotulo": "Fator cedido",
+      "texto": "Terra, imóvel, trabalho, capital: seta **3**."
+     },
+     {
+      "rotulo": "Remuneração recebida",
+      "texto": "Aluguel, salário, juros, lucro: seta **4**."
+     },
+     {
+      "rotulo": "Regra",
+      "texto": "Cada fluxo **real** tem um fluxo **monetário** em sentido contrário."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Aluguel recebido é fluxo real",
+      "porque": "é **dinheiro**: fluxo monetário (seta 4)."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Agentes do fluxo circular simples",
+   "d": "B",
+   "q": "Questão - Fluxo Circular da Renda\nNo modelo mais simples do fluxo circular da renda, quais são os agentes econômicos considerados?",
+   "a": [
+    "Famílias e empresas.",
+    "Famílias e governo.",
+    "Empresas e governo.",
+    "Governo e setor externo.",
+    "Bancos e setor externo."
+   ],
+   "j": [
+    "O modelo simples tem só dois agentes: famílias (donas dos fatores, consumidoras) e empresas (produtoras).",
+    "O governo só entra quando o modelo é ampliado.",
+    "Faltam as famílias, que são donas dos fatores.",
+    "Governo e exterior são ampliações do modelo.",
+    "O sistema financeiro e o exterior também são ampliações."
+   ],
+   "c": 0,
+   "p": "Fluxo simples = 2 agentes (famílias e empresas) e 2 mercados (bens e fatores).",
+   "ficha": {
+    "titulo": "Fluxo circular simples",
+    "topicos": [
+     {
+      "rotulo": "Agentes",
+      "texto": "**Famílias** e **empresas**."
+     },
+     {
+      "rotulo": "Mercados",
+      "texto": "**Bens e serviços** e **fatores de produção**."
+     },
+     {
+      "rotulo": "Ampliações",
+      "texto": "Governo, setor externo e sistema financeiro entram depois."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "O modelo simples inclui o governo",
+      "porque": "o governo é uma **ampliação** do modelo."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Quem é dono dos fatores de produção",
+   "d": "B",
+   "q": "Questão - Fluxo Circular da Renda\nNo fluxo circular da renda, quem são os proprietários dos fatores de produção (trabalho, capital, terra e capacidade empresarial)?",
+   "a": [
+    "As famílias.",
+    "As empresas.",
+    "O governo.",
+    "Os bancos.",
+    "O setor externo."
+   ],
+   "j": [
+    "O modelo parte do princípio de que as famílias são donas dos fatores e os oferecem às empresas.",
+    "As empresas usam (demandam) os fatores, mas não são donas deles no modelo.",
+    "O governo não aparece no modelo simples.",
+    "O modelo simples não tem bancos.",
+    "O modelo simples não tem setor externo."
+   ],
+   "c": 0,
+   "p": "Famílias: donas dos fatores. Empresas: usam os fatores para produzir.",
+   "ficha": {
+    "titulo": "Famílias são donas dos fatores",
+    "topicos": [
+     {
+      "rotulo": "Famílias",
+      "texto": "**Ofertam** fatores e **demandam** bens."
+     },
+     {
+      "rotulo": "Empresas",
+      "texto": "**Demandam** fatores e **ofertam** bens."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "As empresas são donas do capital e da terra",
+      "porque": "no modelo, **tudo** pertence às famílias, inclusive as empresas."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Remuneração de cada fator",
+   "d": "B",
+   "q": "Questão - Remuneração dos Fatores\nNo fluxo circular, cada fator de produção recebe uma remuneração. Qual é a remuneração do trabalho, da terra e da capacidade empresarial, respectivamente?",
+   "a": [
+    "Salários; aluguéis; lucros.",
+    "Salários; juros; lucros.",
+    "Lucros; aluguéis; salários.",
+    "Juros; aluguéis; salários.",
+    "Salários; lucros; aluguéis."
+   ],
+   "j": [
+    "Trabalho → salários. Terra (e imóveis) → aluguéis. Capacidade empresarial → lucros. (Capital → juros.)",
+    "Juros remuneram o capital, não a terra.",
+    "Trocou trabalho e capacidade empresarial.",
+    "Juros são do capital; salário é do trabalho.",
+    "Trocou terra e capacidade empresarial."
+   ],
+   "c": 0,
+   "p": "Trabalho-salário, capital-juros, terra-aluguel, empresário-lucro.",
+   "ficha": {
+    "titulo": "Fator → remuneração",
+    "topicos": [
+     {
+      "rotulo": "Trabalho",
+      "texto": "**Salários**."
+     },
+     {
+      "rotulo": "Capital",
+      "texto": "**Juros**."
+     },
+     {
+      "rotulo": "Terra / imóveis",
+      "texto": "**Aluguéis**."
+     },
+     {
+      "rotulo": "Capacidade empresarial",
+      "texto": "**Lucros**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "A terra é remunerada com juros",
+      "porque": "terra recebe **aluguel**; juros remuneram o **capital**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Papel de famílias e empresas (I a IV)",
+   "d": "I",
+   "q": "Questão - Fluxo Circular da Renda\nLeia as afirmativas abaixo sobre o fluxo circular da renda:\nI. As famílias ofertam fatores de produção e demandam bens e serviços.\nII. As empresas demandam fatores de produção e ofertam bens e serviços.\nIII. O fluxo circular simples já inclui o governo e o setor externo.\nIV. A renda que as famílias recebem volta às empresas na forma de gastos de consumo.\nEstão corretas as afirmativas:",
+   "v": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "ex": [
+    "é o papel das famílias",
+    "é o papel das empresas",
+    "o modelo simples só tem famílias e empresas",
+    "é o que fecha o círculo"
+   ],
+   "p": "Famílias: ofertam fatores, demandam bens. Empresas: o contrário.",
+   "ficha": {
+    "titulo": "Quem oferta e quem demanda",
+    "topicos": [
+     {
+      "rotulo": "Mercado de bens",
+      "texto": "Empresas **ofertam**, famílias **demandam**."
+     },
+     {
+      "rotulo": "Mercado de fatores",
+      "texto": "Famílias **ofertam**, empresas **demandam**."
+     },
+     {
+      "rotulo": "Círculo",
+      "texto": "Renda das famílias **volta** às empresas como despesa."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "O fluxo simples tem governo e exterior",
+      "porque": "esses setores são **ampliações** do modelo."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Produto igual à renda (isto porque)",
+   "d": "I",
+   "q": "Questão - Fluxo Circular da Renda\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nNo fluxo circular, o valor da produção é igual ao valor da renda.\nISTO PORQUE\nTudo o que as empresas recebem pela venda da produção é pago às famílias como remuneração dos fatores (salários, juros, aluguéis e lucros).",
+   "ip": [
+    true,
+    true,
+    true
+   ],
+   "ex": [
+    "é a identidade produto = renda",
+    "o lucro fecha a conta: o que sobra depois de pagar os outros fatores é renda do empresário"
+   ],
+   "p": "Produto = Renda = Despesa: o lucro é a sobra que garante a igualdade.",
+   "ficha": {
+    "titulo": "Produto = Renda",
+    "topicos": [
+     {
+      "rotulo": "Ideia",
+      "texto": "O valor da produção é **todo** distribuído como renda."
+     },
+     {
+      "rotulo": "Lucro",
+      "texto": "É a **sobra** depois de salários, juros e aluguéis: por isso a conta fecha."
+     },
+     {
+      "rotulo": "Identidade",
+      "texto": "**Produto ≡ Renda ≡ Despesa**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "O lucro fica fora da renda",
+      "porque": "lucro é **renda** do fator capacidade empresarial."
+     }
+    ]
+   }
+  },
+  {
+   "s": "O governo no fluxo circular (I, II, III)",
+   "d": "I",
+   "q": "Questão - Fluxo Circular com Governo\nQuando o governo é incluído no fluxo circular da renda, avalie as frases:\nI. O governo arrecada tributos (impostos) das famílias e das empresas.\nII. O governo devolve recursos à economia por meio de gastos públicos e transferências.\nIII. Com a entrada do governo, o fluxo deixa de ser circular.",
+   "v": [
+    true,
+    true,
+    false
+   ],
+   "ex": [
+    "impostos tiram renda do fluxo",
+    "gastos e transferências voltam ao fluxo",
+    "o fluxo continua circular, só fica mais completo"
+   ],
+   "p": "Governo: impostos (saem do fluxo) e gastos/transferências (voltam ao fluxo).",
+   "ficha": {
+    "titulo": "Governo no fluxo circular",
+    "topicos": [
+     {
+      "rotulo": "Saída",
+      "texto": "**Impostos**: vazamento."
+     },
+     {
+      "rotulo": "Entrada",
+      "texto": "**Gastos do governo** (injeção) e **transferências**."
+     },
+     {
+      "rotulo": "Fluxo",
+      "texto": "Continua **circular**; o modelo só fica mais completo."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Com o governo o fluxo deixa de ser circular",
+      "porque": "o dinheiro arrecadado **volta** como gastos e transferências."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Setor externo no fluxo",
+   "d": "I",
+   "q": "Questão - Fluxo Circular com Setor Externo\nQuando o setor externo (resto do mundo) entra no fluxo circular, marque a opção CORRETA:",
+   "a": [
+    "As exportações trazem renda para o país (injeção) e as importações levam renda para fora (vazamento).",
+    "As importações trazem renda para o país (injeção) e as exportações levam renda para fora (vazamento).",
+    "As exportações e as importações são vazamentos, porque envolvem outros países no fluxo.",
+    "As exportações e as importações são injeções, porque aumentam o comércio do país.",
+    "O setor externo não altera o fluxo, porque exportações e importações são sempre iguais."
+   ],
+   "j": [
+    "Exportar: estrangeiros gastam aqui → entra renda. Importar: gastamos lá fora → sai renda.",
+    "Inverteu: exportação é injeção, importação é vazamento.",
+    "Exportação é injeção.",
+    "Importação é vazamento.",
+    "Exportações e importações raramente são iguais."
+   ],
+   "c": 0,
+   "p": "Exportação: dinheiro de fora entra (injeção). Importação: dinheiro sai (vazamento).",
+   "ficha": {
+    "titulo": "Exterior no fluxo",
+    "topicos": [
+     {
+      "rotulo": "Exportações (X)",
+      "texto": "**Injeção**: gasto estrangeiro com produtos do país."
+     },
+     {
+      "rotulo": "Importações (M)",
+      "texto": "**Vazamento**: gasto do país com produtos de fora."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Importação é injeção",
+      "porque": "o dinheiro **sai** do país: é vazamento."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Vazamentos do fluxo circular",
+   "d": "B",
+   "q": "Questão - Vazamentos e Injeções\nNo fluxo circular ampliado, são VAZAMENTOS (retiradas de renda do fluxo):",
+   "a": [
+    "Poupança, impostos e importações.",
+    "Investimento, gastos do governo e exportações.",
+    "Consumo, investimento e exportações.",
+    "Salários, juros e aluguéis.",
+    "Poupança, gastos do governo e exportações."
+   ],
+   "j": [
+    "Poupança (renda não consumida), impostos (vão ao governo) e importações (vão ao exterior) tiram renda do fluxo.",
+    "Essas são as injeções.",
+    "Consumo é a própria despesa que mantém o fluxo; investimento e exportações são injeções.",
+    "São remunerações dos fatores (renda).",
+    "Mistura um vazamento com duas injeções."
+   ],
+   "c": 0,
+   "p": "Vazamentos: S, T, M. Injeções: I, G, X.",
+   "ficha": {
+    "titulo": "Vazamentos x injeções",
+    "topicos": [
+     {
+      "rotulo": "Vazamentos",
+      "texto": "**Poupança (S), impostos (T), importações (M)**."
+     },
+     {
+      "rotulo": "Injeções",
+      "texto": "**Investimento (I), gastos do governo (G), exportações (X)**."
+     },
+     {
+      "rotulo": "Par",
+      "texto": "S ↔ I; T ↔ G; M ↔ X."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Investimento é vazamento",
+      "porque": "investimento **entra** no fluxo: é injeção."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Injeções do fluxo circular",
+   "d": "B",
+   "q": "Questão - Vazamentos e Injeções\nNo fluxo circular ampliado, são INJEÇÕES (entradas de gastos no fluxo):",
+   "a": [
+    "Investimento, gastos do governo e exportações.",
+    "Poupança, impostos e as importações do país.",
+    "Consumo, poupança e impostos.",
+    "Investimento, impostos e importações.",
+    "Gastos do governo, poupança e importações."
+   ],
+   "j": [
+    "Investimento, gastos públicos e exportações são gastos que entram no fluxo além do consumo das famílias.",
+    "Esses são os vazamentos.",
+    "Poupança e impostos são vazamentos.",
+    "Impostos e importações são vazamentos.",
+    "Poupança e importações são vazamentos."
+   ],
+   "c": 0,
+   "p": "Injeções: I, G, X.",
+   "ficha": {
+    "titulo": "Injeções",
+    "topicos": [
+     {
+      "rotulo": "Investimento (I)",
+      "texto": "Gasto das empresas em **máquinas, construções e estoques**."
+     },
+     {
+      "rotulo": "Gastos do governo (G)",
+      "texto": "Compras de **bens e serviços** pelo governo."
+     },
+     {
+      "rotulo": "Exportações (X)",
+      "texto": "**Gasto do exterior** com produtos do país."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Poupança é injeção",
+      "porque": "poupança é renda **não gasta**: vazamento."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Poupança como vazamento (isto porque)",
+   "d": "I",
+   "q": "Questão - Poupança no Fluxo Circular\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nA poupança das famílias é um vazamento do fluxo circular da renda.\nISTO PORQUE\nA poupança é a parte da renda que as famílias não gastam com consumo.",
+   "ip": [
+    true,
+    true,
+    true
+   ],
+   "ex": [
+    "ela sai do circuito de gastos",
+    "S = Y - C: renda não consumida"
+   ],
+   "p": "Poupança = renda não consumida → sai do circuito de gastos.",
+   "ficha": {
+    "titulo": "Poupança é vazamento",
+    "topicos": [
+     {
+      "rotulo": "Definição",
+      "texto": "**S = Y - C** (renda menos consumo)."
+     },
+     {
+      "rotulo": "No fluxo",
+      "texto": "Não volta às empresas como consumo: **vazamento**."
+     },
+     {
+      "rotulo": "Volta?",
+      "texto": "Pode voltar como **investimento** pelo sistema financeiro."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Poupança é injeção porque vai para o banco",
+      "porque": "quem **injeta** é o investimento financiado por ela."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Sistema financeiro no fluxo",
+   "d": "I",
+   "q": "Questão - Sistema Financeiro e o Fluxo Circular\nQual é o papel do sistema financeiro (bancos) no fluxo circular ampliado?",
+   "a": [
+    "Levar a poupança das famílias até as empresas que querem investir.",
+    "Cobrar impostos das famílias e das empresas e repassar ao governo.",
+    "Vender ao exterior os bens e serviços produzidos pelas empresas.",
+    "Produzir bens e serviços de consumo para as famílias comprarem.",
+    "Pagar salários, juros e aluguéis às famílias no lugar das empresas."
+   ],
+   "j": [
+    "Os bancos captam a poupança (vazamento) e emprestam às empresas, que investem (injeção).",
+    "Isso é papel do governo.",
+    "Isso é exportação, feita pelas empresas.",
+    "Isso é papel das empresas.",
+    "Quem remunera os fatores são as empresas."
+   ],
+   "c": 0,
+   "p": "Sistema financeiro: ponte entre poupança (S) e investimento (I).",
+   "ficha": {
+    "titulo": "Bancos: poupança → investimento",
+    "topicos": [
+     {
+      "rotulo": "Capta",
+      "texto": "A **poupança** das famílias."
+     },
+     {
+      "rotulo": "Empresta",
+      "texto": "Às empresas, que fazem **investimento**."
+     },
+     {
+      "rotulo": "Resultado",
+      "texto": "O vazamento (S) volta como injeção (I)."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Os bancos arrecadam impostos",
+      "porque": "isso é o **governo**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Fluxo e estoque (I, II, III)",
+   "d": "I",
+   "q": "Questão - Fluxo e Estoque\nSobre variáveis de fluxo e de estoque, avalie as frases:\nI. A renda nacional é uma variável de fluxo, medida em um período (por exemplo, um ano).\nII. O estoque de capital (máquinas e prédios) de um país é medido em uma data.\nIII. O PIB é uma variável de estoque, porque soma tudo o que já foi produzido no país.",
+   "v": [
+    true,
+    true,
+    false
+   ],
+   "ex": [
+    "renda é por período",
+    "estoque é numa data",
+    "o PIB é fluxo: só a produção de um período"
+   ],
+   "p": "Fluxo = por período (PIB, renda, investimento). Estoque = numa data (capital, riqueza).",
+   "ficha": {
+    "titulo": "Fluxo x estoque",
+    "topicos": [
+     {
+      "rotulo": "Fluxo",
+      "texto": "Medido **por período**: PIB, renda, consumo, investimento, poupança."
+     },
+     {
+      "rotulo": "Estoque",
+      "texto": "Medido **numa data**: estoque de capital, riqueza, dívida."
+     },
+     {
+      "rotulo": "Ligação",
+      "texto": "O investimento (fluxo) **aumenta** o estoque de capital."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "O PIB soma tudo o que o país já produziu",
+      "porque": "o PIB é a produção **de um período**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Mercados do fluxo (marque a incorreta)",
+   "d": "B",
+   "q": "Questão - Mercados no Fluxo Circular\nSobre os mercados do fluxo circular da renda, marque a opção INCORRETA:",
+   "a": [
+    "No mercado de bens e serviços, as famílias ofertam e as empresas demandam.",
+    "No mercado de fatores, as famílias ofertam trabalho, capital e terra.",
+    "No mercado de fatores, as empresas pagam salários, juros, aluguéis e lucros.",
+    "No mercado de bens e serviços, as famílias pagam pelos produtos que compram.",
+    "Nos dois mercados há um fluxo real e um fluxo monetário em sentidos opostos."
+   ],
+   "j": [
+    "Esta é a INCORRETA: no mercado de bens as empresas ofertam e as famílias demandam.",
+    "Verdadeira: famílias ofertam fatores.",
+    "Verdadeira: é a remuneração dos fatores.",
+    "Verdadeira: é a despesa de consumo.",
+    "Verdadeira: produto x pagamento; fator x renda."
+   ],
+   "c": 0,
+   "p": "Bens: empresas ofertam. Fatores: famílias ofertam.",
+   "ficha": {
+    "titulo": "Quem oferta em cada mercado",
+    "topicos": [
+     {
+      "rotulo": "Bens e serviços",
+      "texto": "Oferta: **empresas**. Demanda: **famílias**."
+     },
+     {
+      "rotulo": "Fatores",
+      "texto": "Oferta: **famílias**. Demanda: **empresas**."
+     },
+     {
+      "rotulo": "Fluxos",
+      "texto": "Nos dois mercados há fluxo **real** e **monetário** em sentidos opostos."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "No mercado de bens as famílias ofertam",
+      "porque": "famílias **compram** bens; ofertam **fatores**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Afirmativas sobre a figura (estilo da prova)",
+   "d": "I",
+   "fig": "fluxo",
+   "q": "Questão - Fluxo Circular da Renda\nA Figura 1 ilustra o Fluxo Circular da Renda. Aplique corretamente seu entendimento sobre esse tema e assinale a alternativa verdadeira:",
+   "a": [
+    "As famílias são donas dos fatores de produção e os oferecem às empresas no mercado de fatores.",
+    "Trata-se de um modelo completo da economia, sem necessidade de incluir governo, setor externo ou bancos.",
+    "Cabe às empresas, por meio do fluxo monetário, entregar as mercadorias às famílias no mercado de bens.",
+    "No mercado de bens e serviços, as famílias ofertam produtos e as empresas são as compradoras.",
+    "No mercado de fatores, as empresas ofertam trabalho e as famílias pagam salários por ele."
+   ],
+   "j": [
+    "É o ponto de partida do modelo: as famílias são proprietárias dos fatores de produção.",
+    "É um modelo simplificado; governo, exterior e sistema financeiro são ampliações.",
+    "Entregar mercadorias é fluxo REAL (seta 1), não monetário.",
+    "Inverteu: empresas ofertam, famílias compram.",
+    "Inverteu: famílias ofertam trabalho e empresas pagam salários."
+   ],
+   "c": 0,
+   "p": "Confira em cada frase: quem oferta, quem paga e se é fluxo real ou monetário.",
+   "ficha": {
+    "titulo": "Como julgar frases sobre o fluxo circular",
+    "topicos": [
+     {
+      "rotulo": "Donos dos fatores",
+      "texto": "As **famílias**."
+     },
+     {
+      "rotulo": "Real x monetário",
+      "texto": "Produtos e fatores = **real**; pagamentos e renda = **monetário**."
+     },
+     {
+      "rotulo": "Modelo",
+      "texto": "É **simplificado**; pode ser ampliado."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "O fluxo circular simples é um modelo completo",
+      "porque": "ele **deixa de fora** governo, exterior e bancos."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Equilíbrio: vazamentos e injeções",
+   "d": "I",
+   "q": "Questão - Equilíbrio no Fluxo Circular\nO fluxo de renda de uma economia fica estável (em equilíbrio) quando:",
+   "a": [
+    "Os vazamentos são iguais às injeções.",
+    "Os vazamentos são maiores que as injeções.",
+    "As injeções são maiores que os vazamentos.",
+    "A poupança das famílias é igual a zero.",
+    "O governo não cobra nenhum imposto."
+   ],
+   "j": [
+    "Se o que sai (S + T + M) é igual ao que entra (I + G + X), a renda não aumenta nem diminui.",
+    "Nesse caso a renda diminui.",
+    "Nesse caso a renda aumenta.",
+    "Pode haver poupança no equilíbrio, desde que compensada por injeções.",
+    "Pode haver impostos, desde que compensados por injeções."
+   ],
+   "c": 0,
+   "p": "Equilíbrio: S + T + M = I + G + X.",
+   "ficha": {
+    "titulo": "Equilíbrio do fluxo",
+    "topicos": [
+     {
+      "rotulo": "Condição",
+      "texto": "**Vazamentos = injeções** (S + T + M = I + G + X)."
+     },
+     {
+      "rotulo": "Vazamentos > injeções",
+      "texto": "Renda **cai**."
+     },
+     {
+      "rotulo": "Injeções > vazamentos",
+      "texto": "Renda **sobe**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Equilíbrio exige poupança zero",
+      "porque": "basta a poupança ser **compensada** por injeções."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Mais poupança sem mais investimento",
+   "d": "A",
+   "q": "Questão - Vazamentos e Injeções\nNuma economia sem governo e sem setor externo, as famílias decidem poupar mais, mas as empresas não aumentam o investimento. O que tende a acontecer com o fluxo de renda?",
+   "a": [
+    "Diminui, porque a poupança (vazamento) fica maior que o investimento.",
+    "Aumenta, porque a poupança maior sempre gera mais renda para as famílias.",
+    "Não muda, porque a poupança fica guardada e volta automaticamente ao fluxo.",
+    "Aumenta, porque o investimento passa a ser maior que a poupança.",
+    "Diminui, porque o investimento fica maior que a poupança das famílias."
+   ],
+   "j": [
+    "Menos consumo e mesmo investimento: as empresas vendem menos e a renda cai (o livro mostra a renda caindo quando se deseja poupar mais).",
+    "Sem investimento novo, poupar mais reduz a demanda e a renda.",
+    "A poupança só volta se alguém investir.",
+    "O investimento não mudou.",
+    "O sentido está trocado: quem ficou maior foi a poupança."
+   ],
+   "c": 0,
+   "p": "S sobe e I fica igual → vazamento > injeção → renda cai.",
+   "ficha": {
+    "titulo": "Poupar mais sem investir mais",
+    "topicos": [
+     {
+      "rotulo": "Efeito",
+      "texto": "Consumo **cai** e o investimento não compensa."
+     },
+     {
+      "rotulo": "Resultado",
+      "texto": "As empresas vendem menos: a **renda cai**."
+     },
+     {
+      "rotulo": "No livro",
+      "texto": "Com investimento constante, desejar poupar mais **diminui a renda** e a poupança realizada não muda."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Poupar mais sempre aumenta a renda",
+      "porque": "sem investimento, o efeito é o **contrário**."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Produto, renda e despesa (I, II, III)",
+   "d": "B",
+   "q": "Questão - Identidade Macroeconômica\nSobre as três formas de medir a atividade econômica no fluxo circular, avalie as frases:\nI. Pela ótica do produto, soma-se o valor dos bens e serviços finais produzidos.\nII. Pela ótica da renda, somam-se salários, juros, aluguéis e lucros.\nIII. Pela ótica da despesa, o resultado é sempre maior que o da renda.",
+   "v": [
+    true,
+    true,
+    false
+   ],
+   "ex": [
+    "é a ótica da produção",
+    "é a ótica da renda",
+    "as três óticas dão o mesmo valor"
+   ],
+   "p": "Produto ≡ Renda ≡ Despesa.",
+   "ficha": {
+    "titulo": "As três óticas dão o mesmo valor",
+    "topicos": [
+     {
+      "rotulo": "Produto",
+      "texto": "Valor dos bens e serviços **finais** (ou soma dos valores adicionados)."
+     },
+     {
+      "rotulo": "Renda",
+      "texto": "**Salários + juros + aluguéis + lucros**."
+     },
+     {
+      "rotulo": "Despesa",
+      "texto": "**C + I + G + (X - M)**."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "A despesa é maior que a renda",
+      "porque": "as três óticas são **iguais** por definição."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Impostos como vazamento (isto porque)",
+   "d": "I",
+   "q": "Questão - Governo no Fluxo Circular\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nOs gastos do governo são um vazamento do fluxo circular da renda.\nISTO PORQUE\nOs impostos retiram parte da renda das famílias e das empresas do fluxo.",
+   "ip": [
+    false,
+    true,
+    false
+   ],
+   "ex": [
+    "gastos do governo são injeção; quem é vazamento são os impostos",
+    "impostos são vazamento"
+   ],
+   "p": "Impostos (T) = vazamento. Gastos do governo (G) = injeção.",
+   "ficha": {
+    "titulo": "Governo: T sai, G entra",
+    "topicos": [
+     {
+      "rotulo": "Impostos (T)",
+      "texto": "**Vazamento**: tiram renda do fluxo."
+     },
+     {
+      "rotulo": "Gastos (G)",
+      "texto": "**Injeção**: voltam ao fluxo como compras."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Gastos do governo são vazamento",
+      "porque": "gasto é dinheiro **entrando** no fluxo."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Fluxo circular com 4 setores (I a IV)",
+   "d": "A",
+   "q": "Questão - Fluxo Circular Ampliado\nNuma economia com famílias, empresas, governo e setor externo, leia as afirmativas:\nI. As famílias recebem renda das empresas e podem consumir, poupar ou pagar impostos.\nII. O investimento das empresas pode ser financiado pela poupança, por meio do sistema financeiro.\nIII. As exportações retiram renda do país e por isso são um vazamento.\nIV. A renda total continua igual ao valor da produção.\nEstão corretas as afirmativas:",
+   "v": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "ex": [
+    "são os destinos da renda",
+    "bancos ligam S e I",
+    "exportação é injeção",
+    "a identidade produto = renda continua valendo"
+   ],
+   "p": "Mesmo ampliado: produto = renda; X é injeção, M é vazamento.",
+   "ficha": {
+    "titulo": "Fluxo com 4 setores",
+    "topicos": [
+     {
+      "rotulo": "Destinos da renda",
+      "texto": "**Consumo, poupança e impostos**."
+     },
+     {
+      "rotulo": "Poupança → investimento",
+      "texto": "Pelo **sistema financeiro**."
+     },
+     {
+      "rotulo": "Exterior",
+      "texto": "X = **injeção**; M = **vazamento**."
+     },
+     {
+      "rotulo": "Identidade",
+      "texto": "**Renda total = valor da produção** mesmo no fluxo ampliado."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Exportação é vazamento",
+      "porque": "estrangeiros gastam **aqui**: entra renda."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Fluxo circular e renda das famílias",
+   "d": "B",
+   "q": "Questão - Fluxo Circular da Renda\nPor que o modelo é chamado de \"circular\"?",
+   "a": [
+    "Porque a renda das famílias volta às empresas como gasto e vira renda de novo.",
+    "Porque o governo arrecada impostos e devolve tudo às famílias na mesma hora.",
+    "Porque os preços dos produtos sobem e descem em ciclos durante o ano.",
+    "Porque as empresas vendem só para outras empresas, em círculo fechado.",
+    "Porque o país exporta e importa sempre os mesmos produtos todo ano."
+   ],
+   "j": [
+    "A renda paga às famílias (salários, lucros etc.) volta às empresas como consumo, que paga novamente os fatores: um circuito.",
+    "O modelo simples nem tem governo.",
+    "Não tem relação com ciclos de preços.",
+    "As empresas vendem às famílias no mercado de bens.",
+    "Não tem relação com comércio exterior."
+   ],
+   "c": 0,
+   "p": "Renda → despesa → receita das empresas → renda de novo.",
+   "ficha": {
+    "titulo": "Por que \"circular\"",
+    "topicos": [
+     {
+      "rotulo": "Circuito",
+      "texto": "Renda → **despesa** → receita das empresas → **renda** de novo."
+     },
+     {
+      "rotulo": "Dois sentidos",
+      "texto": "Fluxo **real** num sentido, **monetário** no outro."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "É circular por causa dos ciclos de preços",
+      "porque": "o nome vem do **circuito** renda-despesa."
+     }
+    ]
+   }
+  },
+  {
+   "s": "Aluguel: fator terra (cálculo de renda)",
+   "d": "I",
+   "q": "Questão - Remuneração dos Fatores\nNum mês, uma família recebeu: R$ 3.000,00 de salário, R$ 800,00 de aluguel de um imóvel que cede a uma empresa e R$ 200,00 de juros de um empréstimo feito a uma empresa. Qual foi a renda total da família e qual parte dela remunera o fator terra/imóvel, respectivamente?",
+   "a": [
+    "R$ 4.000,00; R$ 800,00",
+    "R$ 4.000,00; R$ 200,00",
+    "R$ 3.800,00; R$ 800,00",
+    "R$ 3.000,00; R$ 800,00",
+    "R$ 4.000,00; R$ 3.000,00"
+   ],
+   "j": [
+    "Renda = 3.000 + 800 + 200 = 4.000. O aluguel (800) remunera a terra/imóvel.",
+    "200 são juros, remuneração do capital.",
+    "Faltou somar os juros (200).",
+    "3.000 é só o salário.",
+    "3.000 é o salário, remuneração do trabalho."
+   ],
+   "c": 0,
+   "p": "Renda = soma de todas as remunerações. Aluguel = terra/imóvel.",
+   "ficha": {
+    "titulo": "Renda de uma família no fluxo",
+    "topicos": [
+     {
+      "rotulo": "Soma",
+      "texto": "3.000 + 800 + 200 = **R$ 4.000**."
+     },
+     {
+      "rotulo": "Cada parte",
+      "texto": "Salário (trabalho), **aluguel (terra/imóvel)**, juros (capital)."
+     }
+    ],
+    "distratores": [
+     {
+      "frase": "Juros remuneram o imóvel",
+      "porque": "imóvel recebe **aluguel**; juros são do **capital**."
+     }
+    ]
+   }
+  }
+ ]
+}
