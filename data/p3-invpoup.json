@@ -25,40 +25,78 @@
    "c": 0,
    "p": "Investimento macro = capital físico (máquinas, construções) + estoques.",
    "ficha": {
-    "titulo": "Investimento agregado — o que entra na conta",
+    "titulo": "Investimento — definição macroeconômica",
     "topicos": [
      {
-      "rotulo": "Definição macroeconômica",
-      "texto": "Em macroeconomia, **investimento** é o gasto que amplia ou repõe a capacidade produtiva do país, somando a **formação bruta de capital fixo** (máquinas, equipamentos e construções) com a **variação de estoques** das empresas."
+      "rotulo": "Ideia central",
+      "texto": "Em macroeconomia, **investimento** não significa aplicar dinheiro no banco ou na bolsa de valores, mas sim gastar na criação de **capital físico** produtivo. Ele engloba a compra de **máquinas, equipamentos e construções** novas (FBCF) mais a **variação de estoques** das empresas. Esse gasto aumenta a capacidade de produzir bens e serviços no futuro e compõe a demanda agregada no presente."
      },
      {
-      "rotulo": "Estoques também contam",
-      "texto": "Quando uma empresa produz bens e os guarda sem vender no período, esse aumento de **estoques** entra como investimento nas contas nacionais."
+      "rotulo": "Como funciona",
+      "texto": "Para identificar o que é **investimento** na contabilidade social, basta verificar se houve criação de bens físicos novos para produção ou estoque.",
+      "sub": [
+       {
+        "rotulo": "1. Formação Bruta de Capital Fixo (FBCF)",
+        "texto": "Inclui bens duráveis usados para produzir outros bens, como tornos, caminhões, computadores de empresa, galpões, infraestrutura e **imóveis residenciais novos**. Todos aumentam a base física da economia."
+       },
+       {
+        "rotulo": "2. Variação de estoques",
+        "texto": "Inclui matérias-primas, produtos em elaboração e mercadorias acabadas que ficam guardadas nas empresas entre o início e o fim do ano. Mesmo sendo temporários, representam produção real não consumida."
+       },
+       {
+        "rotulo": "3. Exclusão de ativos financeiros",
+        "texto": "Compra de **ações**, títulos públicos, CDBs ou imóveis usados fica de fora do conceito macroeconômico. Nessas operações, apenas se transfere dinheiro ou títulos de propriedade de um agente para outro, sem fabricar nada novo."
+       }
+      ]
      },
      {
-      "rotulo": "Bruto vs. líquido",
-      "texto": "O **investimento bruto** mede todo o gasto em capital novo, enquanto a **formação de capital** (ou **investimento líquido**) desconta a **depreciação** do estoque de capital anterior."
+      "rotulo": "Exemplo",
+      "texto": "Considere uma padaria que compra um forno industrial novo por R$ 30 mil e aumenta seu estoque de farinha de trigo em R$ 5 mil ao longo do ano. O **investimento macroeconômico** gerado por ela é de R$ 35 mil. Se o dono da padaria pegar outros R$ 20 mil e comprar ações na bolsa de valores, esse valor não entra no **investimento** da contabilidade nacional."
      },
      {
-      "rotulo": "Curto vs. longo prazo",
-      "texto": "No curto prazo, o investimento atua como componente da **demanda agregada**; no longo prazo, ele expande a **capacidade produtiva** (oferta agregada) da economia."
+      "rotulo": "Ligações",
+      "texto": "O conceito real de investimento é o elo entre o lado produtivo e o lado financeiro simples da poupança.",
+      "sub": [
+       {
+        "rotulo": "Fluxo circular (real x nominal)",
+        "texto": "No **fluxo circular da renda**, a **poupança (S)** das famílias sai do fluxo de consumo, mas retorna à economia como **investimento (I)** das empresas em máquinas e obras. Assim, os vazamentos igualam as injeções (I = S)."
+       },
+       {
+        "rotulo": "Ótica da despesa no PIB",
+        "texto": "Na soma do dispêndio nacional, o **investimento (I)** aparece ao lado do **consumo das famílias (C)**, dos gastos do governo e das exportações líquidas. Ele é o motor que expande o **estoque de capital** da sociedade."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "A palavra investimento tem um sentido na vida financeira pessoal e outro completamente diferente na macroeconomia.",
+      "sub": [
+       {
+        "rotulo": "Investimento macroeconômico vs. Investimento financeiro",
+        "texto": "No mercado financeiro, comprar **ações** ou títulos é chamado de investimento, pois rende juros ou dividendos ao aplicador. Na **contabilidade social** (como alerta Vasconcellos), comprar ações **não** é investimento agregado porque não cria capital físico nem produto novo."
+       },
+       {
+        "rotulo": "Investimento vs. Poupança",
+        "texto": "**Poupança** é a parte da renda que não foi gasta em consumo; **investimento** é a aquisição efetiva de máquinas, construções e estoques. Embora tenham o mesmo valor no fechamento das contas (I = S), são ações econômicas distintas."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "Qualquer compra de mercadoria nova feita pelas famílias entra como investimento.",
-      "porque": "Gastos das famílias com bens e serviços compõem o consumo agregado, e não o investimento das empresas."
+      "frase": "A compra de ações na bolsa de valores por famílias e fundos é um componente do investimento agregado no PIB.",
+      "porque": "A compra de ações é mera transferência de ativos financeiros já existentes e não entra no investimento da contabilidade social."
      },
      {
-      "frase": "Apenas máquinas e fábricas novas contam como investimento, deixando os estoques de fora.",
-      "porque": "Na contabilidade social, a variação positiva de estoques das empresas também integra o investimento agregado."
+      "frase": "Em macroeconomia, investimento significa qualquer dinheiro guardado em poupança ou aplicado em títulos bancários.",
+      "porque": "Guardar dinheiro ou aplicar em títulos é poupança ou aplicação financeira; investimento macro exige gasto em capital físico ou estoques."
      },
      {
-      "frase": "Formação de capital significa tomar dinheiro emprestado no banco.",
-      "porque": "Tomar empréstimo é uma operação financeira; formação de capital refere-se ao investimento líquido em bens físicos de produção."
+      "frase": "Investimento macroeconômico abrange apenas máquinas industriais, deixando construções e estoques de fora.",
+      "porque": "A definição completa soma Formação Bruta de Capital Fixo (máquinas, equipamentos e construções) com a variação de estoques."
      }
     ],
-    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social) e Cap. 13 · gerada pelo NotebookLM"
+    "fonte": "Vasconcellos, Economia Micro e Macro, Cap. 9 (Contabilidade Social, Questões adicionais 1) · gerada pelo NotebookLM"
    }
   },
   {
@@ -82,33 +120,71 @@
    "c": 0,
    "p": "Aplicação financeira ≠ investimento.",
    "ficha": {
-    "titulo": "Investimento vs. aplicação financeira — o que fica de fora",
+    "titulo": "O que é e o que não é investimento — aplicação financeira vs. capital físico",
     "topicos": [
      {
-      "rotulo": "Aplicação financeira não é investimento",
-      "texto": "Na contabilidade social, comprar **ações** na bolsa, títulos ou fazer depósitos bancários é apenas **aplicação financeira**, pois não cria capital físico novo."
+      "rotulo": "Ideia central",
+      "texto": "Na contabilidade social, **investimento** (simbolizado por **I**) mede apenas a ampliação ou reposição da capacidade produtiva por meio de **bens físicos novos**. Operações que trocam dinheiro por papéis, títulos ou bens já existentes são **aplicações financeiras** ou transferências de patrimônio, não investimento econômico. Essa separação evita contar movimentações financeiras como se fossem produção real de bens e serviços."
      },
      {
-      "rotulo": "Lado real vs. financeiro",
-      "texto": "O **investimento agregado** exige produção ou compra de bens de capital (máquinas, obras, estoques), enquanto a compra de ações só transfere a propriedade de uma empresa já existente."
+      "rotulo": "Como funciona",
+      "texto": "Para classificar qualquer operação do dia a dia, basta verificar se ela resultou na produção de um bem de capital novo no período.",
+      "sub": [
+       {
+        "rotulo": "O que É investimento",
+        "texto": "Entram como investimento a compra de **máquinas e equipamentos novos** pelas empresas, a **construção civil** (fábricas, galpões, moradias novas) e a **variação de estoques**. Todos esses itens exigem fatores de produção para serem fabricados no ano."
+       },
+       {
+        "rotulo": "O que NÃO é investimento",
+        "texto": "Ficam de fora a compra de **ações na bolsa**, títulos públicos ou privados, depósitos bancários e a aquisição de **bens usados**. Nessas operações, nenhum bem novo é produzido; apenas muda o dono do ativo ou do dinheiro."
+       }
+      ]
      },
      {
-      "rotulo": "O que também fica de fora",
-      "texto": "Transações com **ativos usados** ou meras operações de crédito não aumentam a **capacidade produtiva** nem o produto do período, por isso não entram no cálculo do investimento."
+      "rotulo": "Exemplo",
+      "texto": "Suponha que uma indústria brasileira gaste R$ 500 mil comprando dois tornos mecânicos recém-fabricados e, no mesmo mês, seu sócio aplique R$ 200 mil comprando ações na bolsa. Para as contas nacionais, o **investimento** gerado foi de R$ 500 mil, pois os tornos ampliam a **capacidade produtiva** da fábrica. Os R$ 200 mil em ações são apenas uma **aplicação financeira**, somando zero ao investimento agregado."
+     },
+     {
+      "rotulo": "Ligações",
+      "texto": "A definição restrita de investimento mantém coerência entre todas as contas da macroeconomia.",
+      "sub": [
+       {
+        "rotulo": "Produto, Renda e Despesa",
+        "texto": "Como o **PIB** é idêntico pela produção, pela renda e pela despesa, todo gasto de **investimento** precisa corresponder a um bem fabricado e à geração de **renda** para quem o produziu. Aplicações financeiras não geram produção nem remuneração de fatores produtivos."
+       },
+       {
+        "rotulo": "Investimento e Poupança",
+        "texto": "Na contabilidade nacional, a **poupança (S)** é a parte da renda não consumida, que financia o **investimento (I)** produtivo das empresas. Mesmo que o poupador compre ações, o investimento macroeconômico só existe se houver compra de **capital físico novo**."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "Pequenas diferenças na operação mudam completamente a classificação nas contas nacionais.",
+      "sub": [
+       {
+        "rotulo": "Construir fábrica nova vs. comprar ações da fábrica",
+        "texto": "Construir uma fábrica nova amplia o **estoque de capital** do país e conta como investimento. Comprar ações dessa mesma fábrica na bolsa apenas transfere a **propriedade** de parte da empresa, sem criar capital físico."
+       },
+       {
+        "rotulo": "Imóvel novo vs. imóvel usado",
+        "texto": "A construção de uma casa ou galpão novo entra na **formação bruta de capital fixo**. A revenda de um imóvel usado é só uma troca de dono de um bem feito em outro ano, não entrando no investimento atual."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "Comprar ações de uma empresa na bolsa de valores faz parte do investimento agregado.",
-      "porque": "A compra de ações é uma aplicação financeira que apenas transfere títulos existentes, sem gerar novos bens de capital."
+      "frase": "Guardar dinheiro na caderneta de poupança ou comprar títulos públicos é investimento agregado.",
+      "porque": "Em economia, deixar de consumir é **poupança (S)** e comprar títulos é **aplicação financeira**; **investimento (I)** exige gasto em capital físico novo."
      },
      {
-      "frase": "Aplicar dinheiro em títulos ou depósitos bancários aumenta o investimento nas contas nacionais.",
-      "porque": "Aplicações financeiras pertencem ao fluxo financeiro e não representam gasto em capital físico produtivo."
+      "frase": "A compra de um caminhão usado por uma transportadora aumenta o investimento nacional do ano.",
+      "porque": "Bens usados já foram contabilizados no ano em que foram fabricados; apenas **bens de capital novos** entram no investimento do período."
      },
      {
-      "frase": "A compra de uma máquina usada conta como investimento do período.",
-      "porque": "A contabilidade social mede apenas a produção nova do período, excluindo a simples revenda de ativos já existentes."
+      "frase": "Qualquer compra feita por uma empresa, inclusive de ações de outra companhia, conta como investimento econômico.",
+      "porque": "Mesmo feita por uma empresa, a aquisição de participações societárias é **transação financeira**, pois não cria máquinas, prédios ou estoques novos."
      }
     ],
     "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
@@ -132,33 +208,79 @@
    ],
    "p": "Investimento: bens de capital, construções e estoques.",
    "ficha": {
-    "titulo": "Investimento macroeconômico — o que entra na conta",
+    "titulo": "Investimento Macroeconômico — o que entra na conta",
     "topicos": [
      {
-      "rotulo": "Formação bruta de capital fixo",
-      "texto": "Inclui a compra de **bens de capital** novos (como máquinas, equipamentos e computadores para empresas) e as **construções** (como fábricas, galpões e imóveis novos)."
+      "rotulo": "Ideia central",
+      "texto": "Na Macroeconomia, **investimento** não é aplicar dinheiro no banco, mas sim produzir ou comprar **bens reais** que aumentam a capacidade produtiva do país. Isso inclui **bens de capital** (máquinas e equipamentos), **construções** (fábricas, galpões e imóveis novos) e a **variação de estoques** das empresas. Tudo o que apenas troca dinheiro ou papéis de mão fica fora dessa conta."
      },
      {
-      "rotulo": "Variação de estoques",
-      "texto": "Quando uma empresa aumenta seu **estoque de mercadorias** ou matérias-primas no período, isso também conta como **investimento** nas contas nacionais."
+      "rotulo": "Como funciona",
+      "texto": "Para saber se um gasto é **investimento agregado**, basta perguntar se ele gerou produção nova de capital físico ou estoque no período. O raciocínio se divide em três blocos práticos.",
+      "sub": [
+       {
+        "rotulo": "Formação Bruta de Capital Fixo (FBCF)",
+        "texto": "Entra aqui a compra de **máquinas**, **equipamentos**, computadores corporativos e **construções** novas. São bens duráveis que a empresa usa por vários períodos para produzir outros bens e serviços."
+       },
+       {
+        "rotulo": "Variação de estoques",
+        "texto": "Quando uma loja ou fábrica aumenta seus **estoques** de mercadorias ou matérias-primas no ano, essa sobra foi produzida no período. Por convenção da **Contabilidade Social**, esse acréscimo entra como **investimento** para fechar a conta do produto."
+       },
+       {
+        "rotulo": "O que fica de fora",
+        "texto": "Comprar **ações**, **títulos públicos** ou aplicar em CDB é apenas **investimento financeiro**, ou seja, uma **transferência de riqueza** sem produção nova. A compra de imóveis ou máquinas usadas também não entra no PIB do ano."
+       }
+      ]
      },
      {
-      "rotulo": "O que fica de fora",
-      "texto": "Gastos das famílias com **títulos públicos** ou ativos financeiros são poupança financeira pessoal, e não **investimento agregado**."
+      "rotulo": "Exemplo",
+      "texto": "Imagine uma padaria em São Paulo que, no ano, compra um forno industrial novo por **R$ 40 mil**, constrói um depósito por **R$ 60 mil** e aumenta seu estoque de farinha em **R$ 10 mil**. Se o dono também aplicar **R$ 30 mil** em títulos públicos, apenas os primeiros **R$ 110 mil** contam como **investimento macroeconômico**. Os R$ 30 mil são apenas aplicação financeira e valem zero na conta do produto."
+     },
+     {
+      "rotulo": "Ligações",
+      "texto": "Esse conceito conecta diretamente o gasto das empresas às contas nacionais e ao movimento de renda da economia.",
+      "sub": [
+       {
+        "rotulo": "Ótica da despesa do PIB",
+        "texto": "Pela **ótica da despesa**, o **PIB** soma consumo das famílias, **investimento (I)**, gastos do governo e exportações líquidas. Quando as empresas ampliam galpões ou estoques, o componente **I** sobe e puxa o produto."
+       },
+       {
+        "rotulo": "Fluxo circular da renda",
+        "texto": "No **fluxo circular**, o **investimento** funciona como uma **injeção** de demanda no **mercado de bens e serviços**. Ele gera **fluxo real** (entrega de máquinas e obras) e **fluxo nominal** (pagamento às empresas produtoras de bens de capital)."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "Na hora da prova, o uso cotidiano da palavra investir costuma derrubar quem esquece a definição macroeconômica.",
+      "sub": [
+       {
+        "rotulo": "Investimento real x Investimento financeiro",
+        "texto": "**Investimento real** cria **capacidade produtiva** (máquinas, galpões, estoques). **Investimento financeiro** (ações, títulos, poupança bancária) apenas muda a titularidade de ativos financeiros já existentes."
+       },
+       {
+        "rotulo": "Investimento x Consumo das famílias",
+        "texto": "Gastos das famílias com alimentos, roupas ou lazer são **consumo (C)**. Já a compra de equipamentos por empresas e a aquisição de **imóveis residenciais novos** são classificadas como **investimento (I)**."
+       },
+       {
+        "rotulo": "Bens de capital x Bens intermediários",
+        "texto": "**Bens intermediários** (como a farinha usada no pão) são consumidos no processo produtivo e ficam fora do PIB para evitar **dupla contagem**. **Bens de capital** (como o forno) não se incorporam ao produto final e entram como **investimento**."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "Comprar títulos públicos ou do Tesouro Direto é um investimento no sentido macroeconômico.",
-      "porque": "Títulos são papéis financeiros que apenas transferem dinheiro e não geram bens de capital, construções ou estoques."
+      "frase": "Comprar títulos públicos ou ações na bolsa é investimento macroeconômico porque financia a economia.",
+      "porque": "Na Contabilidade Social, compra de papéis é apenas transferência de ativos financeiros e não gera produção nova de bens de capital."
      },
      {
-      "frase": "Aumento de estoque nas lojas não conta como investimento, pois ainda não foi vendido ao consumidor.",
-      "porque": "A variação de estoques faz parte do investimento agregado nas contas nacionais, pois representa produção realizada no período."
+      "frase": "Aumento de estoques não é investimento, pois são mercadorias encalhadas que não foram vendidas.",
+      "porque": "Mesmo não vendidos ao consumidor final, os estoques foram produzidos no período e são contabilizados como investimento em estoques."
      },
      {
-      "frase": "Apenas grandes indústrias fazem investimento; compra de computadores para escritório é consumo.",
-      "porque": "Equipamentos novos comprados por empresas para trabalhar são bens de capital e entram na formação bruta de capital fixo."
+      "frase": "A compra de um galpão usado por uma indústria entra no investimento do ano.",
+      "porque": "Bens usados já foram contabilizados no PIB do ano em que foram produzidos; a revenda é apenas troca de propriedade."
      }
     ],
     "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
@@ -185,36 +307,78 @@
    "c": 0,
    "p": "Formação de capital = investimento líquido = bruto - depreciação.",
    "ficha": {
-    "titulo": "Contabilidade Social — formação de capital",
+    "titulo": "Formação de Capital — investimento líquido",
     "topicos": [
      {
-      "rotulo": "Definição",
-      "texto": "Em Economia, **formação de capital** significa especificamente **investimento líquido**, isto é, os investimentos realizados no período descontada a **depreciação** do estoque de capital do período anterior."
+      "rotulo": "Ideia central",
+      "texto": "Em Economia, a expressão **\"formação de capital\"** significa especificamente **investimento líquido**. Ela mede apenas a expansão real do **estoque de capital** do país em um período, já descontada a **depreciação**. Comprar uma máquina nova apenas para substituir outra que quebrou mantém o estoque igual, mas não forma capital novo."
      },
      {
-      "rotulo": "Bruto vs. líquido",
-      "texto": "O **investimento bruto** mede o total investido na economia no ano, enquanto o **investimento líquido** (**investimento bruto − depreciação**) mostra o que de fato aumentou a capacidade produtiva."
+      "rotulo": "Como funciona",
+      "texto": "Para entender por que **formação de capital** equivale a **investimento líquido**, separe o gasto total em duas partes.",
+      "sub": [
+       {
+        "rotulo": "Investimento Bruto (IB)",
+        "texto": "É o total gasto no período com **bens de capital**, construções e variação de estoques. Ele mistura ampliação real da capacidade produtiva com simples **reposição** de equipamentos desgastados."
+       },
+       {
+        "rotulo": "Desconto da Depreciação",
+        "texto": "Ao retirar a **depreciação** do **investimento bruto**, eliminamos a parcela que serviu apenas para compensar o desgaste do estoque do período anterior."
+       },
+       {
+        "rotulo": "Formação de Capital = Investimento Líquido",
+        "texto": "O saldo restante (**Investimento Bruto − Depreciação**) é o **investimento líquido**, chamado na teoria econômica de **formação de capital**."
+       }
+      ]
      },
      {
-      "rotulo": "O que não entra",
-      "texto": "A compra de qualquer mercadoria nova, a tomada de dinheiro emprestado, a venda de ações ao público e a própria **poupança** não correspondem ao conceito de formação de capital."
+      "rotulo": "Exemplo",
+      "texto": "Uma indústria têxtil no Brasil gasta **R$ 200 mil** comprando teares novos no ano (**investimento bruto**). Nesse mesmo período, seus teares antigos sofrem um desgaste equivalente a **R$ 80 mil** (**depreciação**). A **formação de capital** efetiva dessa empresa foi de **R$ 120 mil** (200 − 80), pois foi esse o aumento líquido de sua capacidade produtiva."
+     },
+     {
+      "rotulo": "Ligações",
+      "texto": "O conceito de **formação de capital** amarra a contabilidade das empresas ao crescimento de longo prazo da economia.",
+      "sub": [
+       {
+        "rotulo": "PIB (Bruto) x PIL (Líquido)",
+        "texto": "O **PIB** pela ótica da despesa contabiliza o **investimento bruto**, enquanto o **Produto Interno Líquido (PIL)** reflete apenas o **investimento líquido** (a **formação de capital**)."
+       },
+       {
+        "rotulo": "Fluxo circular e capacidade produtiva",
+        "texto": "Quando há **formação de capital** positiva, o **estoque de capital** do país cresce, permitindo que o **fluxo circular da renda** opere em um patamar maior de **produto** e **renda** nos anos seguintes."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "A semelhança entre os termos contábeis costuma gerar trocas rápidas em questões conceituais.",
+      "sub": [
+       {
+        "rotulo": "Formação de capital x Formação Bruta de Capital Fixo (FBCF)",
+        "texto": "**Formação de capital** (sem a palavra bruta) significa **investimento líquido**. Já a **Formação Bruta de Capital Fixo (FBCF)** é o gasto **bruto** em bens de capital fixo antes de descontar a **depreciação**."
+       },
+       {
+        "rotulo": "Formação de capital x Captação financeira",
+        "texto": "Emitir **ações**, tomar **empréstimos** bancários ou juntar **poupança** financeira são operações financeiras de captação de recursos. **Formação de capital** é sempre o acréscimo físico e líquido de **bens de capital**."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "Formação de capital é a venda ou compra de novas ações no mercado financeiro.",
-      "porque": "A negociação de ações é uma operação financeira e não representa criação de capital físico produtivo na contabilidade social."
+      "frase": "Formação de capital é sinônimo de poupança das famílias depositada em bancos.",
+      "porque": "Poupança é a parcela da renda não consumida; formação de capital é o investimento líquido realizado em bens produtivos reais."
      },
      {
-      "frase": "Formação de capital significa poupança acumulada pelas famílias.",
-      "porque": "Poupança é a parcela da renda não consumida; formação de capital refere-se especificamente ao investimento líquido."
+      "frase": "Emitir novas ações na bolsa de valores representa formação de capital para a economia.",
+      "porque": "A venda de ações é uma operação financeira que transfere recursos e propriedade, sem criar diretamente máquinas ou construções novas."
      },
      {
-      "frase": "Qualquer empréstimo tomado pelas empresas já é formação de capital.",
-      "porque": "Tomar dinheiro emprestado é apenas captação financeira, não se confundindo com o investimento líquido efetivo."
+      "frase": "Formação de capital equivale ao investimento bruto total, sem descontar a depreciação.",
+      "porque": "Na definição econômica adotada nas contas nacionais, formação de capital significa especificamente investimento líquido (bruto menos depreciação)."
      }
     ],
-    "fonte": "Vasconcellos — Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social), Questão 1 · gerada pelo NotebookLM"
    }
   },
   {
@@ -235,36 +399,78 @@
    ],
    "p": "Bruto = FBCF + estoques. Líquido = bruto - depreciação.",
    "ficha": {
-    "titulo": "Contabilidade Social — cálculo de investimento bruto e líquido",
+    "titulo": "Investimento — investimento bruto, líquido e depreciação",
     "topicos": [
      {
-      "rotulo": "Investimento bruto",
-      "texto": "Reúne todo o acréscimo bruto de capital no período: **investimento bruto = formação bruta de capital fixo (FBCF) + variação de estoques**."
+      "rotulo": "Ideia central",
+      "texto": "O **investimento bruto** mede tudo o que a economia gastou para ampliar e repor seu capital físico no ano, somando **Formação Bruta de Capital Fixo (FBCF)** e **variação de estoques**. Desse total, porém, uma parte apenas cobre o desgaste das máquinas e prédios antigos, chamado **depreciação**. Quando descontamos essa perda, chegamos ao **investimento líquido** (ou **formação de capital**), que mostra o ganho real de capacidade produtiva."
      },
      {
-      "rotulo": "Investimento líquido",
-      "texto": "Obtém-se subtraindo a **depreciação** do investimento bruto (**investimento líquido = investimento bruto − depreciação**), medindo a expansão real do capital."
+      "rotulo": "Como funciona",
+      "texto": "Você resolve qualquer questão desse tema aplicando duas contas diretas em sequência.",
+      "sub": [
+       {
+        "rotulo": "1. Investimento Bruto",
+        "texto": "Some os gastos em bens de capital fixo (máquinas, equipamentos e construções) com a **variação de estoques** das empresas. A fórmula é: **Investimento Bruto = FBCF + Variação de Estoques**."
+       },
+       {
+        "rotulo": "2. Investimento Líquido (Formação de Capital)",
+        "texto": "Subtraia o desgaste do período (**depreciação**) do valor bruto encontrado. A fórmula é: **Investimento Líquido = Investimento Bruto − Depreciação**."
+       },
+       {
+        "rotulo": "3. Regra dos estoques",
+        "texto": "Mesmo não sendo máquinas, o aumento de **estoques** faz parte do **investimento** macroeconômico. Se os estoques caírem (variação negativa), esse valor diminui o investimento bruto."
+       }
+      ]
      },
      {
-      "rotulo": "Lógica bruto vs. líquido",
-      "texto": "Assim como o **produto bruto** é igual ao **produto líquido mais depreciação**, a diferença entre investimento bruto e líquido é exatamente a **depreciação** dos ativos fixos."
+      "rotulo": "Exemplo",
+      "texto": "Suponha que, em um ano, as empresas brasileiras invistam R$ 100 bilhões em fábricas e máquinas (**FBCF**) e aumentem seus **estoques** em R$ 20 bilhões, enquanto o desgaste do parque industrial (**depreciação**) é de R$ 30 bilhões. Primeiro somamos R$ 100 bi + R$ 20 bi = R$ 120 bilhões de **investimento bruto**. Depois fazemos R$ 120 bi − R$ 30 bi = R$ 90 bilhões de **investimento líquido** (a verdadeira **formação de capital**)."
+     },
+     {
+      "rotulo": "Ligações",
+      "texto": "A diferença entre bruto e líquido não fica só no investimento: ela se repete em toda a **contabilidade social** para medir o produto do país.",
+      "sub": [
+       {
+        "rotulo": "PIB vs. PIL",
+        "texto": "Assim como no investimento, o **Produto Interno Bruto (PIB)** inclui a **depreciação**, enquanto o **Produto Interno Líquido (PIL)** desconta esse desgaste (**PIB = PIL + Depreciação**). O mesmo vale para **PNB** e **PNL**."
+       },
+       {
+        "rotulo": "Ótica da despesa e renda",
+        "texto": "Na **ótica do dispêndio**, o componente **I** da soma C + I + G + X − M é o **investimento bruto**. Ao subtrair a depreciação dos dois lados, passamos do produto bruto para a **renda líquida** disponível para a sociedade sem empobrecer seu capital."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "Muita gente troca os termos usados por Vasconcellos para diferenciar o total gasto do ganho líquido de capital.",
+      "sub": [
+       {
+        "rotulo": "Investimento bruto vs. Formação de capital",
+        "texto": "O **investimento bruto** inclui o valor usado apenas para repor máquinas velhas. Já a **formação de capital** na teoria econômica refere-se especificamente ao **investimento líquido**."
+       },
+       {
+        "rotulo": "FBCF vs. Investimento bruto",
+        "texto": "A **FBCF** abrange apenas bens fixos duráveis (máquinas e construções). O **investimento bruto** é mais amplo porque soma a **FBCF** com a **variação de estoques**."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "O investimento bruto corresponde apenas à formação bruta de capital fixo, sem incluir variação de estoques.",
-      "porque": "Na contabilidade social, a variação de estoques faz parte do investimento bruto junto com a FBCF."
+      "frase": "A variação de estoques não entra no investimento bruto porque estoques não são bens de capital fixo como máquinas.",
+      "porque": "O investimento bruto é justamente a soma da Formação Bruta de Capital Fixo (máquinas e construções) com a variação de estoques."
      },
      {
-      "frase": "Para encontrar o investimento líquido, soma-se a depreciação ao investimento bruto.",
-      "porque": "A depreciação representa perda ou desgaste de capital e deve ser subtraída do investimento bruto para se chegar ao líquido."
+      "frase": "O investimento líquido é sempre igual ao investimento bruto somado à depreciação.",
+      "porque": "É o inverso: o investimento bruto é igual ao líquido mais a depreciação; logo, o líquido é o bruto menos a depreciação."
      },
      {
-      "frase": "Um aumento de estoques deve ser descontado da FBCF no cálculo do investimento bruto.",
-      "porque": "O aumento de estoques é um acréscimo de capital no período e soma-se à FBCF."
+      "frase": "A expressão 'formação de capital' é sinônimo de investimento bruto.",
+      "porque": "Em Economia (conforme Vasconcellos), formação de capital significa especificamente o investimento líquido."
      }
     ],
-    "fonte": "Vasconcellos — Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
+    "fonte": "Vasconcellos, Economia Micro e Macro, Cap. 9 (Contabilidade Social, Questões 1, 2 e 8) · gerada pelo NotebookLM"
    }
   },
   {
@@ -288,32 +494,78 @@
    "c": 0,
    "p": "Investimento líquido = variação do estoque de capital.",
    "ficha": {
-    "titulo": "Contabilidade Social — investimento igual à depreciação",
+    "titulo": "Investimento — reposição do desgaste e estoque de capital",
     "topicos": [
      {
-      "rotulo": "Variação do estoque de capital",
-      "texto": "O **investimento líquido** mede a **variação do estoque de capital** de um país ao longo do período."
+      "rotulo": "Ideia central",
+      "texto": "O **investimento líquido** mede exatamente quanto o **estoque de capital físico** de um país cresceu ou encolheu em um ano. Se o **investimento bruto** for exatamente igual à **depreciação**, o investimento líquido é zero e o estoque de capital fica **inalterado**. Nesse cenário, a economia trabalhou apenas para repor o desgaste das máquinas e estruturas antigas, sem expandir sua capacidade produtiva."
      },
      {
-      "rotulo": "Quando Bruto = Depreciação",
-      "texto": "Se o **investimento bruto** do ano for igual à **depreciação**, o **investimento líquido é igual a zero** (**investimento bruto − depreciação = 0**)."
+      "rotulo": "Como funciona",
+      "texto": "Podemos comparar o **estoque de capital (K)** a uma caixa-d'água que recebe água nova (**investimento bruto**) e perde água por um furo (**depreciação**).",
+      "sub": [
+       {
+        "rotulo": "1. Caso de expansão (I_bruto > Depreciação)",
+        "texto": "O **investimento líquido** é positivo (ΔK > 0). O país repôs o que desgastou e ainda adicionou máquinas e obras novas, aumentando seu potencial de produção."
+       },
+       {
+        "rotulo": "2. Caso estacionário (I_bruto = Depreciação)",
+        "texto": "O **investimento líquido** é nulo (ΔK = 0). Tudo o que foi investido serviu apenas para substituir equipamentos quebrados ou obsoletos, mantendo o **estoque de capital** no mesmo tamanho."
+       },
+       {
+        "rotulo": "3. Caso de contração (I_bruto < Depreciação)",
+        "texto": "O **investimento líquido** é negativo (ΔK < 0). O desgaste supera os novos investimentos, fazendo o **estoque de capital** encolher e reduzindo a capacidade futura da economia."
+       }
+      ]
      },
      {
-      "rotulo": "Apenas reposição",
-      "texto": "Com investimento líquido nulo, o investimento realizado apenas **repõe o capital desgastado**, mantendo o **estoque de capital** do país sem aumento."
+      "rotulo": "Exemplo",
+      "texto": "Imagine uma transportadora brasileira que tem 100 caminhões, mas 10 ficam velhos demais para rodar neste ano (**depreciação** de 10 caminhões). Se a empresa comprar exatamente 10 caminhões novos (**investimento bruto** de 10), seu **investimento líquido** será 10 − 10 = 0. No fim do ano, ela continua exatamente com os mesmos 100 caminhões em operação."
+     },
+     {
+      "rotulo": "Ligações",
+      "texto": "A relação entre investimento líquido e estoque de capital conecta o presente ao futuro da produção nacional.",
+      "sub": [
+       {
+        "rotulo": "Estoque vs. Fluxo",
+        "texto": "O **estoque de capital (K)** é uma grandeza de **estoque** medida em uma data específica, enquanto o **investimento** e a **depreciação** são **fluxos** medidos ao longo do ano. O investimento líquido é o fluxo que altera o estoque."
+       },
+       {
+        "rotulo": "Crescimento e PIB vs. PIL",
+        "texto": "Quando o investimento bruto apenas iguala a depreciação, o **PIB** continua positivo (porque produzir caminhões de reposição gera renda hoje), mas o **PIL** mostra que não houve acréscimo líquido de riqueza produtiva."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "Um erro clássico é achar que investimento líquido zero significa que ninguém comprou máquinas ou que o **PIB** zerou.",
+      "sub": [
+       {
+        "rotulo": "Investimento líquido zero vs. Investimento bruto zero",
+        "texto": "Com **investimento líquido zero**, há compra real de máquinas e construções acontecendo, só que no exato tamanho da **depreciação**. Só haveria ausência total de gastos se o **investimento bruto** fosse zero."
+       },
+       {
+        "rotulo": "Estoque de capital igual vs. PIB igual",
+        "texto": "O **estoque de capital** ficar constante não significa que o **PIB** seja zero ou fique congelado. O PIB mede o fluxo anual de bens e serviços produzidos, incluindo os próprios bens de reposição."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "Se o investimento bruto iguala a depreciação, o estoque de capital cresce na proporção da depreciação.",
-      "porque": "Quando bruto e depreciação têm o mesmo valor, o investimento líquido é zero e o estoque de capital não aumenta."
+      "frase": "Se o investimento bruto é igual à depreciação, o estoque de capital do país cai a zero.",
+      "porque": "O que zera é a variação do estoque (investimento líquido = 0), e não o estoque acumulado de máquinas e construções que já existia."
      },
      {
-      "frase": "Qualquer investimento bruto positivo garante aumento do estoque de capital do país.",
-      "porque": "O estoque de capital só aumenta quando o investimento bruto supera a depreciação, gerando investimento líquido positivo."
+      "frase": "Quando o investimento apenas repõe a depreciação, não há nenhum investimento bruto no PIB.",
+      "porque": "O investimento bruto continua positivo e entra normalmente no PIB; apenas o resultado líquido após descontar o desgaste é nulo."
+     },
+     {
+      "frase": "Se o investimento bruto iguala a depreciação, o estoque de capital dobra de tamanho porque houve reposição.",
+      "porque": "Repor o que estragou apenas mantém o mesmo patamar anterior, sem gerar aumento líquido de capacidade."
      }
     ],
-    "fonte": "Vasconcellos — Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
+    "fonte": "Vasconcellos, Economia Micro e Macro, Cap. 9 (Contabilidade Social, Questões 1 e 2) · gerada pelo NotebookLM"
    }
   },
   {
@@ -337,36 +589,90 @@
    "c": 0,
    "p": "S = Y - C.",
    "ficha": {
-    "titulo": "Poupança das Famílias — definição em economia sem governo",
+    "titulo": "Poupança — definição em economia sem governo",
     "topicos": [
      {
-      "rotulo": "Renda disponível sem governo",
-      "texto": "Quando não há governo nem impostos, toda a **renda nacional (Y)** fica disponível diretamente para as famílias. Assim, a **renda disponível (Yd)** é exatamente igual à renda total (Y)."
+      "rotulo": "Ideia central",
+      "texto": "A **poupança** (**S**) representa a parcela da **renda** (**Y**) que as famílias recebem e decidem não gastar imediatamente em **consumo** (**C**). Em uma economia simplificada **sem governo**, não há cobrança de impostos, então toda a renda gerada fica disponível para as famílias escolherem entre consumir hoje ou guardar para depois."
      },
      {
-      "rotulo": "Destino da renda",
-      "texto": "As famílias só têm dois destinos para essa renda: **consumir (C)** ou **poupar (S)**. Por isso, a função consumo e a função poupança são complementares (**Y = C + S**)."
+      "rotulo": "Como funciona",
+      "texto": "Para entender a definição, basta acompanhar o destino de cada real que entra no orçamento das **famílias**. Como não existem tributos nesse modelo simplificado, a **renda disponível** coincide exatamente com a **renda nacional** (**Y**).",
+      "sub": [
+       {
+        "rotulo": "Passo 1 — Renda disponível sem governo",
+        "texto": "Normalmente, a **renda disponível** é a renda total menos os **impostos** (**T**). Quando não há governo, **T = 0**, logo toda a **renda** (**Y**) pertence integralmente às famílias."
+       },
+       {
+        "rotulo": "Passo 2 — Destino da renda (C e S)",
+        "texto": "As famílias dividem essa renda em apenas dois caminhos possíveis: gastar em bens e serviços de **consumo** (**C**) ou guardar o restante como **poupança** (**S**). Assim, vale a identidade **Y = C + S**."
+       },
+       {
+        "rotulo": "Passo 3 — Fórmula da poupança",
+        "texto": "Isolando a poupança na equação, chegamos diretamente à definição **S = Y - C**. Se o consumo cresce enquanto a renda fica parada, a **poupança** diminui na mesma medida."
+       }
+      ]
      },
      {
-      "rotulo": "Fórmula da poupança",
-      "texto": "A **poupança (S)** é a parcela da renda que não foi gasta em consumo no período: **S = Y − C**. Se a família gasta menos do que ganha, sua poupança é positiva."
+      "rotulo": "Exemplo",
+      "texto": "Imagine uma economia sem governo em que as famílias recebem **R$ 10.000** de **renda** (**Y**) por mês pela venda do seu trabalho e de outros fatores às empresas. Se elas gastam **R$ 7.500** com alimentação, moradia e lazer (**C**), a **poupança** (**S**) será **10.000 - 7.500 = R$ 2.500**, que é exatamente a parte da renda não consumida."
+     },
+     {
+      "rotulo": "Ligações",
+      "texto": "A definição **S = Y - C** é a ponte entre o que acontece no orçamento das famílias e os grandes agregados da **Contabilidade Social**. Ela conecta o **fluxo circular da renda** ao equilíbrio entre **poupança** e **investimento**.",
+      "sub": [
+       {
+        "rotulo": "Fluxo circular e vazamento",
+        "texto": "No **fluxo circular da renda**, as empresas pagam salários, juros, aluguéis e lucros às famílias (**fluxo monetário**), que devolvem esse dinheiro comprando bens e serviços. Quando as famílias poupam (**S**), parte dessa renda sai temporariamente do giro de consumo, formando um **vazamento** no fluxo."
+       },
+       {
+        "rotulo": "Óticas do PIB e igualdade I = S",
+        "texto": "Pela **ótica do dispêndio**, o produto de uma economia fechada e sem governo é **Y = C + I**, em que **I** é o **investimento**. Comparando com **Y = C + S** pela **ótica da renda**, concluímos que, em equilíbrio, o **vazamento** da poupança precisa igualar a **injeção** do investimento (**I = S**)."
+       },
+       {
+        "rotulo": "Economia sem governo e PIB = PNB",
+        "texto": "Sem governo, não existem impostos indiretos nem subsídios, o que torna o **PIB a preços de mercado** igual ao **PIB a custo de fatores**. Se também não houver transações com o exterior, não há renda líquida enviada ou recebida de fora, fazendo o **PIB** coincidir com a **Renda Nacional Bruta** (**PNB**)."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "Em provas de introdução à macroeconomia, o erro mais comum é misturar **poupança** com outros conceitos do dia a dia financeiro. Vale separar bem cada par de termos vizinhos.",
+      "sub": [
+       {
+        "rotulo": "Poupança (S) vs. Investimento (I)",
+        "texto": "**Poupança** é a abstinência de consumo das famílias (**S = Y - C**), ou seja, renda não gasta. Já **investimento**, na **Contabilidade Social**, é a **formação de capital** físico — como máquinas, fábricas e variação de estoques — que amplia a capacidade produtiva."
+       },
+       {
+        "rotulo": "Poupança vs. Compra de ações",
+        "texto": "No cotidiano, muita gente diz que está \"investindo\" ao comprar **ações** na bolsa ou aplicar no banco, mas isso é apenas transferência de ativos financeiros. Para a macroeconomia, comprar ações não é **investimento agregado** nem altera por si só a produção de bens e serviços."
+       },
+       {
+        "rotulo": "Poupança (fluxo) vs. Riqueza (estoque)",
+        "texto": "A **poupança** é uma variável de **fluxo**, medida em um período (quanto sobrou da renda daquele mês ou ano). Já a **riqueza** ou patrimônio acumulado ao longo do tempo é uma variável de **estoque**, medida em um instante específico."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "Poupança é todo o dinheiro que a família recebe de salário no mês.",
-      "porque": "O total recebido no mês é a renda (Y); a poupança (S) é apenas a parte dessa renda que sobra depois de descontar o consumo (C)."
+      "frase": "A poupança das famílias é o dinheiro aplicado na compra de ações ou títulos financeiros.",
+      "porque": "A compra de ações é apenas uma aplicação financeira e não define poupança na macroeconomia; poupança é a parcela da renda do período que não foi gasta em consumo."
      },
      {
-      "frase": "Em uma economia sem governo, a poupança das famílias é igual à renda somada ao consumo (S = Y + C).",
-      "porque": "Como a renda é dividida entre consumo e poupança (Y = C + S), a poupança é a diferença entre renda e consumo (S = Y − C), e não a soma."
+      "frase": "A poupança é igual ao investimento produtivo realizado pelas próprias famílias.",
+      "porque": "Quem realiza o investimento produtivo (formação de capital) são as empresas; as famílias poupam ao deixar de consumir parte de sua renda, mesmo que em equilíbrio valha I = S."
      },
      {
-      "frase": "Poupança é a compra de ações na bolsa de valores ou de títulos financeiros.",
-      "porque": "Na Contabilidade Social e no modelo keynesiano, poupança é simplesmente a renda não consumida; a compra de ações é apenas uma aplicação ou transferência financeira."
+      "frase": "Mesmo sem governo, a poupança das famílias é calculada descontando os impostos da renda total.",
+      "porque": "Sem governo não há tributação, então a renda disponível das famílias coincide com a renda total (Y), restando apenas a divisão entre consumo (C) e poupança (S)."
+     },
+     {
+      "frase": "A poupança corresponde a toda a renda das famílias somada ao consumo do período.",
+      "porque": "Consumo e poupança são destinos alternativos da mesma renda (Y = C + S), portanto a poupança é a diferença entre renda e consumo (S = Y - C), nunca a soma."
      }
     ],
-    "fonte": "Vasconcellos — Cap. 10 (Determinação do Nível de Renda e Produto Nacionais) · gerada pelo NotebookLM"
+    "fonte": "Vasconcellos, Economia Micro e Macro, Capítulos 1, 9 e 10; Provas antigas do notebook (Fluxo Circular da Renda e Óticas do PIB) · gerada pelo NotebookLM"
    }
   },
   {
@@ -390,36 +696,74 @@
    "c": 0,
    "p": "Economia fechada e sem governo: I = S = Y - C.",
    "ficha": {
-    "titulo": "Poupança e investimento — economia fechada e sem governo",
+    "titulo": "Poupança e Investimento na economia simples — aplicação de I = S = Y - C",
     "topicos": [
      {
-      "rotulo": "Renda disponível sem governo",
-      "texto": "Quando não há governo nem impostos, toda a **renda nacional (Y)** fica disponível para as famílias dividirem entre **consumo (C)** e **poupança (S)**, ou seja, **Y = C + S**."
+      "rotulo": "Ideia central",
+      "texto": "Numa **economia fechada e sem governo**, sabendo apenas a **renda (Y)** e o **consumo (C)**, já é possível determinar o valor exato da **poupança (S)** e do **investimento (I)**. Isso ocorre porque toda renda não gasta em consumo vira poupança (**S = Y - C**) e, nesse modelo simples, toda poupança iguala o investimento (**I = S**). Portanto, ambos assumem exatamente o mesmo valor numérico."
      },
      {
-      "rotulo": "Cálculo da poupança",
-      "texto": "A **poupança (S)** é a parcela da renda que não foi gasta em consumo, obtida diretamente por **S = Y - C**."
+      "rotulo": "Como funciona",
+      "texto": "O cálculo direto exige apenas duas contas simples baseadas nas identidades da economia fechada e sem governo.",
+      "sub": [
+       {
+        "rotulo": "Passo 1: calcular a poupança (S)",
+        "texto": "Pela ótica da renda sem impostos, a renda total se divide entre consumo e poupança (**Y = C + S**). Isolando a poupança, obtém-se **S = Y - C**."
+       },
+       {
+        "rotulo": "Passo 2: encontrar o investimento (I)",
+        "texto": "Pela ótica da despesa sem governo e sem setor externo, o produto é **Y = C + I**, o que dá **I = Y - C**. Como **S** e **I** são iguais à mesma diferença **Y - C**, vale **I = S**."
+       }
+      ]
      },
      {
-      "rotulo": "Igualdade entre poupança e investimento",
-      "texto": "Numa economia fechada e sem governo, os vazamentos igualam as injeções, logo o **investimento (I)** é exatamente igual à **poupança (S)**, portanto **I = S = Y - C**."
+      "rotulo": "Exemplo",
+      "texto": "Considere uma economia fechada e sem governo com renda anual de R$ 800 bilhões (**Y = 800**) e consumo das famílias de R$ 600 bilhões (**C = 600**). Primeiro, calcula-se a poupança subtraindo o consumo da renda: **S = 800 - 600 = R$ 200 bilhões**. Como não há governo nem setor externo, o investimento é idêntico à poupança, logo **I = R$ 200 bilhões** também."
+     },
+     {
+      "rotulo": "Ligações",
+      "texto": "Esse exercício numérico resume a ligação entre as três óticas do PIB e o fluxo circular simples.",
+      "sub": [
+       {
+        "rotulo": "Óticas do PIB",
+        "texto": "O cálculo aplica diretamente a identidade entre **produto**, **renda** e **despesa**. O mesmo total **Y** mede o que foi produzido, o que foi recebido pelas famílias e o que foi gasto em **C + I**."
+       },
+       {
+        "rotulo": "Fluxo circular da renda",
+        "texto": "No fluxo circular simples, o consumo retorna diretamente às empresas pela compra de bens finais, enquanto o valor poupado pelas famílias corresponde exatamente ao valor dos bens de **investimento** (incluindo estoques) absorvidos pelas empresas."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "Na hora de fazer a conta, atenção para não dividir ou somar valores que representam a mesma coisa.",
+      "sub": [
+       {
+        "rotulo": "Valor de cada um vs. divisão pela metade",
+        "texto": "Um erro comum é dividir a diferença **Y - C** por dois para dar metade à poupança e metade ao investimento. Na verdade, **cada um deles** vale **Y - C** inteiro, pois **S** e **I** são duas óticas da mesma parcela não consumida."
+       },
+       {
+        "rotulo": "Consumo (C) vs. Investimento (I)",
+        "texto": "O **consumo** das famílias atende às necessidades correntes e se esgota no período, enquanto o **investimento** amplia ou repõe o capital produtivo e os estoques. Somados, **C + I** fecham o total do **produto (Y)**."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "A poupança é igual à soma da renda com o consumo (S = Y + C).",
-      "porque": "A poupança é a parte da renda não consumida, devendo-se subtrair o consumo da renda (Y - C)."
+      "frase": "Se sobram R$ 200 bilhões da renda após o consumo, a poupança é R$ 100 bilhões e o investimento é R$ 100 bilhões.",
+      "porque": "Não se divide o saldo por dois: **poupança** e **investimento** valem ambos R$ 200 bilhões (**S = I = Y - C**), pois medem a mesma parcela sob óticas distintas."
      },
      {
-      "frase": "Mesmo sem governo e sem setor externo, o investimento realizado pode ser maior que a poupança realizada.",
-      "porque": "Na ausência de governo e setor externo, toda a renda não consumida financia o investimento, mantendo a igualdade I = S."
+      "frase": "Não é possível calcular o investimento sem conhecer a taxa de juros ou os gastos do governo.",
+      "porque": "Numa **economia fechada e sem governo**, a identidade contábil **I = S = Y - C** determina o investimento diretamente a partir de **Y** e **C**."
      },
      {
-      "frase": "Para encontrar o investimento, deve-se calcular I = Y - S.",
-      "porque": "A diferença Y - S corresponde ao consumo (C), enquanto o investimento iguala a própria poupança (S)."
+      "frase": "A soma de poupança e investimento (S + I) é sempre igual à diferença entre renda e consumo (Y - C).",
+      "porque": "Não se soma **S + I**; cada um deles individualmente é igual a **Y - C** (**S = Y - C** e **I = Y - C**)."
      }
     ],
-    "fonte": "Vasconcellos, Cap. 10 (Determinação da Renda) · gerada pelo NotebookLM"
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social) e Cap. 10 (Determinação do Nível de Renda e Produto Nacionais) · gerada pelo NotebookLM"
    }
   },
   {
@@ -440,46 +784,78 @@
    ],
    "p": "Y = C + I e Y = C + S → I = S (fechada, sem governo).",
    "ficha": {
-    "titulo": "Contas Nacionais e Renda — identidade entre investimento e poupança (I = S)",
+    "titulo": "Identidade I = S — por que investimento iguala poupança na economia simples",
     "topicos": [
      {
-      "rotulo": "Economia fechada e sem governo",
-      "texto": "Sem transações com o exterior nem setor público, não há impostos, gastos do governo, exportações ou importações, de modo que todo o **produto** gerado equivale à **renda** da economia (**produto = renda**)."
+      "rotulo": "Ideia central",
+      "texto": "Numa **economia fechada e sem governo**, tudo o que é produzido vira renda e todo gasto se divide entre consumo e investimento, o que torna o **investimento (I)** necessariamente igual à **poupança (S)**. Essa igualdade vem diretamente da equivalência entre as **óticas do produto, da despesa e da renda** na contabilidade social. Quando entram o governo e o setor externo, a conta ganha novos termos e **I = S** deixa de valer de forma isolada."
      },
      {
-      "rotulo": "Ótica do produto vs. da renda",
-      "texto": "A igualdade aparece ao separar o que não é destinado ao **consumo (C)** nos dois lados da economia:",
+      "rotulo": "Como funciona",
+      "texto": "A igualdade aparece em três passos simples ao comparar como o produto é gasto e como a renda é usada.",
       "sub": [
        {
-        "rotulo": "Pelo lado do produto",
-        "texto": "A parte da produção (**Y**) que não é consumida corresponde ao **investimento (I)**, formando a equação **Y = C + I**."
+        "rotulo": "Ótica do produto / despesa",
+        "texto": "Sem governo e sem transações com o exterior, os bens finais produzidos (**Y**) só podem ser comprados pelas famílias para **consumo (C)** ou pelas empresas como **investimento (I)**. Assim, temos a identidade **Y = C + I**."
        },
        {
-        "rotulo": "Pelo lado da renda",
-        "texto": "A parte da renda (**Y**) que não é gasta em consumo forma a **poupança (S)**, expressa por **Y = C + S**."
+        "rotulo": "Ótica da renda",
+        "texto": "Todo o valor produzido gera **renda (Y)** para as famílias na forma de salários, aluguéis, juros e lucros. Sem impostos, as famílias destinam toda essa renda ao **consumo (C)** ou à **poupança (S)**, resultando em **Y = C + S**."
+       },
+       {
+        "rotulo": "Igualando as duas expressões",
+        "texto": "Como o produto **Y** e a renda **Y** são idênticos, igualamos **C + I = C + S**. Cortando **C** dos dois lados, chegamos à identidade fundamental da economia simples: **I = S**."
        }
       ]
      },
      {
-      "rotulo": "Igualdade I = S",
-      "texto": "Como **produto = renda** (**C + I = C + S**), o **investimento** é necessariamente igual à **poupança** (**I = S**)."
+      "rotulo": "Exemplo",
+      "texto": "Imagine uma economia fechada e sem governo que produziu R$ 1.000 bilhões em bens e serviços no ano (**Y = 1.000**). Desse total, as famílias consumiram R$ 750 bilhões (**C = 750**), poupando os R$ 250 bilhões restantes (**S = 250**). Pela ótica da despesa, a parcela da produção não consumida pelas famílias (R$ 250 bilhões) corresponde exatamente ao **investimento** das empresas em máquinas, construções e estoques (**I = 250 = S**)."
      },
      {
-      "rotulo": "Identidade contábil vs. equilíbrio",
-      "texto": "Na contabilidade social (*ex post*), **I = S** é sempre uma **identidade**; já no modelo keynesiano (*ex ante*), o equilíbrio da renda exige que os **investimentos planejados** igualem as **poupanças planejadas**."
+      "rotulo": "Ligações",
+      "texto": "A relação entre poupança e investimento conecta o fluxo circular à versão mais completa da contabilidade nacional.",
+      "sub": [
+       {
+        "rotulo": "Fluxo circular da renda",
+        "texto": "No modelo simples de **famílias e empresas**, a poupança (**S**) funciona como um **vazamento** do fluxo de consumo, enquanto o investimento (**I**) funciona como uma **injeção** de demanda. Na contabilidade realizada, os vazamentos igualam as injeções (**I = S**)."
+       },
+       {
+        "rotulo": "Economia com governo e setor externo",
+        "texto": "Ao incluir governo (impostos **T** e gastos **G**) e comércio exterior (exportações **X** e importações **M**), a igualdade se amplia. A conta passa a envolver o saldo do governo e a **poupança externa**, de modo que o investimento não precisa mais ser igual apenas à poupança privada."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "É importante observar as hipóteses do modelo para não aplicar a fórmula no cenário errado.",
+      "sub": [
+       {
+        "rotulo": "Economia simples vs. economia aberta com governo",
+        "texto": "A igualdade direta **I = S** vale estritamente numa **economia fechada e sem governo**. Numa economia real, com impostos, gastos públicos e transações externas, outros fatores entram no fechamento da conta."
+       },
+       {
+        "rotulo": "Identidade realizada vs. planos de gasto",
+        "texto": "Na contabilidade social (**ex post**), **I = S** sempre fecha porque variações involuntárias de estoques entram no investimento realizado. Já nas decisões planejadas (**ex ante**), poupança e investimento desejados podem ser diferentes."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "A identidade simples I = S depende da presença de impostos e gastos do governo.",
-      "porque": "Quando há governo e setor externo, entram tributos, gastos públicos e saldo externo na equação; a forma direta I = S vale justamente na economia fechada e sem governo."
+      "frase": "A igualdade I = S vale exatamente do mesmo jeito em uma economia com governo e setor externo.",
+      "porque": "Com governo e setor externo, entram impostos, gastos públicos, exportações e importações, o que impede que **I = S** valha isoladamente sem ajustes."
      },
      {
-      "frase": "Na contabilidade realizada de uma economia fechada sem governo, a poupança pode superar o investimento.",
-      "porque": "Como tudo o que é produzido vira renda e a parcela não consumida é investimento pelo lado do produto e poupança pelo lado da renda, ambos são idênticos."
+      "frase": "Pela ótica da renda, a renda nacional é igual a consumo mais investimento (Y = C + I).",
+      "porque": "**Y = C + I** representa a **ótica do produto ou da despesa**; pela **ótica da renda**, as famílias consomem ou poupam (**Y = C + S**)."
+     },
+     {
+      "frase": "Se as famílias pouparem parte da renda, esse valor sai do produto nacional e reduz a igualdade entre produto e renda.",
+      "porque": "A parcela não consumida forma a **poupança (S)** e tem como contrapartida física a parcela da produção destinada ao **investimento (I)**, mantendo **Produto = Renda**."
      }
     ],
-    "fonte": "Vasconcellos — Cap. 9 (Contabilidade Social) e Cap. 10 (Determinação do Nível de Renda e Produto Nacionais) · gerada pelo NotebookLM"
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social) e Cap. 10 (Determinação do Nível de Renda e Produto Nacionais) · gerada pelo NotebookLM"
    }
   },
   {
@@ -500,40 +876,90 @@
    ],
    "p": "Sp = Y - T - C; Sg = T - G; I = Sp + Sg.",
    "ficha": {
-    "titulo": "Poupança privada, pública e investimento — economia fechada com governo",
+    "titulo": "Poupança e Investimento — Poupança privada, poupança do governo e financiamento em economia fechada",
     "topicos": [
      {
-      "rotulo": "Poupança privada (Sp)",
-      "texto": "Com governo, desconta-se a **tributação (T)** da renda total para obter a renda disponível (**Y - T**); subtraindo o **consumo (C)**, calcula-se **Sp = Y - T - C**."
+      "rotulo": "Ideia central",
+      "texto": "Em uma **economia fechada com governo**, tudo o que é produzido e gera renda acaba sendo consumido pelas famílias, gasto pelo setor público ou poupado para financiar o **investimento**. A **poupança total (S)** é a soma do que sobra para o setor privado (**poupança privada**) com o resultado das contas públicas (**poupança do governo**), garantindo que, no agregado, o **investimento (I)** seja igual à poupança disponível."
      },
      {
-      "rotulo": "Poupança do governo (Sg)",
-      "texto": "É a diferença entre o que o governo arrecada com **impostos (T)** e o que gasta (**G**), dada por **Sg = T - G**."
+      "rotulo": "Como funciona",
+      "texto": "Para descobrir quanto a economia consegue investir, dividimos o raciocínio em três passos ligados à **renda agregada (Y)** e ao uso dela pelos agentes. Primeiro calculamos o que sobra para as famílias após impostos e consumo, depois avaliamos o saldo do governo e, por fim, somamos os dois resultados.",
+      "sub": [
+       {
+        "rotulo": "1. Renda disponível e poupança privada (Sp)",
+        "texto": "Da **renda total (Y)** gerada na economia, o governo retira os **impostos (T)**, deixando as famílias com a **renda disponível (Yd = Y - T)**. Desse valor disponível, parte vai para o **consumo (C)** e o restante forma a **poupança privada (Sp = Y - T - C)**."
+       },
+       {
+        "rotulo": "2. Poupança do governo (Sg)",
+        "texto": "O governo arrecada **impostos (T)** e realiza **gastos públicos (G)** em bens e serviços. Quando arrecada mais do que gasta, gera **superávit** e **poupança pública positiva (Sg = T - G > 0)**; quando gasta mais do que arrecada, ocorre **déficit público (Sg < 0)**."
+       },
+       {
+        "rotulo": "3. Poupança total e investimento (I = S)",
+        "texto": "A **poupança nacional total (S)** resulta da soma **S = Sp + Sg**, que na contabilidade nacional equivale exatamente ao **investimento agregado (I)**. Se o governo tem **déficit (Sg < 0)**, ele consome parte da **poupança privada**, reduzindo o volume total de recursos disponíveis para investir."
+       }
+      ]
      },
      {
-      "rotulo": "Déficit ou superávit público",
-      "texto": "Se os gastos superam os impostos (**G > T**), o governo tem **déficit** (**Sg negativa**), o que consome parte da poupança privada e reduz o total disponível para investir."
+      "rotulo": "Exemplo",
+      "texto": "Imagine uma **economia fechada** com **renda (Y) de R$ 800 bilhões**, **consumo das famílias (C) de R$ 500 bilhões**, **impostos (T) de R$ 150 bilhões** e **gastos do governo (G) de R$ 180 bilhões**. A **poupança privada** é de R$ 150 bilhões (800 - 150 - 500), enquanto a **poupança do governo** é negativa em R$ 30 bilhões (150 - 180), configurando um **déficit público**. Somando as duas parcelas, a **poupança total** e o **investimento (I)** caem para R$ 120 bilhões (150 - 30), confirmando que o déficit absorveu parte da poupança privada."
      },
      {
-      "rotulo": "Investimento total (I)",
-      "texto": "Na economia fechada com governo, os vazamentos igualam as injeções (**S + T = G + I**), logo o investimento é a soma algébrica das duas poupanças: **I = Sp + Sg**."
+      "rotulo": "Ligações",
+      "texto": "A relação entre **poupança** e **investimento** conecta diretamente o fluxo de recursos entre famílias, empresas e Estado com a medição do produto nacional. Ela traduz, em termos financeiros, o mesmo equilíbrio visto nas contas de produção e despesa.",
+      "sub": [
+       {
+        "rotulo": "Óticas do PIB e identidade da despesa",
+        "texto": "Pela **ótica do dispêndio (despesa)** em economia fechada, o produto é **Y = C + I + G**, enquanto pela **ótica da renda** ele se divide entre consumo, impostos e poupança privada (**Y = C + T + Sp**). Igualando as duas expressões, chega-se diretamente a **I = (Y - T - C) + (T - G)**, isto é, **I = Sp + Sg**."
+       },
+       {
+        "rotulo": "Fluxo circular da renda (vazamentos e injeções)",
+        "texto": "No **fluxo circular da renda**, a **poupança privada (Sp)** e os **impostos (T)** funcionam como **vazamentos** que saem do circuito entre famílias e empresas. Já o **investimento (I)** e os **gastos do governo (G)** atuam como **injeções** que retornam ao fluxo, mantendo o equilíbrio quando **Sp + T = I + G**."
+       },
+       {
+        "rotulo": "Economia fechada vs. PIB e PNB",
+        "texto": "Como estamos em uma **economia fechada**, não há envio nem recebimento de renda do exterior, fazendo o **PIB** coincidir com o **PNB**. Nesse cenário sem setor externo, todo o **investimento interno** precisa ser financiado exclusivamente pela **poupança doméstica (Sp + Sg)**."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "Na hora da prova, é comum trocar o conceito econômico de **investimento** por aplicações financeiras ou confundir a **poupança privada** com a **poupança total**. Veja os pares que mais geram erro.",
+      "sub": [
+       {
+        "rotulo": "Investimento econômico vs. investimento financeiro",
+        "texto": "Na contabilidade social, **investimento (I)** significa aumento da capacidade produtiva (máquinas, equipamentos, construções e variação de estoques). Comprar ações, títulos públicos ou deixar dinheiro na poupança bancária é **aplicação financeira**, que representa apenas transferência de **poupança**, não investimento agregado."
+       },
+       {
+        "rotulo": "Poupança privada (Sp) vs. Poupança total (S)",
+        "texto": "A **poupança privada (Sp)** olha só para o bolso das famílias e empresas após pagar impostos e consumir (**Y - T - C**). A **poupança total (S)** inclui também o saldo do governo (**Sg = T - G**), sendo maior que Sp quando há superávit e menor que Sp quando há déficit."
+       },
+       {
+        "rotulo": "Fluxo real vs. Fluxo nominal (monetário)",
+        "texto": "O **fluxo real** corresponde à circulação física de fatores de produção e de bens e serviços finais (incluindo máquinas de **investimento**). O **fluxo nominal** representa a contrapartida em moeda (salários, impostos, **poupança** financeira e pagamentos de consumo), medida a preços correntes."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "Para calcular a poupança privada com governo, basta fazer Sp = Y - C, ignorando os impostos.",
-      "porque": "Os impostos reduzem a renda disponível das famílias, sendo obrigatório descontá-los (Sp = Y - T - C)."
+      "frase": "Em uma economia fechada com governo, o investimento agregado é sempre igual apenas à poupança privada (I = Sp).",
+      "porque": "Ignora o papel do setor público: o governo também poupa ou despoupa, de modo que o investimento depende da soma da poupança privada com a poupança do governo (I = Sp + Sg)."
      },
      {
-      "frase": "A poupança do governo é dada por G - T, ficando positiva quando o governo gasta mais do que arrecada.",
-      "porque": "A poupança pública é receita menos despesa (T - G); quando G > T, há déficit público e a poupança do governo é negativa."
+      "frase": "Para calcular a poupança privada, basta subtrair o consumo da renda total (Sp = Y - C), sem descontar os impostos.",
+      "porque": "As famílias não podem poupar nem consumir a parcela da renda recolhida pelo Estado; a poupança privada sai da renda disponível (Yd = Y - T), logo Sp = Y - T - C."
      },
      {
-      "frase": "Quando a poupança do governo é negativa, ela deve ser somada em valor positivo ao investimento.",
-      "porque": "Um déficit público reduz a poupança total da economia; por isso, soma-se algebricamente o sinal negativo de Sg em I = Sp + Sg."
+      "frase": "Um déficit do governo (G > T) aumenta o investimento da economia porque os gastos públicos injetam dinheiro no sistema.",
+      "porque": "Na identidade contábil de economia fechada, se G supera T mantendo Y e C fixos, a poupança pública fica negativa (Sg < 0) e reduz a poupança total disponível para financiar o investimento."
+     },
+     {
+      "frase": "Quando o governo arrecada menos do que gasta, a poupança do governo é positiva e se soma à poupança privada.",
+      "porque": "Inverte o sinal do saldo público: poupança do governo é T - G, então gastar mais do que arrecada gera poupança pública negativa (déficit), que subtrai recursos da poupança total."
      }
     ],
-    "fonte": "Vasconcellos, Cap. 10 e Cap. 12 (Análise IS-LM) · gerada pelo NotebookLM"
+    "fonte": "Vasconcellos, Economia Micro e Macro (Cap. 1, 9 e 10) e provas antigas de Macroeconomia do caderno · gerada pelo NotebookLM"
    }
   },
   {
@@ -554,40 +980,78 @@
    ],
    "p": "I = Sp + Sg + Sext.",
    "ficha": {
-    "titulo": "Poupança externa — financiamento do investimento em economia aberta",
+    "titulo": "Financiamento do Investimento — poupança privada, do governo e externa",
     "topicos": [
      {
-      "rotulo": "Três fontes de financiamento",
-      "texto": "Numa economia aberta e com governo, o **investimento total (I)** pode ser financiado por três fontes: **poupança privada (Sp)**, **poupança do governo (Sg)** e **poupança externa (Sext)**."
+      "rotulo": "Ideia central",
+      "texto": "Em uma **economia aberta e com governo**, o **investimento agregado (I)** não depende apenas do que as famílias guardam. Ele é financiado pela soma da **poupança privada (Sp)**, da **poupança do governo (Sg)** e da **poupança externa (Sext)**."
      },
      {
-      "rotulo": "Identidade na economia aberta",
-      "texto": "A soma das poupanças internas com os recursos vindos do exterior sustenta o investimento agregado, expressa por **I = Sp + Sg + Sext**."
+      "rotulo": "Como funciona",
+      "texto": "Partimos da igualdade entre **poupança total** e **investimento (I = S)** e abrimos quem são os agentes que poupam. Cada setor contribui positiva ou negativamente para o fundo que financia máquinas, obras e estoques.",
+      "sub": [
+       {
+        "rotulo": "Poupança privada (Sp)",
+        "texto": "É a parte da renda das **famílias e empresas** que sobra após pagar **impostos** e realizar o **consumo**. Quanto mais o setor privado poupa, maior a oferta interna de recursos para investir."
+       },
+       {
+        "rotulo": "Poupança do governo (Sg)",
+        "texto": "É a diferença entre a **arrecadação de impostos (T)** e os **gastos correntes do governo (G)**, ou seja, **Sg = T - G**. Um **superávit** (T > G) soma recursos para investir, enquanto um **déficit** (G > T) consome parte da poupança dos outros setores."
+       },
+       {
+        "rotulo": "Poupança externa (Sext)",
+        "texto": "Representa os recursos vindos do resto do mundo quando o país **compra mais do exterior (importações e rendas enviadas)** do que **vende ao exterior (exportações e rendas recebidas)**. Na prática, absorvemos bens e serviços estrangeiros para complementar o investimento doméstico."
+       }
+      ]
      },
      {
-      "rotulo": "Quando surge a poupança externa",
-      "texto": "A **poupança externa** aparece quando o país tem **déficit em conta corrente** (transações correntes), ou seja, gasta mais com bens e serviços do exterior do que recebe."
+      "rotulo": "Exemplo",
+      "texto": "Suponha que um país precise investir **R$ 500 bilhões** no ano, mas o setor privado poupou **R$ 380 bilhões** e o governo teve um **superávit** de **R$ 40 bilhões**. Para fechar os **R$ 500 bilhões**, entram **R$ 80 bilhões** de **poupança externa**, pois **380 + 40 + 80 = 500**."
      },
      {
-      "rotulo": "Sentido real vs. financeiro",
-      "texto": "Esse déficit externo significa uma **importação de poupança** (entrada líquida de bens e serviços canalizada para investimentos domésticos), gerando aumento do **passivo externo** do país."
+      "rotulo": "Ligações",
+      "texto": "A equação **I = Sp + Sg + Sext** traduz a **ótica da despesa** do PIB em termos de financiamento. Ela mostra que abrir a economia e incluir o Estado muda o equilíbrio simples entre famílias e empresas.",
+      "sub": [
+       {
+        "rotulo": "Identidade I = S na economia aberta",
+        "texto": "Na economia fechada e sem governo, vale apenas **I = Sp**. Ao incluir governo e exterior, todas as injeções e vazamentos se somam na identidade **I = Sp + Sg + Sext**."
+       },
+       {
+        "rotulo": "PIB × PNB e setor externo",
+        "texto": "Quando o país envia mais renda ao exterior do que recebe, o **PIB** fica maior que o **PNB**. Essa absorção líquida de recursos reais do exterior está ligada ao papel da **poupança externa** no financiamento interno."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "Os termos sobre poupança pública e externa costumam gerar inversões de sinal na hora da prova. Fique atento a estes dois pares.",
+      "sub": [
+       {
+        "rotulo": "Poupança externa positiva × Exportar mais que importar",
+        "texto": "A **poupança externa** é positiva quando o país **gasta mais com o exterior do que recebe dele** (importa mais bens e serviços do que exporta). Quando o país exporta mais do que importa, ele está enviando poupança para fora, reduzindo a poupança externa."
+       },
+       {
+        "rotulo": "Superávit do governo × Déficit do governo na poupança",
+        "texto": "Um **superávit do governo** significa **Sg > 0**, aumentando a poupança total disponível para investir. Já um **déficit público** significa **Sg < 0**, reduzindo a poupança agregada."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "O investimento doméstico só pode ser financiado pela poupança das famílias do próprio país.",
-      "porque": "Além da poupança privada, a poupança do governo e a poupança externa (via déficit em conta corrente) também financiam o investimento."
+      "frase": "O investimento nacional só pode ser financiado pela poupança das famílias do próprio país.",
+      "porque": "Em uma economia aberta e com governo, além da poupança privada, o superávit do governo e os recursos do exterior (poupança externa) também financiam o investimento."
      },
      {
-      "frase": "Superávit em transações correntes significa entrada de poupança externa no país.",
-      "porque": "O superávit externo indica que o país enviou mais bens e serviços do que recebeu, reduzindo a poupança externa (exportação de poupança)."
+      "frase": "A poupança externa surge quando o país exporta muito mais do que importa.",
+      "porque": "Quando exporta mais do que importa, o país envia bens ao exterior; a poupança externa aparece justamente no caso oposto, quando se absorve mais bens e serviços do exterior do que se envia."
      },
      {
-      "frase": "Déficit em conta corrente impede o país de financiar investimentos com recursos externos.",
-      "porque": "Pelo contrário, o déficit em transações correntes corresponde exatamente à absorção de poupança externa para investimentos domésticos."
+      "frase": "Um superávit do governo reduz o dinheiro disponível para investimentos privados.",
+      "porque": "O superávit fiscal representa poupança positiva do governo (T > G), o que soma recursos à poupança total da economia."
      }
     ],
-    "fonte": "Vasconcellos, Cap. 14 (O Setor Externo) e Cap. 16 · gerada pelo NotebookLM"
+    "fonte": "Vasconcellos, Economia Micro e Macro, Cap. 9 (Contabilidade Social), Cap. 14 (O Setor Externo — conceito de absorção de poupança externa) e Cap. 16 (Noções de Crescimento e Desenvolvimento Econômico) · gerada pelo NotebookLM"
    }
   },
   {
@@ -611,36 +1075,78 @@
    "c": 0,
    "p": "Fluxo (poupança) alimenta o estoque (riqueza).",
    "ficha": {
-    "titulo": "Poupança e Riqueza — variável fluxo vs. variável estoque",
+    "titulo": "Fluxo e Estoque — poupança no período versus riqueza acumulada",
     "topicos": [
      {
-      "rotulo": "Variável fluxo",
-      "texto": "Mede algo que acontece **ao longo de um período** de tempo (como um mês ou um ano). A **poupança** é um fluxo porque mostra quanto da renda foi guardado naquele intervalo."
+      "rotulo": "Ideia central",
+      "texto": "Em economia, **poupança** é uma variável de **fluxo**, medida ao longo de um intervalo de tempo (como um mês ou um ano). Já a **riqueza** (ou patrimônio) é uma variável de **estoque**, medida em uma data específica como resultado de tudo o que foi acumulado até ali."
      },
      {
-      "rotulo": "Variável estoque",
-      "texto": "Mede uma quantidade acumulada **em um ponto específico no tempo** (como uma foto hoje). A **riqueza** (patrimônio) é um estoque porque soma tudo o que já foi acumulado até aquela data."
+      "rotulo": "Como funciona",
+      "texto": "Para não errar a classificação, basta perguntar se a grandeza precisa de um período para fazer sentido ou se pode ser fotografada em um único dia. A **poupança** funciona como a torneira aberta durante o mês, enquanto a **riqueza** é a água já acumulada na caixa.",
+      "sub": [
+       {
+        "rotulo": "Variável de fluxo (poupança)",
+        "texto": "Só faz sentido dizer quanto alguém poupou **por mês** ou **por ano**. Como nasce da renda menos o consumo daquele intervalo, a **poupança** tem dimensão temporal contínua."
+       },
+       {
+        "rotulo": "Variável de estoque (riqueza)",
+        "texto": "É o valor total de bens e ativos acumulados em um **instante exato** (ex.: em 31 de dezembro). Não depende de quanto tempo se passou naquela data, mas do histórico acumulado."
+       },
+       {
+        "rotulo": "Como o fluxo alimenta o estoque",
+        "texto": "Cada período com **poupança positiva** soma um novo degrau ao **estoque de riqueza** no período seguinte. Se houver **despoupança** (gastar mais que a renda), o estoque de riqueza encolhe."
+       }
+      ]
      },
      {
-      "rotulo": "Relação entre os dois",
-      "texto": "O fluxo alimenta o estoque ao longo do tempo: quanto maior a **poupança** em cada período, maior fica a **riqueza acumulada** (assim como o déficit público é um fluxo que aumenta o estoque da dívida pública)."
+      "rotulo": "Exemplo",
+      "texto": "Se uma família começa o ano com **R$ 50.000** guardados (**estoque de riqueza inicial**) e poupa **R$ 1.000 por mês** durante 12 meses (**fluxo de poupança** de R$ 12.000 no ano), ela termina o ano com **R$ 62.000** de patrimônio. Os **R$ 1.000/mês** são fluxo; a fotografia dos **R$ 62.000** em 31 de dezembro é estoque."
+     },
+     {
+      "rotulo": "Ligações",
+      "texto": "A distinção entre **fluxo** e **estoque** organiza toda a Contabilidade Social e a leitura do **fluxo circular**. O PIB e suas óticas medem sempre **fluxos**, jamais estoques.",
+      "sub": [
+       {
+        "rotulo": "Fluxo circular e PIB",
+        "texto": "Tanto o **fluxo real** (bens e serviços produzidos) quanto o **fluxo nominal** (renda e despesa) no **fluxo circular** medem o que ocorreu **durante o ano**. Por isso, **produto, renda, consumo, investimento e poupança** são todos fluxos."
+       },
+       {
+        "rotulo": "Investimento (fluxo) × Estoque de capital",
+        "texto": "Assim como a poupança alimenta a riqueza, o **investimento líquido** (fluxo anual de novas máquinas e obras descontada a depreciação) aumenta o **estoque de capital** do país."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "Na fala do dia a dia, chamamos a conta bancária acumulada de 'minha poupança', o que confunde na prova. Separe o sentido popular do conceito econômico.",
+      "sub": [
+       {
+        "rotulo": "Poupança econômica (fluxo) × Caderneta de poupança acumulada (estoque)",
+        "texto": "Na economia, **poupança** é apenas o que sobra da **renda** em um período (**Y - C**). O saldo total parado no banco há anos faz parte do **estoque de riqueza**."
+       },
+       {
+        "rotulo": "Renda (fluxo) × Riqueza (estoque)",
+        "texto": "**Renda** é o ganho contínuo por mês ou por ano (salário, aluguel, lucro). **Riqueza** é o patrimônio total que a pessoa já possui em uma data."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "Poupança e riqueza são a mesma coisa, apenas com nomes diferentes na contabilidade.",
-      "porque": "A poupança mede o que sobra da renda em um período (fluxo), enquanto a riqueza é o total acumulado ao longo de vários períodos (estoque)."
+      "frase": "Tanto a poupança quanto a riqueza são variáveis de estoque, pois ambas envolvem dinheiro guardado.",
+      "porque": "A poupança econômica mede o quanto foi separado da renda em um período (fluxo), enquanto apenas o saldo acumulado em uma data é estoque (riqueza)."
      },
      {
-      "frase": "A riqueza é um fluxo anual, pois depende da renda recebida no ano.",
-      "porque": "Embora a renda e a poupança sejam fluxos anuais ou mensais, a riqueza é medida como um saldo acumulado em uma data específica, sendo portanto um estoque."
+      "frase": "A riqueza é um fluxo anual e a poupança é o estoque final do ano.",
+      "porque": "Os conceitos estão invertidos: o fluxo do ano é a poupança (e a renda), e o resultado acumulado em uma data fixa é o estoque de riqueza."
      },
      {
-      "frase": "A poupança é uma variável estoque, pois o dinheiro fica guardado no banco.",
-      "porque": "O saldo acumulado no banco faz parte da riqueza (estoque); já o ato de poupar parte da renda durante o mês ou o ano é um fluxo."
+      "frase": "O PIB mede o estoque total de riqueza acumulado por um país desde sua fundação.",
+      "porque": "O PIB mede um fluxo de produção, renda e despesa gerado dentro de um período específico (geralmente um ano), e não o patrimônio histórico acumulado."
      }
     ],
-    "fonte": "Vasconcellos — Cap. 9 (Contabilidade Social) e Cap. 15 (Política Fiscal e Déficit Público) · gerada pelo NotebookLM"
+    "fonte": "Vasconcellos, Economia Micro e Macro, Cap. 9 (Contabilidade Social) e Cap. 15 (Política Fiscal e Déficit Público — distinção entre fluxo e estoque) · gerada pelo NotebookLM"
    }
   },
   {
@@ -664,36 +1170,86 @@
    "c": 0,
    "p": "Produzido e não vendido = investimento em estoques.",
    "ficha": {
-    "titulo": "Variação de Estoques — produção, vendas e investimento",
+    "titulo": "Investimento — variação de estoques e bens não vendidos",
     "topicos": [
      {
-      "rotulo": "Valor da produção total",
-      "texto": "O **PIB** (ou valor da produção) mede tudo o que foi **produzido** no período, tenha sido vendido ou não. Multiplica-se a **quantidade total fabricada** pelo preço unitário."
+      "rotulo": "Ideia central",
+      "texto": "Na contabilidade social, tudo o que é **produzido** no país dentro do período entra no **PIB**, mesmo que ainda não tenha sido vendido ao consumidor final. A parcela que sobra no galpão da empresa é registrada como **variação de estoques**, que faz parte do **investimento** agregado. Isso garante que o valor total da produção bata exatamente com a soma dos gastos da economia."
      },
      {
-      "rotulo": "Investimento em estoques",
-      "texto": "A parte da produção que não foi vendida no ano entra na **variação de estoques**, que na Contabilidade Social é contabilizada como **investimento** das empresas."
+      "rotulo": "Como funciona",
+      "texto": "Para fechar a conta entre o que foi produzido e o que foi gasto, a contabilidade nacional trata o estoque não vendido como uma compra da própria empresa. Assim, o **PIB pela ótica do produto** permanece igual ao **PIB pela ótica do dispêndio**.",
+      "sub": [
+       {
+        "rotulo": "1. Medida pela produção",
+        "texto": "Soma-se o valor de mercado de **todos os bens e serviços finais** fabricados no ano, independentemente de terem saído da loja. Se a fábrica produziu o bem usando trabalho e máquinas, a **renda** (salários e lucros) já foi gerada naquele período."
+       },
+       {
+        "rotulo": "2. Destino no dispêndio",
+        "texto": "O que foi comprado pelas famílias entra como **consumo (C)**. O que ficou encalhado no depósito entra como **variação de estoques** dentro do **investimento (I)**, seja esse acúmulo planejado ou não."
+       },
+       {
+        "rotulo": "3. Efeito no ano seguinte",
+        "texto": "Quando esse estoque parado for finalmente vendido no ano seguinte, o **consumo (C)** sobe e a **variação de estoques** cai no mesmo valor. Como resultado, o produto não é contado duas vezes no **PIB** do novo ano."
+       }
+      ]
      },
      {
-      "rotulo": "Cálculo da variação",
-      "texto": "Calcula-se a diferença entre o que foi produzido e o que foi vendido (**unidades em estoque = produzidas − vendidas**) e multiplica-se pelo **preço unitário** do bem."
+      "rotulo": "Exemplo",
+      "texto": "Imagine uma fábrica brasileira de bicicletas que produz 50 unidades no ano, cada uma valendo R$ 1.000, totalizando R$ 50 mil em produção. As famílias compram 40 bicicletas (R$ 40 mil em **consumo**) e as outras 10 ficam guardadas no depósito (R$ 10 mil em **variação de estoques**). No fim das contas, entram os R$ 50 mil inteiros no **PIB**, sendo R$ 40 mil como consumo e R$ 10 mil como **investimento**."
+     },
+     {
+      "rotulo": "Ligações",
+      "texto": "Esse mecanismo de estoques é a ponte que mantém a identidade entre as **três óticas do PIB** e o equilíbrio entre **poupança** e **investimento**.",
+      "sub": [
+       {
+        "rotulo": "Óticas do PIB",
+        "texto": "Pela **ótica da produção** e pela **ótica da renda**, os salários e lucros dos bens estocados já existem no ano da fabricação. A **variação de estoques** ajusta a **ótica do dispêndio** para que Produção = Renda = Despesa."
+       },
+       {
+        "rotulo": "Identidade I = S",
+        "texto": "Como a parte da renda não gasta em consumo vira **poupança (S)** e o produto não consumido vira **estoque (I)**, a igualdade contábil **investimento realizado = poupança realizada** fecha sempre. Mesmo que as famílias poupem mais e deixem mercadorias na prateleira, o aumento involuntário de estoques mantém a conta fechada."
+       },
+       {
+        "rotulo": "Fluxo circular",
+        "texto": "No **fluxo circular da renda**, os pagamentos de fatores (fluxo nominal) já saíram das empresas para as famílias durante a produção. O estoque representa um **fluxo real** que ainda permanece dentro das empresas aguardando venda futura."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "É muito comum achar que estoque parado é prejuízo ou que só entra no **PIB** o que passou pelo caixa da loja.",
+      "sub": [
+       {
+        "rotulo": "PIB vs. Vendas totais",
+        "texto": "**PIB** mede o valor da **produção corrente** de bens finais, não apenas o volume de vendas. Se você vender hoje um item fabricado no ano passado, há venda, mas não há produção nova no PIB atual."
+       },
+       {
+        "rotulo": "Estoques vs. Bens intermediários",
+        "texto": "**Variação de estoques** de bens finais ou matérias-primas guardadas entra no **investimento** para fechar o período. Já o **bem intermediário** consumido integralmente dentro do próprio processo produtivo do ano fica de fora para evitar **dupla contagem**."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "Apenas os produtos efetivamente vendidos aos consumidores entram no valor da produção do ano.",
-      "porque": "Toda a produção do período é contabilizada; o que não foi vendido no ano entra na conta de variação de estoques (investimento)."
+      "frase": "Bens produzidos e não vendidos no ano não entram no PIB, pois não houve transação no mercado.",
+      "porque": "O PIB mede a produção do período, e não apenas as vendas; o item não vendido entra como investimento em estoques."
      },
      {
-      "frase": "Produtos que sobraram no estoque não contam como investimento, pois representam falta de demanda.",
-      "porque": "Na Contabilidade Social, o investimento agregado é formado pela formação bruta de capital fixo somada à variação de estoques."
+      "frase": "Apenas o aumento planejado de estoques conta como investimento; estoque encalhado é descontado do PIB.",
+      "porque": "Na contabilidade social, toda variação de estoques (planejada ou não) compõe o investimento agregado do período."
      },
      {
-      "frase": "Para calcular o investimento em estoques, multiplica-se a quantidade vendida pelo preço unitário.",
-      "porque": "A quantidade vendida multiplicada pelo preço representa as vendas (consumo); o investimento em estoques considera apenas as unidades produzidas e não vendidas."
+      "frase": "Os bens guardados em estoque serão contabilizados como consumo das empresas.",
+      "porque": "Empresas não realizam consumo final na contabilidade nacional; bens retidos em estoque são classificados como investimento."
+     },
+     {
+      "frase": "Quando o estoque do ano passado for vendido hoje, o PIB de hoje aumenta pelo valor total da venda.",
+      "porque": "A venda de estoque antigo eleva o consumo hoje, mas reduz a variação de estoques no mesmo valor, deixando o PIB inalterado."
      }
     ],
-    "fonte": "Vasconcellos — Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
+    "fonte": "Vasconcellos, Economia Micro e Macro, Cap. 9 (Contabilidade Social) e Cap. 10; Provas antigas do notebook · gerada pelo NotebookLM"
    }
   },
   {
@@ -717,32 +1273,78 @@
    "c": 0,
    "p": "Construção nova = formação bruta de capital fixo.",
    "ficha": {
-    "titulo": "Contabilidade Social — classificação de imóvel residencial novo",
+    "titulo": "Investimento — imóvel residencial novo e FBCF",
     "topicos": [
      {
-      "rotulo": "Classificação como investimento",
-      "texto": "Na contabilidade social, a construção de uma **casa nova** adquirida por uma família no ano em que foi construída é classificada como **investimento**, e não como consumo."
+      "rotulo": "Ideia central",
+      "texto": "Na contabilidade social, a construção de uma **casa ou apartamento novo** é classificada como **investimento**, mesmo quando comprada por uma família para morar. Isso acontece porque a obra amplia o **estoque de capital físico** do país, entrando na **Formação Bruta de Capital Fixo (FBCF)**. Em vez de ser consumida de uma só vez, a moradia gera serviços de habitação ao longo de muitos anos."
      },
      {
-      "rotulo": "Formação bruta de capital fixo",
-      "texto": "O imóvel residencial novo amplia o **estoque de capital** do país e integra a **formação bruta de capital fixo (FBCF)** no cálculo do produto."
+      "rotulo": "Como funciona",
+      "texto": "Para saber onde lançar um gasto imobiliário no **PIB**, você precisa observar se houve produção física nova no ano e qual é a natureza do bem.",
+      "sub": [
+       {
+        "rotulo": "1. Imóvel novo na planta ou recém-construído",
+        "texto": "Toda obra nova (residencial ou comercial) mobiliza trabalho, cimento, aço e capital no período corrente. Por aumentar a capacidade física durável da economia, o valor total da construção vai para a conta de **investimento (FBCF)**."
+       },
+       {
+        "rotulo": "2. Uso futuro da moradia",
+        "texto": "Depois de pronta, a casa funciona como um ativo que presta serviço de moradia ano após ano, inclusive com **aluguel imputado** nas contas nacionais. Por isso, a compra inicial não é tratada como **consumo das famílias (C)**."
+       },
+       {
+        "rotulo": "3. Revenda de imóvel usado",
+        "texto": "Se uma família compra uma casa construída há dez anos, não houve produção nova de capital físico. Apenas a eventual comissão do corretor (serviço prestado no ano) entra no **PIB**, nunca o valor do imóvel usado."
+       }
+      ]
      },
      {
-      "rotulo": "Produção corrente",
-      "texto": "Por ter sido construída no próprio período, a moradia nova representa **produção corrente** de bem de capital, diferentemente da simples revenda de um imóvel usado."
+      "rotulo": "Exemplo",
+      "texto": "Suponha que uma construtora no Brasil erga uma casa nova e a venda por R$ 300 mil em 2026 para um casal. Esses R$ 300 mil entram no **PIB de 2026** dentro de **Investimento (FBCF)**, e não em consumo. Se em 2027 esse casal revender a mesma casa por R$ 330 mil para outro comprador, o valor da casa não entra no PIB de 2027, pois foi apenas uma troca de dono."
+     },
+     {
+      "rotulo": "Ligações",
+      "texto": "A classificação da construção civil conecta diretamente a **ótica do dispêndio** com a acumulação de riqueza no **fluxo circular**.",
+      "sub": [
+       {
+        "rotulo": "Ótica do dispêndio",
+        "texto": "Na fórmula da despesa agregada, a **FBCF** reúne máquinas, equipamentos e **construções novas** (fábricas, estradas e residências). Junto com a variação de estoques, ela forma o **investimento bruto**."
+       },
+       {
+        "rotulo": "Fluxo circular e poupança",
+        "texto": "A construção de um imóvel novo remunera pedreiros, engenheiros e fornecedores no **fluxo nominal**, gerando renda que pode ser poupada. Essa **poupança (S)** financia o **investimento (I)** representado pela nova moradia."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "O dia a dia nos leva a chamar a compra da casa própria de gasto de consumo, mas a contabilidade nacional segue outra regra.",
+      "sub": [
+       {
+        "rotulo": "Imóvel novo vs. Bem de consumo durável",
+        "texto": "Um carro novo ou uma geladeira comprados por uma família entram como **consumo das famílias (C)**. Apenas **imóveis residenciais novos** recebem o tratamento especial de **investimento (FBCF)**."
+       },
+       {
+        "rotulo": "Imóvel novo vs. Imóvel usado",
+        "texto": "O **imóvel novo** cria capital físico novo e entra integralmente no **PIB** do ano da construção. O **imóvel usado** apenas muda de proprietário, não aumentando a produção nem o estoque de capital do país."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "Casa nova comprada por família entra no consumo final das famílias.",
-      "porque": "Embora seja adquirida por uma família, a construção residencial nova é contabilizada como investimento (FBCF) por aumentar o estoque de capital."
+      "frase": "Como quem comprou a casa nova foi uma família para moradia própria, o gasto entra como consumo das famílias.",
+      "porque": "Imóveis residenciais novos são a exceção à regra do consumidor e entram como Formação Bruta de Capital Fixo (investimento)."
      },
      {
-      "frase": "Somente máquinas e fábricas das empresas contam como investimento na contabilidade social.",
-      "porque": "A formação bruta de capital fixo abrange também construções novas, incluindo imóveis residenciais construídos no período."
+      "frase": "A construção residencial só conta como investimento se for comprada por uma empresa para alugar.",
+      "porque": "Independentemente de ser comprada por empresa ou família, toda construção imobiliária nova aumenta o estoque de capital e é investimento."
+     },
+     {
+      "frase": "Tanto a compra de uma casa nova quanto a de uma casa usada entram no investimento do ano.",
+      "porque": "Apenas construções novas entram no PIB e no investimento; imóveis usados representam mera transferência de patrimônio já existente."
      }
     ],
-    "fonte": "Vasconcellos — Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
+    "fonte": "Vasconcellos, Economia Micro e Macro, Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
    }
   },
   {
@@ -763,46 +1365,78 @@
    ],
    "p": "Famílias poupam, empresas investem, bancos ligam os dois.",
    "ficha": {
-    "titulo": "Poupança e Investimento — agentes e sistema financeiro",
+    "titulo": "Poupança, Intermediação e Investimento — bancos como ponte e diferença para aplicação financeira",
     "topicos": [
      {
-      "rotulo": "Agentes distintos",
-      "texto": "Na economia, as decisões de poupar e de investir não são tomadas pelas mesmas pessoas, mas por grupos diferentes:",
+      "rotulo": "Ideia central",
+      "texto": "Na economia, **quem poupa** geralmente não é quem constrói fábricas: as **famílias poupam** parte da renda, enquanto as **empresas investem** em bens de capital. Os **bancos e o sistema financeiro** fazem a ponte entre esses dois grupos, transformando dinheiro guardado em crédito para produção."
+     },
+     {
+      "rotulo": "Como funciona",
+      "texto": "O caminho que liga a sobra de renda das famílias ao aumento da capacidade produtiva acontece em três etapas encadeadas.",
       "sub": [
        {
-        "rotulo": "Quem poupa",
-        "texto": "São principalmente as **famílias**, que decidem deixar de consumir parte da sua renda para guardar recursos."
+        "rotulo": "1. Ato de poupar (famílias)",
+        "texto": "As **famílias** recebem sua **renda** e decidem não gastar tudo em **consumo imediato**. Essa parcela não consumida é depositada no banco e constitui a **poupança**."
        },
        {
-        "rotulo": "Quem investe",
-        "texto": "São principalmente as **empresas**, que decidem comprar máquinas, equipamentos ou ampliar instalações com base na taxa de juros e no lucro esperado."
+        "rotulo": "2. Intermediação financeira (bancos)",
+        "texto": "O **banco** reúne as sobras de vários poupadores e as **empresta** para quem precisa expandir negócios. Ele conecta agentes **superavitários** (poupadores) a agentes **deficitários** (investidores)."
+       },
+       {
+        "rotulo": "3. Ato de investir (empresas)",
+        "texto": "A **indústria** usa o empréstimo para comprar **máquinas novas**, equipamentos ou construir galpões. Esse gasto amplia a capacidade produtiva do país e caracteriza o **investimento real (formação de capital)**."
        }
       ]
      },
      {
-      "rotulo": "Papel do sistema financeiro",
-      "texto": "O **sistema financeiro** funciona como a ponte que capta a poupança das famílias e a direciona, por meio de crédito e financiamento, para os investimentos das empresas."
+      "rotulo": "Exemplo",
+      "texto": "Uma trabalhadora recebe **R$ 4.000** de salário, gasta **R$ 3.200** no mês e deposita **R$ 800** no banco (**poupança**). O banco junta os depósitos de vários clientes e empresta **R$ 100.000** a uma padaria industrial para comprar um **forno novo**, o que configura **investimento** na economia."
      },
      {
-      "rotulo": "Planejado vs. realizado",
-      "texto": "Como famílias e empresas têm objetivos diferentes, a **poupança planejada** não precisa ser igual ao **investimento planejado**; essa igualdade só ocorre como condição de **equilíbrio** da renda."
+      "rotulo": "Ligações",
+      "texto": "Esse circuito fecha o elo financeiro do **fluxo circular da renda** e explica por que a igualdade **I = S** funciona na prática. Sem a ponte bancária, a poupança ficaria parada fora do giro produtivo.",
+      "sub": [
+       {
+        "rotulo": "Fluxo circular: vazamento e injeção",
+        "texto": "Quando a família deposita parte do salário, ocorre um **vazamento** do consumo no **fluxo circular**. Quando o banco empresta e a empresa compra máquinas, esse valor volta como **injeção de investimento** no mercado de bens."
+       },
+       {
+        "rotulo": "Ótica da despesa e formação de capital",
+        "texto": "A compra de máquinas novas entra no PIB pela **ótica da despesa** como **investimento (Formação Bruta de Capital Fixo)**. Já o depósito bancário em si não entra no PIB, pois é apenas transferência financeira."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "A palavra 'investimento' tem um sentido no jornal de finanças e outro bem rigoroso na Macroeconomia. Nunca troque os dois conceitos.",
+      "sub": [
+       {
+        "rotulo": "Investimento econômico × Aplicação financeira",
+        "texto": "**Investimento** em Macroeconomia é comprar **bens de capital novos** (máquinas, fábricas, estoques) que aumentam a produção. Comprar **ações na bolsa**, CDB ou títulos é apenas **aplicação financeira** (troca de papéis de propriedade)."
+       },
+       {
+        "rotulo": "Poupança das famílias × Investimento das empresas",
+        "texto": "Guardar dinheiro no banco é **poupança**, e não investimento produtivo. Só existe **investimento** quando uma firma transforma recursos em novo capital físico produtivo."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "Poupança e investimento planejados são sempre iguais porque são decididos pelas mesmas pessoas.",
-      "porque": "Quem poupa (famílias) e quem investe (empresas) são agentes diferentes com motivações distintas, então seus planos podem divergir."
+      "frase": "A compra de máquinas novas por uma indústria é uma aplicação financeira, e não um investimento.",
+      "porque": "Comprar máquinas novas amplia a capacidade produtiva e forma capital físico, sendo a definição exata de investimento econômico; aplicação financeira seria comprar ações ou títulos."
      },
      {
-      "frase": "As famílias são as principais responsáveis pelo investimento produtivo da economia.",
-      "porque": "Na macroeconomia, investimento significa ampliação da capacidade produtiva (bens de capital e estoques), decisão tomada principalmente pelas empresas."
+      "frase": "Quando uma família guarda parte do salário no banco, ela está realizando um investimento agregado para o PIB.",
+      "porque": "Guardar parte da renda no banco é poupança; o investimento só ocorre se esses recursos financiarem a compra de bens de capital ou aumento de estoques."
      },
      {
-      "frase": "Se as famílias decidirem poupar mais, o nível de renda da economia aumenta automaticamente.",
-      "porque": "No modelo keynesiano, mais poupança significa menos consumo e menor demanda agregada, o que reduz o nível de renda de equilíbrio."
+      "frase": "Os bancos apenas guardam o dinheiro das famílias em um cofre, sem relação com o investimento das empresas.",
+      "porque": "Os bancos atuam como intermediários financeiros, captando a poupança das famílias para emprestar às empresas que realizam investimentos produtivos."
      }
     ],
-    "fonte": "Vasconcellos — Cap. 10 (Determinação do Nível de Renda e Produto Nacionais) · gerada pelo NotebookLM"
+    "fonte": "Vasconcellos, Economia Micro e Macro, Cap. 1 (Introdução à Economia — fluxo circular), Cap. 9 (Contabilidade Social — formação de capital e ações) e provas antigas do notebook · gerada pelo NotebookLM"
    }
   },
   {
@@ -826,36 +1460,78 @@
    "c": 0,
    "p": "Paradoxo da parcimônia: tentar poupar mais derruba a renda, e a poupança final não muda.",
    "ficha": {
-    "titulo": "Paradoxo da parcimônia — desejo de poupar mais",
+    "titulo": "Paradoxo da Parcimônia — desejo de poupar mais",
     "topicos": [
      {
-      "rotulo": "O ponto de partida",
-      "texto": "No modelo keynesiano básico, o equilíbrio ocorre quando a **poupança planejada** iguala o **investimento planejado**; se o investimento é **autônomo** (fixo em relação à renda), a curva de investimento é horizontal."
+      "rotulo": "Ideia central",
+      "texto": "O **paradoxo da parcimônia** mostra que, se todas as famílias decidirem **poupar mais** ao mesmo tempo e o **investimento** não depender da renda, o resultado coletivo será menor atividade econômica. Ao cortar o **consumo**, as famílias derrubam as vendas das empresas e fazem a **renda nacional** cair. No novo equilíbrio, a **poupança realizada** acaba exatamente igual à de antes."
      },
      {
-      "rotulo": "O deslocamento da poupança",
-      "texto": "Quando as famílias decidem **poupar mais** em todos os níveis de renda, a curva de **poupança** se desloca para cima (para a esquerda), pois passam a consumir menos."
+      "rotulo": "Como funciona",
+      "texto": "Quando o **investimento é autônomo** (fixo em relação à renda), a **poupança planejada** se ajusta pela queda da renda até igualar esse investimento.",
+      "sub": [
+       {
+        "rotulo": "Passo 1 — Aumento do desejo de poupar",
+        "texto": "Para qualquer nível de renda, as famílias passam a guardar mais e gastar menos (**deslocamento da curva de poupança**). Isso reduz imediatamente o **consumo agregado**."
+       },
+       {
+        "rotulo": "Passo 2 — Queda na demanda e na renda",
+        "texto": "Com menos consumo, a **demanda agregada** fica abaixo da produção das empresas. As firmas reduzem a produção e pagam menos salários e lucros, derrubando a **renda de equilíbrio**."
+       },
+       {
+        "rotulo": "Passo 3 — Poupança realizada inalterada",
+        "texto": "No equilíbrio do mercado de bens, **poupança realizada (S)** tem que igualar o **investimento (I)**. Como **I** permaneceu constante (autônomo), a **poupança final** volta ao mesmo patamar anterior, só que com uma **renda menor**."
+       }
+      ]
      },
      {
-      "rotulo": "Efeito sobre renda e poupança final",
-      "texto": "A queda no consumo reduz a **demanda agregada**, derrubando o **nível de renda** de equilíbrio; como o investimento é constante, a **poupança realizada** final volta a ser exatamente igual à de antes."
+      "rotulo": "Exemplo",
+      "texto": "Considere uma economia simples sem governo onde o **investimento autônomo (I)** é fixo em **R$ 100**. Inicialmente, a renda de equilíbrio é **R$ 500**, com consumo de **R$ 400** e poupança de **R$ 100** (S = I). Se as famílias tentarem poupar mais cortando gastos, a demanda cai até a renda recuar para **R$ 400** e o consumo para **R$ 300**: no novo equilíbrio, a poupança realizada continua sendo **R$ 100** (400 − 300), mas o país ficou mais pobre."
+     },
+     {
+      "rotulo": "Ligações",
+      "texto": "Esse resultado liga diretamente a condição de equilíbrio **I = S** à dinâmica do **fluxo circular da renda**.",
+      "sub": [
+       {
+        "rotulo": "Condição de equilíbrio I = S",
+        "texto": "No modelo básico de renda, o equilíbrio exige que **investimento planejado** iguale **poupança planejada** (**I = S**). Se o lado **I** é fixo, o lado **S** não pode subir em equilíbrio."
+       },
+       {
+        "rotulo": "Vazamentos e injeções no fluxo circular",
+        "texto": "A **poupança** funciona como um **vazamento** do **fluxo circular da renda**, enquanto o **investimento** é uma **injeção**. Aumentar o vazamento sem aumentar a injeção encolhe o volume total de renda que circula na economia."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "O paradoxo acontece porque a intuição individual falha quando aplicada ao conjunto da economia.",
+      "sub": [
+       {
+        "rotulo": "Poupança planejada (ex ante) x Poupança realizada (ex post)",
+        "texto": "**Poupança planejada** é a intenção de guardar dinheiro em cada nível de renda (o que mudou no início). **Poupança realizada** é o valor efetivamente poupado no equilíbrio final, que permanece igual ao **investimento**."
+       },
+       {
+        "rotulo": "Lógica individual x Lógica macroeconômica",
+        "texto": "Para uma única família, gastar menos aumenta sua **poupança** sem afetar a renda nacional. Para toda a sociedade ao mesmo tempo, o gasto de um é a **renda** do outro, então cortar consumo reduz a renda coletiva."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "Se todos decidirem poupar mais, a poupança total da economia e a renda nacional vão aumentar.",
-      "porque": "Poupar mais significa consumir menos, o que derruba a demanda agregada e faz a renda cair, impedindo a poupança final de subir."
+      "frase": "Se todos pouparem mais, a poupança agregada e a renda nacional aumentam no novo equilíbrio.",
+      "porque": "Com investimento autônomo, o corte de consumo reduz a demanda agregada e derruba a renda, impedindo que a poupança final suba."
      },
      {
-      "frase": "No novo equilíbrio, a poupança realizada ficará maior do que o investimento realizado.",
-      "porque": "No equilíbrio do modelo keynesiano com investimento autônomo, a poupança realizada sempre iguala o investimento constante."
+      "frase": "No novo equilíbrio, a poupança realizada fica maior que o investimento realizado.",
+      "porque": "Em equilíbrio, vazamentos igualam injeções (S = I); se o investimento é constante, a poupança realizada também permanece constante."
      },
      {
-      "frase": "O desejo maior de poupar reduz o consumo, mas a renda de equilíbrio permanece constante.",
-      "porque": "A queda do consumo reduz a produção e a renda nacional até que o novo equilíbrio seja atingido em um nível de renda menor."
+      "frase": "O consumo cai, mas a renda nacional permanece constante porque o dinheiro poupado vira investimento automaticamente.",
+      "porque": "Quando o investimento é autônomo (não depende da renda nem da poupança), poupar mais apenas retrai o consumo e derruba a renda."
      }
     ],
-    "fonte": "Vasconcellos, Cap. 10 (Determinação do Nível de Renda e Produto Nacionais; O Mercado de Bens e Serviços) · gerada pelo NotebookLM"
+    "fonte": "Vasconcellos, Cap. 10 (Determinação do Nível de Renda e Produto Nacionais) · gerada pelo NotebookLM"
    }
   },
   {
@@ -879,39 +1555,75 @@
    "c": 0,
    "p": "Depreciação = desgaste do capital → bruto - depreciação = líquido.",
    "ficha": {
-    "titulo": "Depreciação — desgaste do capital e produto líquido",
+    "titulo": "Depreciação — o desgaste do capital",
     "topicos": [
      {
-      "rotulo": "O que é depreciação",
-      "texto": "Na contabilidade social, **depreciação** é o **desgaste** físico ou perda de valor das **máquinas, equipamentos e prédios** ao longo do período produtivo."
+      "rotulo": "Ideia central",
+      "texto": "Na **contabilidade social**, **depreciação** é o desgaste físico e a perda de valor econômico de máquinas, equipamentos e prédios ao longo do período produtivo. Ela mede quanto do **estoque de capital** se desgastou ou ficou obsoleto enquanto a economia produzia. Sem descontar esse valor, não dá para saber se o país realmente ampliou sua riqueza ou se apenas repôs o que estragou."
      },
      {
-      "rotulo": "Relação entre bruto e líquido",
-      "texto": "A depreciação é exatamente a ponte que separa os valores **brutos** dos valores **líquidos** na economia.",
+      "rotulo": "Como funciona",
+      "texto": "O papel da **depreciação** nas contas nacionais aparece sempre que transformamos uma medida bruta em uma medida líquida.",
       "sub": [
        {
-        "rotulo": "Agregados do Produto",
-        "texto": "**Produto Bruto** menos a **depreciação** resulta no **Produto Líquido** (como passar de PIB para PIL ou de PNB para PNL)."
+        "rotulo": "Desgaste durante a produção",
+        "texto": "Ao operar ao longo do ano, fábricas, caminhões e galpões sofrem **desgaste físico** e **obsolescência tecnológica**. Esse consumo de capital fixo é contabilizado como **depreciação**."
        },
        {
-        "rotulo": "Agregados do Investimento",
-        "texto": "**Investimento Bruto** menos a **depreciação** resulta no **Investimento Líquido** (a formação de capital real)."
+        "rotulo": "De Bruto para Líquido",
+        "texto": "Toda variável **bruta** inclui a reposição do capital desgastado, enquanto toda variável **líquida** desconta esse desgaste. A regra é direta: **Líquido = Bruto − Depreciação**."
+       },
+       {
+        "rotulo": "Aplicação no produto e no investimento",
+        "texto": "Aplicando a regra, temos **Investimento Líquido = Investimento Bruto − Depreciação**. Da mesma forma, **PIL = PIB − Depreciação** e **PNL = PNB − Depreciação**."
        }
       ]
      },
      {
-      "rotulo": "Reposição do capital",
-      "texto": "Parte do investimento bruto serve apenas para **repor** o capital desgastado pela depreciação, sem ampliar a capacidade produtiva."
+      "rotulo": "Exemplo",
+      "texto": "Suponha uma transportadora brasileira com uma frota avaliada em **R$ 500 mil** no início do ano. Durante o ano, ela compra **R$ 120 mil** em caminhões novos (**investimento bruto**), mas os veículos antigos sofrem um desgaste de **R$ 50 mil** (**depreciação**). No fim, o ganho líquido de capital da empresa foi de apenas **R$ 70 mil** (120 − 50)."
+     },
+     {
+      "rotulo": "Ligações",
+      "texto": "A **depreciação** funciona como a ponte entre os grandes agregados brutos e líquidos das contas nacionais.",
+      "sub": [
+       {
+        "rotulo": "PIB x PIL e PNB x PNL",
+        "texto": "Para sair do **PIB** ou do **PNB** e chegar ao **Produto Interno Líquido (PIL)** ou **Produto Nacional Líquido (PNL)**, basta subtrair a **depreciação**. Isso vale tanto a preços de mercado quanto a custo de fatores."
+       },
+       {
+        "rotulo": "Poupança e reposição de capital",
+        "texto": "Na igualdade entre **poupança (S)** e **investimento (I)**, parte da poupança gerada pela economia serve apenas para cobrir a **depreciação**. Só o excedente além dela financia a expansão líquida da capacidade produtiva."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "É comum misturar **depreciação** com outros conceitos que também reduzem o valor contábil ou produtivo.",
+      "sub": [
+       {
+        "rotulo": "Depreciação x Investimento Líquido",
+        "texto": "**Depreciação** é a perda de valor do capital já existente pelo uso e pelo tempo. **Investimento líquido** é o acréscimo real que sobra depois de descontar essa perda do investimento bruto."
+       },
+       {
+        "rotulo": "Depreciação x Consumo intermediário",
+        "texto": "**Bens intermediários** (como energia ou aço) são totalmente consumidos em um único ciclo de produção. Já a **depreciação** mede apenas a fração desgastada dos **bens de capital**, que duram vários ciclos."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "O produto líquido é obtido somando a depreciação ao produto bruto.",
-      "porque": "É o contrário: o produto bruto já inclui o desgaste, então é preciso subtrair a depreciação para achar o líquido."
+      "frase": "Depreciação é a queda nos preços dos produtos causada por deflação na economia.",
+      "porque": "Deflação é queda no nível geral de preços de bens e serviços; depreciação refere-se especificamente ao desgaste físico e econômico do estoque de capital."
      },
      {
-      "frase": "Depreciação significa a queda nos preços das ações ou a desvalorização da moeda pela inflação.",
-      "porque": "Na contabilidade social, depreciação trata do desgaste físico dos bens de capital (máquinas e prédios), não de preços ou moeda."
+      "frase": "Para encontrar o Produto Bruto a partir do Produto Líquido, deve-se subtrair a depreciação.",
+      "porque": "É o inverso: o Produto Bruto é maior que o Líquido, portanto Bruto = Líquido + Depreciação (e Líquido = Bruto − Depreciação)."
+     },
+     {
+      "frase": "Depreciação representa a perda de valor do dinheiro causada pela inflação.",
+      "porque": "Perda de poder aquisitivo da moeda é efeito da inflação; na contabilidade social, depreciação trata do desgaste de máquinas, instalações e prédios."
      }
     ],
     "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
@@ -938,29 +1650,75 @@
    "c": 0,
    "p": "Estoque final = inicial + investimento líquido.",
    "ficha": {
-    "titulo": "Estoque de capital — cálculo com investimento líquido",
+    "titulo": "Estoque de Capital — conta de fim de ano",
     "topicos": [
      {
-      "rotulo": "Investimento líquido (formação de capital)",
-      "texto": "Calcula-se subtraindo a **depreciação** do **investimento bruto** do período: **Investimento Líquido = Investimento Bruto − Depreciação**."
+      "rotulo": "Ideia central",
+      "texto": "O **estoque de capital** de um país no fim do ano é igual ao **estoque inicial** somado apenas ao que realmente aumentou a capacidade produtiva no período. Como parte das máquinas novas serve só para repor o que se desgastou, devemos somar o **investimento líquido**, e não o bruto. Assim, a conta reflete a variação real do patrimônio produtivo da economia."
      },
      {
-      "rotulo": "Estoque de capital no fim do ano",
-      "texto": "O estoque final é o **estoque inicial** somado apenas ao **investimento líquido**, pois a parcela da depreciação apenas repôs o que se desgastou."
+      "rotulo": "Como funciona",
+      "texto": "Para atualizar o **estoque de capital** de um período para o outro, basta seguir dois passos simples.",
+      "sub": [
+       {
+        "rotulo": "Passo 1 — Achar o investimento líquido",
+        "texto": "Primeiro, desconte o desgaste do período: **Investimento Líquido = Investimento Bruto − Depreciação**. Esse valor mostra quanto capital novo foi adicionado acima da simples reposição."
+       },
+       {
+        "rotulo": "Passo 2 — Atualizar o estoque",
+        "texto": "Em seguida, some esse saldo ao ponto de partida: **Estoque Final = Estoque Inicial + Investimento Líquido**. Se preferir fazer direto, use **Estoque Final = Estoque Inicial + Investimento Bruto − Depreciação**."
+       },
+       {
+        "rotulo": "Três cenários possíveis",
+        "texto": "Se **Investimento Bruto > Depreciação**, o estoque cresce (**investimento líquido positivo**). Se forem iguais, o estoque fica estável; se o bruto for menor, há **descapitalização** e o estoque encolhe."
+       }
+      ]
      },
      {
-      "rotulo": "Cuidado na conta",
-      "texto": "Nunca some o **investimento bruto** direto ao estoque inicial sem antes descontar a **depreciação**, senão o desgaste do período será contado duas vezes como capital novo."
+      "rotulo": "Exemplo",
+      "texto": "Imagine um país que inicia o ano com **R$ 800 bilhões** em **estoque de capital**. Ao longo do ano, as empresas realizam **R$ 120 bilhões** de **investimento bruto**, enquanto a **depreciação** das máquinas e prédios soma **R$ 40 bilhões**. O **investimento líquido** é 120 − 40 = R$ 80 bilhões, logo o estoque de capital termina o ano em **R$ 880 bilhões** (800 + 80)."
+     },
+     {
+      "rotulo": "Ligações",
+      "texto": "Essa conta ajuda a diferenciar variáveis medidas em uma data específica de variáveis medidas ao longo de um período.",
+      "sub": [
+       {
+        "rotulo": "Variável de estoque x Variável de fluxo",
+        "texto": "O **estoque de capital** é uma **variável de estoque** (fotografia em 1º de janeiro ou 31 de dezembro). Já o **investimento** e a **depreciação** são **variáveis de fluxo** (acumuladas durante o ano) que alteram esse estoque."
+       },
+       {
+        "rotulo": "Conexão com PIB e PIL",
+        "texto": "A mesma lógica que separa o **investimento bruto** do **investimento líquido** separa o **PIB** do **PIL**. O **PIL** mede o produto líquido após descontar a **depreciação** necessária para manter o estoque de capital intacto."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "Os erros mais comuns nesse cálculo vêm de esquecer a **depreciação** ou somar o fluxo errado.",
+      "sub": [
+       {
+        "rotulo": "Somar Investimento Bruto x Investimento Líquido",
+        "texto": "Somar o **investimento bruto** direto ao **estoque inicial** infla o resultado, pois ignora que parte das máquinas antigas deixou de existir ou perdeu valor. Só o **investimento líquido** representa acréscimo real ao estoque."
+       },
+       {
+        "rotulo": "Estoque de capital x Produto (PIB)",
+        "texto": "**Estoque de capital** é o conjunto acumulado de máquinas, prédios e infraestrutura em uma data. **PIB** é o **fluxo** de bens e serviços finais produzidos com esse estoque durante um período."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "O estoque de capital no fim do ano é igual ao estoque inicial mais o investimento bruto.",
-      "porque": "O investimento bruto inclui a reposição de máquinas desgastadas; apenas o investimento líquido (bruto menos depreciação) aumenta o estoque de capital."
+      "frase": "Para calcular o estoque de capital final, basta somar o investimento bruto ao estoque inicial.",
+      "porque": "Essa conta esquece de descontar a depreciação, contando máquinas novas sem abater o desgaste do capital antigo."
      },
      {
-      "frase": "Para achar o investimento líquido, deve-se somar a depreciação ao investimento bruto.",
-      "porque": "A depreciação é uma perda de capital, portanto deve ser subtraída do investimento bruto para encontrar o acréscimo líquido."
+      "frase": "Se o investimento bruto for igual à depreciação, o estoque de capital cai para zero.",
+      "porque": "Quando Investimento Bruto = Depreciação, o investimento líquido é zero e o estoque de capital permanece exatamente igual ao inicial."
+     },
+     {
+      "frase": "Para achar o estoque final, deve-se somar o investimento bruto e também somar a depreciação.",
+      "porque": "A depreciação é desgaste (perda de capital), portanto deve ser subtraída do investimento bruto, nunca somada."
      }
     ],
     "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
@@ -984,42 +1742,78 @@
    ],
    "p": "Ações = aplicação financeira. Investimento = capital físico novo.",
    "ficha": {
-    "titulo": "Investimento macroeconômico — ações e mercado financeiro",
+    "titulo": "Investimento na Contabilidade Social — ações na Bolsa vs. formação de capital",
     "topicos": [
      {
-      "rotulo": "Investimento na Macroeconomia",
-      "texto": "Na contabilidade social, **investimento** é apenas o gasto que aumenta a **capacidade produtiva** do país com bens físicos novos."
+      "rotulo": "Ideia central",
+      "texto": "Na macroeconomia e na contabilidade social, **investimento** é exclusivamente o gasto com **capital físico novo** que amplia a capacidade produtiva do país, como máquinas, construções e variação de estoques. Já a **compra de ações** na Bolsa de Valores é uma **aplicação financeira** que apenas transfere a propriedade de papéis já existentes entre pessoas. Por isso, uma alta nas negociações da Bolsa não significa aumento do **investimento agregado** nem da produção nacional."
      },
      {
-      "rotulo": "Compra de ações na bolsa",
-      "texto": "Comprar **ações** já existentes é apenas uma **transferência financeira** (troca de papéis e propriedade), sem criar máquinas ou fábricas novas."
-     },
-     {
-      "rotulo": "Investimento real vs. financeiro",
-      "texto": "A economia diferencia o que gera produção física do que apenas muda o dono de um ativo.",
+      "rotulo": "Como funciona",
+      "texto": "Para saber se uma operação entra como investimento nas contas nacionais, é preciso separar o que cria produção física nova do que apenas movimenta papéis financeiros.",
       "sub": [
        {
-        "rotulo": "Investimento real (agregado)",
-        "texto": "Compra de **bens de capital** novos, construções e aumento de estoques que elevam o estoque de capital do país."
+        "rotulo": "O que entra como investimento",
+        "texto": "O investimento agregado reúne a **formação bruta de capital fixo** (máquinas, equipamentos, fábricas e imóveis novos) e a **variação de estoques**. Esses gastos representam demanda por bens novos produzidos no período e aumentam o **estoque de capital** da economia."
        },
        {
-        "rotulo": "Aplicação financeira",
-        "texto": "Compra de **ações**, títulos ou papéis na bolsa, que não entra no cálculo do investimento agregado."
+        "rotulo": "O que acontece na compra de ações",
+        "texto": "Quando alguém compra ações na Bolsa, o dinheiro passa do comprador para o vendedor do papel, sem gerar **produção nova**. Trata-se de mera **transferência de propriedade** de ativos financeiros, que fica fora do cálculo do produto nacional."
+       },
+       {
+        "rotulo": "Investimento bruto vs. líquido",
+        "texto": "Parte do investimento bruto apenas repõe máquinas e instalações que se desgastaram, o que se chama **depreciação**. Descontando a depreciação, chega-se à **formação de capital** propriamente dita, ou **investimento líquido**."
+       }
+      ]
+     },
+     {
+      "rotulo": "Exemplo",
+      "texto": "Imagine que um investidor brasileiro compre R$ 100 mil em ações na B3 e, no mesmo ano, uma padaria compre um forno industrial novo de R$ 100 mil. Na contabilidade social, apenas os R$ 100 mil do forno entram como **investimento agregado** no PIB, pois houve fabricação de um **bem de capital novo**. Os R$ 100 mil da Bolsa apenas mudaram o dono das ações, mantendo inalterada a capacidade produtiva do país."
+     },
+     {
+      "rotulo": "Ligações",
+      "texto": "Esse conceito se conecta diretamente com a forma como medimos a economia pelo PIB e pelo fluxo circular.",
+      "sub": [
+       {
+        "rotulo": "Óticas do PIB",
+        "texto": "Pela **ótica do dispêndio** (ou da despesa), o investimento é um dos componentes da demanda por bens e serviços finais produzidos no país. Como ações não são bens nem serviços produzidos no período, elas não entram nessa conta."
+       },
+       {
+        "rotulo": "Fluxo circular da renda",
+        "texto": "O **fluxo real** envolve bens, serviços e fatores de produção entre famílias e empresas, enquanto o **fluxo monetário** remunera esses fatores e paga pelo produto. Negociar papéis financeiros entre investidores circula apenas riqueza financeira, sem criar **produto** nem **renda** nova no fluxo circular."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "No estudo de macroeconomia, é muito comum misturar o sentido cotidiano de investir com o sentido técnico da contabilidade social.",
+      "sub": [
+       {
+        "rotulo": "Investimento econômico vs. aplicação financeira",
+        "texto": "No dia a dia, investir significa aplicar dinheiro em ações, CDBs ou títulos para obter rendimento. Em **macroeconomia**, investimento é só a aquisição de **bens de capital físicos novos** e variação de estoques."
+       },
+       {
+        "rotulo": "Formação de capital vs. venda de ações",
+        "texto": "Na contabilidade social, **formação de capital** significa **investimento líquido**, isto é, investimento realizado menos depreciação. Emitir ou negociar ações ao público é operação financeira, nunca formação de capital físico."
        }
       ]
      }
     ],
     "distratores": [
      {
-      "frase": "A compra de ações na bolsa de valores entra no investimento agregado da contabilidade social.",
-      "porque": "A bolsa apenas troca papéis entre investidores e não cria nenhum bem físico novo na economia."
+      "frase": "Se o volume de compra de ações na Bolsa subiu 30%, o investimento agregado do país também cresceu 30%.",
+      "porque": "Confunde **aplicação financeira** com **investimento real**; negociar ações apenas troca a posse de papéis existentes e não gera máquinas, construções ou estoques novos."
      },
      {
-      "frase": "Comprar ações aumenta diretamente a quantidade de máquinas e equipamentos do país.",
-      "porque": "A troca de propriedade de uma empresa no mercado financeiro não altera o estoque de capital físico existente."
+      "frase": "A venda de novas ações ao público entra na conta de formação de capital da contabilidade social.",
+      "porque": "Pela contabilidade social, **formação de capital** corresponde ao **investimento líquido** em bens físicos de produção, não à emissão ou venda de títulos financeiros."
+     },
+     {
+      "frase": "A compra de ações ou de um imóvel usado aumenta o PIB pela ótica da despesa.",
+      "porque": "Apenas **bens e serviços produzidos no período** entram no PIB; papéis financeiros e bens usados representam apenas transferência de propriedade."
      }
     ],
-    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social) · gerada pelo NotebookLM"
+    "fonte": "Vasconcellos, Cap. 9 (Contabilidade Social); Prova antiga (Óticas do PIB) · gerada pelo NotebookLM"
    }
   },
   {
@@ -1040,36 +1834,78 @@
    ],
    "p": "Taxa de poupança = S ÷ Y.",
    "ficha": {
-    "titulo": "Taxa de Poupança — cálculo da propensão a poupar",
+    "titulo": "Poupança e Taxa de Poupança — relação com a renda e não com o consumo",
     "topicos": [
      {
-      "rotulo": "Passo 1: achar a poupança (S)",
-      "texto": "Primeiro, calcula-se quanto sobrou da renda após o consumo usando **S = Y − C**. Subtraindo o consumo da renda total, encontra-se o valor absoluto poupado."
+      "rotulo": "Ideia central",
+      "texto": "A **poupança (S)** é a parcela da **renda (Y)** que não foi gasta em **consumo (C)** durante um período. Para saber se um país ou uma família poupa muito ou pouco, comparamos essa sobra com a **renda total**, e não com o valor consumido."
      },
      {
-      "rotulo": "Passo 2: calcular a taxa (s)",
-      "texto": "A **taxa de poupança** (ou **propensão a poupar**, s) mede que fração da renda foi poupada: **s = S ÷ Y**. Multiplicando por 100, obtém-se o resultado em porcentagem."
+      "rotulo": "Como funciona",
+      "texto": "Na contabilidade da renda, todo real recebido vira **consumo** ou **poupança**. Por isso, as proporções sempre têm a **renda (Y)** como base de divisão.",
+      "sub": [
+       {
+        "rotulo": "Cálculo da poupança",
+        "texto": "Subtraia o **consumo das famílias (C)** da **renda total (Y)** usando a fórmula **S = Y - C**. O resultado mostra o volume monetário guardado no período."
+       },
+       {
+        "rotulo": "Taxa de poupança (propensão média a poupar)",
+        "texto": "Divida a **poupança (S)** pela **renda (Y)**, ou seja, **s = S / Y**. Esse percentual indica qual fatia da renda total foi poupada."
+       },
+       {
+        "rotulo": "Propensão média a consumir e soma 100%",
+        "texto": "Divida o **consumo (C)** pela **renda (Y)** para achar a **propensão a consumir (c = C / Y)**. Como toda a renda é consumida ou poupada, a soma **c + s** é sempre igual a **1** (ou **100%**)."
+       }
+      ]
      },
      {
-      "rotulo": "Relação com o consumo",
-      "texto": "A soma da **propensão a consumir** (C ÷ Y) com a **propensão a poupar** (S ÷ Y) é sempre igual a **1** (ou 100%), pois toda a renda é consumida ou poupada."
+      "rotulo": "Exemplo",
+      "texto": "Imagine um país com **renda anual (Y) de R$ 1.000 bilhões** e **consumo (C) de R$ 800 bilhões**. A **poupança (S)** é **1.000 - 800 = R$ 200 bilhões**, a **taxa de poupança (S / Y)** é **200 / 1.000 = 20%** e a **propensão a consumir (C / Y)** é **800 / 1.000 = 80%**, fechando **100%** da renda."
+     },
+     {
+      "rotulo": "Ligações",
+      "texto": "A divisão da renda entre consumo e poupança conecta o **fluxo circular** ao equilíbrio macroeconômico. Ela mostra como parte da renda sai do consumo imediato e financia a produção futura.",
+      "sub": [
+       {
+        "rotulo": "Fluxo circular e vazamentos",
+        "texto": "No **fluxo circular da renda**, o **consumo (C)** retorna diretamente às empresas como gasto em bens e serviços. Já a **poupança (S)** é um **vazamento** desse fluxo de consumo que precisa ser canalizado para o investimento."
+       },
+       {
+        "rotulo": "Óticas da renda e da despesa",
+        "texto": "Pela **ótica da renda**, o total ganho pelos fatores de produção é **Y = C + S**. Pela **ótica da despesa**, sem governo e setor externo, esse mesmo produto é comprado como **Y = C + I**, garantindo a identidade **I = S**."
+       }
+      ]
+     },
+     {
+      "rotulo": "Não confunda",
+      "texto": "É muito comum errar o denominador da taxa de poupança ou misturar taxas médias com variações. Separe bem os pares abaixo.",
+      "sub": [
+       {
+        "rotulo": "Taxa de poupança (S / Y) × Razão poupança/consumo (S / C)",
+        "texto": "A **taxa de poupança** divide **S** pela **renda total (Y)**, mostrando a fatia do que se ganhou. Dividir **S** pelo **consumo (C)** gera um número artificial maior que não representa a proporção da renda poupada."
+       },
+       {
+        "rotulo": "Propensão a poupar × Volume de poupança",
+        "texto": "O **volume de poupança (S)** é um valor em dinheiro (ex.: R$ 200 bilhões). A **propensão a poupar (s)** é uma **taxa percentual** (ex.: 20%) que mede o hábito de poupar em relação à renda."
+       }
+      ]
      }
     ],
     "distratores": [
      {
-      "frase": "Para achar a taxa de poupança, divide-se o consumo pela renda (C ÷ Y).",
-      "porque": "C ÷ Y calcula a propensão a consumir; a taxa de poupança exige dividir a poupança pela renda (S ÷ Y)."
+      "frase": "A taxa de poupança é calculada dividindo a poupança pelo consumo.",
+      "porque": "O denominador correto da taxa de poupança é a renda total (Y), e não o consumo (C), pois queremos saber qual parcela da renda foi guardada."
      },
      {
-      "frase": "A taxa de poupança é obtida dividindo a renda pela poupança (Y ÷ S).",
-      "porque": "A razão correta coloca a parte (poupança S) no numerador e o todo (renda Y) no denominador."
+      "frase": "Se o consumo é 80% da renda, a taxa de poupança pode ser qualquer valor acima de 20%.",
+      "porque": "Na contabilidade da renda, tudo o que não é consumido é poupado (Y = C + S), logo as duas taxas precisam somar exatamente 100%."
      },
      {
-      "frase": "A propensão a poupar é igual ao valor absoluto da poupança em reais.",
-      "porque": "A poupança (S) é um valor monetário absoluto, enquanto a taxa de poupança (s) é uma proporção ou percentual da renda."
+      "frase": "Poupança é sinônimo de consumo adiado que desaparece da economia.",
+      "porque": "Embora seja um vazamento do consumo imediato no fluxo circular, a poupança volta à economia ao financiar o investimento produtivo."
      }
     ],
-    "fonte": "Vasconcellos — Cap. 10 (Determinação da Renda) e Cap. 16 (Noções de Crescimento e Desenvolvimento Econômico) · gerada pelo NotebookLM"
+    "fonte": "Vasconcellos, Economia Micro e Macro, Cap. 10 (Determinação do Nível de Renda e Produto Nacionais) e Cap. 16 (Noções de Crescimento e Desenvolvimento Econômico) · gerada pelo NotebookLM"
    }
   }
  ]
