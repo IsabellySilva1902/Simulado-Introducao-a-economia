@@ -218,25 +218,22 @@
    }
   },
   {
-   "s": "Investimento bruto e líquido (cálculo)",
+   "s": "Investimento bruto e líquido (I a IV)",
    "d": "I",
-   "q": "Questão - Investimento\nNum ano, as empresas de um país fizeram R$ 200 bilhões de formação bruta de capital fixo e aumentaram seus estoques em R$ 30 bilhões. A depreciação do capital foi de R$ 50 bilhões. Qual é o investimento bruto e o investimento líquido, respectivamente?",
-   "a": [
-    "R$ 230 bilhões; R$ 180 bilhões",
-    "R$ 200 bilhões; R$ 150 bilhões",
-    "R$ 230 bilhões; R$ 280 bilhões",
-    "R$ 180 bilhões; R$ 230 bilhões",
-    "R$ 280 bilhões; R$ 230 bilhões"
+   "q": "Questão - Investimento\nLeia o texto: \"Num ano, as empresas de um país gastaram R$ 200 bilhões em máquinas e construções e aumentaram seus estoques em R$ 30 bilhões. O desgaste do capital (depreciação) foi de R$ 50 bilhões.\"\nLeia atentamente as afirmativas abaixo:\nI. O investimento bruto foi de R$ 230 bilhões.\nII. O investimento líquido foi de R$ 180 bilhões.\nIII. O aumento dos estoques não entra no investimento, porque não é máquina.\nIV. A formação de capital do país corresponde ao investimento líquido.\nEstão corretas as afirmativas:",
+   "v": [
+    true,
+    true,
+    false,
+    true
    ],
-   "j": [
-    "Bruto = FBCF + estoques = 200 + 30 = 230. Líquido = 230 - 50 = 180.",
-    "Faltou a variação de estoques.",
-    "Somou a depreciação em vez de subtrair.",
-    "Trocou bruto e líquido.",
-    "Somou a depreciação ao bruto."
+   "ex": [
+    "200 + 30",
+    "230 - 50",
+    "variação de estoques é investimento",
+    "resposta do livro"
    ],
-   "c": 0,
-   "p": "Bruto = FBCF + Δestoques. Líquido = bruto - depreciação.",
+   "p": "Bruto = FBCF + estoques. Líquido = bruto - depreciação.",
    "ficha": {
     "titulo": "Contabilidade Social — cálculo de investimento bruto e líquido",
     "topicos": [
@@ -271,18 +268,24 @@
    }
   },
   {
-   "s": "Investimento igual à depreciação (isto porque)",
+   "s": "Investimento só repõe o desgaste",
    "d": "I",
-   "q": "Questão - Investimento\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nSe o investimento bruto de um ano é igual à depreciação, o estoque de capital do país não aumenta.\nISTO PORQUE\nNesse caso, o investimento líquido é igual a zero: o investimento só repõe o capital desgastado.",
-   "ip": [
-    true,
-    true,
-    true
+   "q": "Questão - Investimento\nSuponha que, num ano, o investimento bruto de um país seja exatamente igual à depreciação do seu capital. Com base nessa situação, é CORRETO afirmar que:",
+   "a": [
+    "O estoque de capital fica igual: o investimento só repôs o desgaste.",
+    "O estoque de capital cresce no mesmo valor do investimento bruto feito no ano.",
+    "O investimento líquido é igual ao investimento bruto, porque a depreciação foi paga.",
+    "A depreciação deixa de existir, porque o investimento a cobriu por completo.",
+    "O país não fez nenhum investimento, porque o investimento bruto foi anulado."
    ],
-   "ex": [
-    "o estoque fica igual",
-    "líquido = bruto - depreciação = 0"
+   "j": [
+    "Investimento líquido = bruto - depreciação = 0: só reposição.",
+    "Cresceria só com investimento líquido positivo.",
+    "Líquido = bruto - depreciação = 0.",
+    "O desgaste aconteceu; o investimento só o compensou.",
+    "Houve investimento bruto (de reposição)."
    ],
+   "c": 0,
    "p": "Investimento líquido = variação do estoque de capital.",
    "ficha": {
     "titulo": "Contabilidade Social — investimento igual à depreciação",
@@ -367,25 +370,25 @@
    }
   },
   {
-   "s": "Poupança e investimento (cálculo)",
+   "s": "Poupança e investimento numa economia simples",
    "d": "B",
-   "q": "Questão - Poupança e Investimento\nNuma economia fechada e sem governo, a renda é de R$ 800 bilhões e o consumo, de R$ 600 bilhões. Qual é a poupança e o investimento, respectivamente?",
+   "q": "Questão - Poupança e Investimento\nNuma economia fechada e sem governo, a renda do ano foi de R$ 800 bilhões e o consumo, de R$ 600 bilhões. Com base nessas informações, é CORRETO afirmar que:",
    "a": [
-    "R$ 200 bilhões; R$ 200 bilhões",
-    "R$ 200 bilhões; R$ 600 bilhões",
-    "R$ 600 bilhões; R$ 200 bilhões",
-    "R$ 1.400 bilhões; R$ 200 bilhões",
-    "R$ 200 bilhões; R$ 800 bilhões"
+    "Poupança e investimento foram, os dois, de R$ 200 bilhões.",
+    "A poupança foi de R$ 200 bilhões, e o investimento foi de R$ 600 bilhões.",
+    "A poupança foi de R$ 600 bilhões, igual ao valor do consumo das famílias.",
+    "O investimento foi de R$ 800 bilhões, igual ao valor da renda do país.",
+    "A poupança foi de R$ 200 bilhões, mas o investimento pode ter qualquer valor."
    ],
    "j": [
-    "S = 800 - 600 = 200. Em economia fechada e sem governo, I = S = 200.",
+    "S = Y - C = 200 e, sem governo e exterior, I = S.",
     "600 é o consumo.",
-    "Trocou: 600 é consumo.",
-    "Somou renda e consumo.",
-    "800 é a renda."
+    "Poupança é renda menos consumo.",
+    "Investimento é a parte da produção não consumida.",
+    "Na contabilidade, I = S nessa economia."
    ],
    "c": 0,
-   "p": "Fechada e sem governo: I = S = Y - C.",
+   "p": "Economia fechada e sem governo: I = S = Y - C.",
    "ficha": {
     "titulo": "Poupança e investimento — economia fechada e sem governo",
     "topicos": [
@@ -420,19 +423,22 @@
    }
   },
   {
-   "s": "Identidade I = S (isto porque)",
+   "s": "Por que I = S (I a IV)",
    "d": "I",
-   "q": "Questão - Poupança e Investimento\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nNuma economia fechada e sem governo, o investimento é igual à poupança.\nISTO PORQUE\nA parte da produção que não é consumida é o investimento, e a parte da renda que não é consumida é a poupança; como produto = renda, as duas são iguais.",
-   "ip": [
+   "q": "Questão - Poupança e Investimento\nNuma economia fechada e sem governo, leia atentamente as afirmativas abaixo:\nI. Pela ótica do produto, a produção é igual a consumo mais investimento (Y = C + I).\nII. Pela ótica da renda, a renda é igual a consumo mais poupança (Y = C + S).\nIII. Como produto e renda são iguais, o investimento é igual à poupança.\nIV. A igualdade I = S vale do mesmo jeito em uma economia com governo e setor externo.\nEstão corretas as afirmativas:",
+   "v": [
     true,
     true,
-    true
+    true,
+    false
    ],
    "ex": [
-    "é a identidade I = S",
-    "Y = C + I e Y = C + S, logo I = S"
+    "produção não consumida é investimento",
+    "renda não consumida é poupança",
+    "C + I = C + S",
+    "entram poupança do governo e externa"
    ],
-   "p": "Y = C + I (produto) e Y = C + S (renda) → I = S.",
+   "p": "Y = C + I e Y = C + S → I = S (fechada, sem governo).",
    "ficha": {
     "titulo": "Contas Nacionais e Renda — identidade entre investimento e poupança (I = S)",
     "topicos": [
@@ -477,24 +483,21 @@
    }
   },
   {
-   "s": "Poupança privada, do governo e investimento (cálculo)",
+   "s": "Poupança privada, do governo e investimento (I a IV)",
    "d": "A",
-   "q": "Questão - Poupança Agregada\nNuma economia fechada com governo (em bilhões de R$): renda (Y) = 1.000; consumo (C) = 600; impostos (T) = 200; gastos do governo (G) = 250. Calcule, respectivamente, a poupança privada, a poupança do governo e o investimento.",
-   "a": [
-    "200; -50; 150",
-    "400; -50; 350",
-    "200; 50; 250",
-    "400; 50; 450",
-    "200; -50; 250"
+   "q": "Questão - Poupança Agregada\nLeia o texto: \"Numa economia fechada com governo, a renda foi de R$ 1.000 bilhões, o consumo de R$ 600 bilhões, os impostos de R$ 200 bilhões e os gastos do governo de R$ 250 bilhões.\"\nLeia atentamente as afirmativas abaixo:\nI. A poupança privada foi de R$ 200 bilhões.\nII. A poupança do governo foi negativa em R$ 50 bilhões (déficit).\nIII. O investimento da economia foi de R$ 250 bilhões.\nIV. O déficit do governo reduz a poupança total disponível para investir.\nEstão corretas as afirmativas:",
+   "v": [
+    true,
+    true,
+    false,
+    true
    ],
-   "j": [
-    "Sp = Y - T - C = 1.000 - 200 - 600 = 200. Sg = T - G = 200 - 250 = -50. I = Sp + Sg = 150.",
-    "Esqueceu de tirar os impostos da renda das famílias.",
-    "Sg é T - G = -50 (déficit).",
-    "Errou Sp e o sinal de Sg.",
-    "I = 200 + (-50) = 150."
+   "ex": [
+    "1.000 - 200 - 600",
+    "200 - 250",
+    "I = 200 + (-50) = 150",
+    "Sg negativa diminui a soma"
    ],
-   "c": 0,
    "p": "Sp = Y - T - C; Sg = T - G; I = Sp + Sg.",
    "ficha": {
     "titulo": "Poupança privada, pública e investimento — economia fechada com governo",
@@ -534,18 +537,20 @@
    }
   },
   {
-   "s": "Poupança externa (I, II, III)",
+   "s": "Poupança externa (I a IV)",
    "d": "A",
-   "q": "Questão - Poupança Agregada\nNuma economia aberta, avalie as frases:\nI. O investimento pode ser financiado pela poupança privada, pela poupança do governo e pela poupança externa.\nII. A poupança externa aparece quando o país gasta mais com o exterior do que recebe (déficit externo).\nIII. O investimento só pode ser financiado pela poupança das famílias do próprio país.",
+   "q": "Questão - Poupança Agregada\nNuma economia aberta e com governo, leia atentamente as afirmativas abaixo:\nI. O investimento pode ser financiado pela poupança privada, pela do governo e pela externa.\nII. A poupança externa aparece quando o país gasta mais com o exterior do que recebe dele.\nIII. O investimento só pode ser financiado pela poupança das famílias do próprio país.\nIV. Um superávit do governo aumenta a poupança disponível para investir.\nEstão corretas as afirmativas:",
    "v": [
     true,
     true,
-    false
+    false,
+    true
    ],
    "ex": [
     "I = Sp + Sg + Sext",
     "o resto do mundo financia o país",
-    "governo e exterior também financiam"
+    "há também governo e exterior",
+    "Sg positiva soma à poupança"
    ],
    "p": "I = Sp + Sg + Sext.",
    "ficha": {
@@ -639,22 +644,22 @@
    }
   },
   {
-   "s": "Variação de estoques (cálculo)",
+   "s": "Geladeiras não vendidas e o investimento",
    "d": "I",
-   "q": "Questão - Investimento\nUma fábrica produziu 100 geladeiras no ano, cada uma valendo R$ 2.000,00, e vendeu 80. As 20 que sobraram ficaram em estoque. Qual é o valor da produção da fábrica no ano e quanto dela é investimento em estoques, respectivamente?",
+   "q": "Questão - Investimento\nUma fábrica produziu 100 geladeiras no ano, cada uma valendo R$ 2.000,00, e vendeu 80 delas às famílias. As outras 20 ficaram no estoque. Com base nessas informações, é CORRETO afirmar que:",
    "a": [
-    "R$ 200.000,00; R$ 40.000,00",
-    "R$ 160.000,00; R$ 40.000,00",
-    "R$ 200.000,00; R$ 0,00",
-    "R$ 160.000,00; R$ 0,00",
-    "R$ 200.000,00; R$ 160.000,00"
+    "Entram R$ 200 mil no PIB; os R$ 40 mil parados são investimento.",
+    "Só os R$ 160 mil vendidos entram no PIB, porque as geladeiras paradas não foram vendidas.",
+    "As 20 geladeiras paradas são consumo das famílias, porque um dia serão vendidas a elas.",
+    "O valor das geladeiras paradas é descontado do PIB do ano como prejuízo da fábrica.",
+    "As geladeiras paradas só entram no PIB do ano seguinte, quando forem vendidas."
    ],
    "j": [
-    "Produção = 100 × 2.000 = 200.000. O que não foi vendido (20 × 2.000 = 40.000) é investimento em estoques.",
-    "O PIB mede a produção (100), não só as vendas.",
-    "O estoque acumulado é investimento.",
-    "Errou os dois.",
-    "160.000 são as vendas (consumo)."
+    "O PIB mede a produção; o que não foi vendido entra como variação de estoques (investimento).",
+    "O PIB mede produção, não só vendas.",
+    "Ainda não foram compradas: são estoque.",
+    "Estoque não é desconto: é investimento.",
+    "Foram produzidas neste ano; entram neste ano."
    ],
    "c": 0,
    "p": "Produzido e não vendido = investimento em estoques.",
@@ -741,20 +746,22 @@
    }
   },
   {
-   "s": "Quem poupa e quem investe (I, II, III)",
-   "d": "A",
-   "q": "Questão - Poupança e Investimento\nAvalie as frases:\nI. Quem decide poupar são, principalmente, as famílias.\nII. Quem decide investir são, principalmente, as empresas.\nIII. Como poupança e investimento são decididos sempre pelas mesmas pessoas, os valores planejados são sempre iguais.",
+   "s": "Poupança, banco e investimento (I a IV)",
+   "d": "B",
+   "q": "Questão - Poupança e Investimento\nLeia o texto: \"Famílias guardam parte do salário no banco. O banco empresta esse dinheiro a uma indústria, que compra máquinas novas.\"\nLeia atentamente as afirmativas abaixo:\nI. As famílias estão poupando.\nII. A indústria está investindo.\nIII. O banco faz a ponte entre a poupança e o investimento.\nIV. A compra das máquinas é uma aplicação financeira, e não um investimento.\nEstão corretas as afirmativas:",
    "v": [
+    true,
     true,
     true,
     false
    ],
    "ex": [
-    "poupança vem da renda das famílias",
-    "investimento é decisão das empresas",
-    "são decididos por agentes diferentes; o planejado pode diferir, só o realizado se iguala"
+    "renda não consumida",
+    "compra de bens de capital",
+    "intermediação financeira",
+    "máquina nova é investimento"
    ],
-   "p": "Agentes diferentes poupam e investem; o sistema financeiro faz a ponte.",
+   "p": "Famílias poupam, empresas investem, bancos ligam os dois.",
    "ficha": {
     "titulo": "Poupança e Investimento — agentes e sistema financeiro",
     "topicos": [
@@ -911,45 +918,25 @@
    }
   },
   {
-   "s": "Estoque de capital no fim do ano (cálculo)",
+   "s": "Estoque de capital no fim do ano",
    "d": "I",
-   "q": "Questão - Investimento\nA tabela mostra dados de um país (em bilhões de R$). Calcule, respectivamente, o investimento líquido e o estoque de capital no fim do ano.",
-   "t": {
-    "headers": [
-     "Item",
-     "Valor"
-    ],
-    "rows": [
-     [
-      "Estoque de capital no início do ano",
-      "1.000"
-     ],
-     [
-      "Investimento bruto no ano",
-      "150"
-     ],
-     [
-      "Depreciação no ano",
-      "60"
-     ]
-    ]
-   },
+   "q": "Questão - Investimento\nUm país começou o ano com estoque de capital de R$ 1.000 bilhões. No ano, fez investimento bruto de R$ 150 bilhões, e a depreciação foi de R$ 60 bilhões. Com base nessas informações, é CORRETO afirmar que:",
    "a": [
-    "90; 1.090",
-    "150; 1.150",
-    "90; 1.150",
-    "210; 1.210",
-    "60; 1.060"
+    "O estoque terminou em R$ 1.090 bilhões, pelo investimento líquido.",
+    "O estoque de capital terminou o ano em R$ 1.150 bilhões, aumentado pelo investimento bruto.",
+    "O estoque de capital terminou o ano em R$ 940 bilhões, porque a depreciação foi descontada.",
+    "O estoque de capital não mudou, porque investimento é fluxo e não altera estoques.",
+    "O estoque de capital terminou o ano em R$ 1.210 bilhões, somando investimento e depreciação."
    ],
    "j": [
-    "Líquido = 150 - 60 = 90. Estoque final = 1.000 + 90 = 1.090.",
-    "Esqueceu a depreciação.",
-    "O estoque cresce pelo investimento líquido, não pelo bruto.",
-    "Somou a depreciação.",
-    "60 é a depreciação."
+    "Líquido = 150 - 60 = 90; estoque = 1.000 + 90 = 1.090.",
+    "Parte do bruto só repõe o desgaste.",
+    "Esqueceu de somar o investimento.",
+    "O investimento (fluxo) muda o estoque de capital.",
+    "A depreciação reduz, não aumenta."
    ],
    "c": 0,
-   "p": "Estoque final = estoque inicial + investimento líquido.",
+   "p": "Estoque final = inicial + investimento líquido.",
    "ficha": {
     "titulo": "Estoque de capital — cálculo com investimento líquido",
     "topicos": [
@@ -980,19 +967,22 @@
    }
   },
   {
-   "s": "Ações e investimento (isto porque)",
+   "s": "Manchete sobre ações e investimento (I a IV)",
    "d": "I",
-   "q": "Questão - Conceito de Investimento\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nComprar ações de uma empresa na bolsa de valores é investimento no sentido macroeconômico.\nISTO PORQUE\nA compra de ações na bolsa aumenta diretamente o estoque de máquinas do país.",
-   "ip": [
-    false,
-    false,
+   "q": "Questão - Conceito de Investimento\nSuponha a manchete: \"Compra de ações na Bolsa cresce 30% no ano.\"\nLeia atentamente as afirmativas abaixo:\nI. Para a contabilidade social, a compra de ações não é investimento.\nII. A compra de ações na Bolsa apenas transfere a propriedade de papéis entre pessoas.\nIII. Investimento, em macroeconomia, é gasto em máquinas, construções e estoques.\nIV. A manchete mostra que o investimento agregado do país cresceu 30%.\nEstão corretas as afirmativas:",
+   "v": [
+    true,
+    true,
+    true,
     false
    ],
    "ex": [
-    "é aplicação financeira, não investimento",
-    "só troca a posse de um papel entre pessoas"
+    "é aplicação financeira",
+    "não cria capital físico",
+    "é a definição",
+    "aplicação financeira não é investimento agregado"
    ],
-   "p": "Bolsa = troca de papéis. Investimento = capital físico novo.",
+   "p": "Ações = aplicação financeira. Investimento = capital físico novo.",
    "ficha": {
     "titulo": "Investimento macroeconômico — ações e mercado financeiro",
     "topicos": [
@@ -1033,24 +1023,21 @@
    }
   },
   {
-   "s": "Taxa de poupança (cálculo)",
+   "s": "Poupança e taxa de poupança (I a IV)",
    "d": "B",
-   "q": "Questão - Poupança Agregada\nNuma economia, a renda é de R$ 1.000 bilhões e o consumo, de R$ 800 bilhões. Qual é a poupança e a taxa de poupança (propensão a poupar), respectivamente?",
-   "a": [
-    "R$ 200 bilhões; 20%",
-    "R$ 800 bilhões; 80%",
-    "R$ 200 bilhões; 25%",
-    "R$ 1.800 bilhões; 20%",
-    "R$ 200 bilhões; 80%"
+   "q": "Questão - Poupança Agregada\nLeia o texto: \"Num país, a renda do ano foi de R$ 1.000 bilhões e o consumo das famílias, de R$ 800 bilhões.\"\nLeia atentamente as afirmativas abaixo:\nI. A poupança foi de R$ 200 bilhões.\nII. A taxa de poupança (propensão a poupar) foi de 20%.\nIII. A propensão a consumir foi de 80%.\nIV. A taxa de poupança é a poupança dividida pelo consumo (25%).\nEstão corretas as afirmativas:",
+   "v": [
+    true,
+    true,
+    true,
+    false
    ],
-   "j": [
-    "S = 1.000 - 800 = 200. Taxa = 200 ÷ 1.000 = 20%.",
-    "800 é o consumo; 80% é a propensão a consumir.",
-    "Dividiu pela poupança pelo consumo (200/800); o certo é pela renda.",
-    "Somou renda e consumo.",
-    "80% é a parte consumida."
+   "ex": [
+    "1.000 - 800",
+    "200 ÷ 1.000",
+    "800 ÷ 1.000",
+    "divide-se pela renda, não pelo consumo"
    ],
-   "c": 0,
    "p": "Taxa de poupança = S ÷ Y.",
    "ficha": {
     "titulo": "Taxa de Poupança — cálculo da propensão a poupar",

@@ -547,24 +547,21 @@
    }
   },
   {
-   "s": "Remuneração de cada fator",
+   "s": "Remuneração dos fatores numa família (I a IV)",
    "d": "B",
-   "q": "Questão - Remuneração dos Fatores\nNo fluxo circular, cada fator de produção recebe uma remuneração. Qual é a remuneração do trabalho, da terra e da capacidade empresarial, respectivamente?",
-   "a": [
-    "Salários; aluguéis; lucros.",
-    "Salários; juros; lucros.",
-    "Lucros; aluguéis; salários.",
-    "Juros; aluguéis; salários.",
-    "Salários; lucros; aluguéis."
+   "q": "Questão - Remuneração dos Fatores de Produção\nLeia o texto: \"Numa família, a mãe trabalha como costureira em uma fábrica; o pai aluga um terreno para uma empresa de estacionamento; a avó emprestou dinheiro a uma loja e recebe juros; o tio é dono de uma pequena padaria.\"\nLeia atentamente as afirmativas abaixo:\nI. A mãe recebe salário, que é a remuneração do fator trabalho.\nII. O aluguel recebido pelo pai remunera o fator terra.\nIII. Os juros recebidos pela avó remuneram a capacidade empresarial.\nIV. O lucro da padaria do tio remunera a capacidade empresarial.\nEstão corretas as afirmativas:",
+   "v": [
+    true,
+    true,
+    false,
+    true
    ],
-   "j": [
-    "Trabalho → salários. Terra (e imóveis) → aluguéis. Capacidade empresarial → lucros. (Capital → juros.)",
-    "Juros remuneram o capital, não a terra.",
-    "Trocou trabalho e capacidade empresarial.",
-    "Juros são do capital; salário é do trabalho.",
-    "Trocou terra e capacidade empresarial."
+   "ex": [
+    "trabalho → salário",
+    "terra → aluguel",
+    "juros remuneram o capital",
+    "capacidade empresarial → lucro"
    ],
-   "c": 0,
    "p": "Trabalho-salário, capital-juros, terra-aluguel, empresário-lucro.",
    "ficha": {
     "titulo": "Mercado de fatores — remuneração de cada fator",
@@ -674,19 +671,22 @@
    }
   },
   {
-   "s": "Produto igual à renda (isto porque)",
+   "s": "Produto igual à renda: o papel do lucro (I a IV)",
    "d": "I",
-   "q": "Questão - Fluxo Circular da Renda\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nNo fluxo circular, o valor da produção é igual ao valor da renda.\nISTO PORQUE\nTudo o que as empresas recebem pela venda da produção é pago às famílias como remuneração dos fatores (salários, juros, aluguéis e lucros).",
-   "ip": [
+   "q": "Questão - Fluxo Circular da Renda\nLeia o texto: \"Em um país sem governo e sem setor externo, as empresas venderam R$ 500 bilhões em bens e serviços finais no ano. Pagaram R$ 300 bilhões em salários, R$ 40 bilhões em juros e R$ 60 bilhões em aluguéis. O restante ficou como lucro dos donos das empresas.\"\nLeia as afirmativas abaixo:\nI. O lucro dos donos das empresas foi de R$ 100 bilhões.\nII. A renda total recebida pelas famílias foi de R$ 500 bilhões.\nIII. Produto e renda são iguais porque o lucro, que é a sobra, também é renda das famílias.\nIV. A renda das famílias foi de R$ 400 bilhões, menor que o valor do produto.\nEstão corretas as afirmativas:",
+   "v": [
     true,
     true,
-    true
+    true,
+    false
    ],
    "ex": [
-    "é a identidade produto = renda",
-    "o lucro fecha a conta: o que sobra depois de pagar os outros fatores é renda do empresário"
+    "500 - 300 - 40 - 60 = 100",
+    "300 + 40 + 60 + 100 = 500",
+    "o lucro fecha a conta",
+    "esqueceu o lucro: a renda é 500"
    ],
-   "p": "Produto = Renda = Despesa: o lucro é a sobra que garante a igualdade.",
+   "p": "Produto = Renda: o lucro é a sobra que também é renda.",
    "ficha": {
     "titulo": "Identidade contábil — por que o produto iguala a renda",
     "topicos": [
@@ -717,20 +717,22 @@
    }
   },
   {
-   "s": "O governo no fluxo circular (I, II, III)",
+   "s": "Governo no fluxo circular (I a IV)",
    "d": "I",
-   "q": "Questão - Fluxo Circular com Governo\nQuando o governo é incluído no fluxo circular da renda, avalie as frases:\nI. O governo arrecada tributos (impostos) das famílias e das empresas.\nII. O governo devolve recursos à economia por meio de gastos públicos e transferências.\nIII. Com a entrada do governo, o fluxo deixa de ser circular.",
+   "q": "Questão - Fluxo Circular com Governo\nLeia o texto: \"O governo arrecadou impostos de famílias e empresas. Com esses recursos, pagou os salários dos professores da rede pública, construiu estradas e pagou aposentadorias.\"\nLeia atentamente as afirmativas abaixo:\nI. Os impostos arrecadados são um vazamento do fluxo circular.\nII. Os salários dos professores e a construção das estradas são gastos do governo, uma injeção no fluxo.\nIII. As aposentadorias são transferências: devolvem renda às famílias sem compra de bem ou serviço.\nIV. Com a entrada do governo, o fluxo da renda deixa de ser circular.\nEstão corretas as afirmativas:",
    "v": [
+    true,
     true,
     true,
     false
    ],
    "ex": [
-    "impostos tiram renda do fluxo",
-    "gastos e transferências voltam ao fluxo",
-    "o fluxo continua circular, só fica mais completo"
+    "tiram renda do fluxo",
+    "compras de bens e serviços",
+    "pagamento sem contrapartida de produção",
+    "o dinheiro volta como gastos e transferências"
    ],
-   "p": "Governo: impostos (saem do fluxo) e gastos/transferências (voltam ao fluxo).",
+   "p": "Impostos saem; gastos e transferências voltam: o fluxo continua circular.",
    "ficha": {
     "titulo": "Fluxo circular ampliado — o papel do governo",
     "topicos": [
@@ -829,7 +831,7 @@
    "q": "Questão - Vazamentos e Injeções\nNo fluxo circular ampliado, são VAZAMENTOS (retiradas de renda do fluxo):",
    "a": [
     "Poupança, impostos e importações.",
-    "Investimento, gastos do governo e exportações.",
+    "Investimento, gastos públicos e exportações.",
     "Consumo, investimento e exportações.",
     "Salários, juros e aluguéis.",
     "Poupança, gastos do governo e exportações."
@@ -899,7 +901,7 @@
    "d": "B",
    "q": "Questão - Vazamentos e Injeções\nNo fluxo circular ampliado, são INJEÇÕES (entradas de gastos no fluxo):",
    "a": [
-    "Investimento, gastos do governo e exportações.",
+    "Investimento, gastos públicos e exportações.",
     "Poupança, impostos e as importações do país.",
     "Consumo, poupança e impostos.",
     "Investimento, impostos e importações.",
@@ -962,19 +964,25 @@
    }
   },
   {
-   "s": "Poupança como vazamento (isto porque)",
+   "s": "Mais poupança no fluxo circular",
    "d": "I",
-   "q": "Questão - Poupança no Fluxo Circular\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nA poupança das famílias é um vazamento do fluxo circular da renda.\nISTO PORQUE\nA poupança é a parte da renda que as famílias não gastam com consumo.",
-   "ip": [
-    true,
-    true,
-    true
+   "q": "Questão - Poupança no Fluxo Circular\nNuma economia sem governo e sem setor externo, as famílias passaram a guardar no banco uma parte maior da sua renda. Com base no fluxo circular da renda, é CORRETO afirmar que:",
+   "a": [
+    "A poupança é um vazamento; só volta ao fluxo se for emprestada para investir.",
+    "A poupança é uma injeção, porque o dinheiro guardado no banco aumenta a renda do país.",
+    "A poupança não afeta o fluxo, porque o dinheiro guardado continua dentro do próprio país.",
+    "A poupança aumenta o consumo das famílias no mesmo período em que é feita.",
+    "A poupança é paga às famílias pelas empresas como remuneração do fator trabalho."
    ],
-   "ex": [
-    "ela sai do circuito de gastos",
-    "S = Y - C: renda não consumida"
+   "j": [
+    "Renda não consumida sai do circuito de gastos (vazamento); o sistema financeiro pode devolvê-la como investimento (injeção).",
+    "Guardar dinheiro não aumenta a renda; é vazamento.",
+    "Se ninguém tomar emprestado e investir, a renda guardada não volta às empresas.",
+    "Poupar é justamente consumir menos.",
+    "Remuneração do trabalho é salário."
    ],
-   "p": "Poupança = renda não consumida → sai do circuito de gastos.",
+   "c": 0,
+   "p": "Poupança = vazamento; volta ao fluxo como investimento, pelos bancos.",
    "ficha": {
     "titulo": "Poupança no fluxo circular — por que é um vazamento",
     "topicos": [
@@ -1058,20 +1066,22 @@
    }
   },
   {
-   "s": "Fluxo e estoque (I, II, III)",
+   "s": "Fluxo e estoque (I a IV)",
    "d": "I",
-   "q": "Questão - Fluxo e Estoque\nSobre variáveis de fluxo e de estoque, avalie as frases:\nI. A renda nacional é uma variável de fluxo, medida em um período (por exemplo, um ano).\nII. O estoque de capital (máquinas e prédios) de um país é medido em uma data.\nIII. O PIB é uma variável de estoque, porque soma tudo o que já foi produzido no país.",
+   "q": "Questão - Fluxo e Estoque\nLeia atentamente as afirmativas abaixo:\nI. A renda nacional é uma variável de fluxo, medida ao longo de um período.\nII. O estoque de capital (máquinas e prédios) de um país é medido em uma data.\nIII. O investimento é um fluxo que, ao longo do tempo, aumenta o estoque de capital.\nIV. O PIB é uma variável de estoque, porque soma tudo o que o país já produziu.\nEstão corretas as afirmativas:",
    "v": [
+    true,
     true,
     true,
     false
    ],
    "ex": [
-    "renda é por período",
-    "estoque é numa data",
-    "o PIB é fluxo: só a produção de um período"
+    "por período",
+    "numa data",
+    "fluxo que alimenta o estoque",
+    "o PIB é a produção de um período: fluxo"
    ],
-   "p": "Fluxo = por período (PIB, renda, investimento). Estoque = numa data (capital, riqueza).",
+   "p": "Fluxo = por período. Estoque = numa data.",
    "ficha": {
     "titulo": "Contabilidade Social — variáveis de fluxo e de estoque",
     "topicos": [
@@ -1116,25 +1126,22 @@
    }
   },
   {
-   "s": "Mercados do fluxo (marque a incorreta)",
-   "d": "B",
-   "q": "Questão - Mercados no Fluxo Circular\nSobre os mercados do fluxo circular da renda, marque a opção INCORRETA:",
-   "a": [
-    "No mercado de bens e serviços, as famílias ofertam e as empresas demandam.",
-    "No mercado de fatores, as famílias ofertam trabalho, capital e terra.",
-    "No mercado de fatores, as empresas pagam salários, juros, aluguéis e lucros.",
-    "No mercado de bens e serviços, as famílias pagam pelos produtos que compram.",
-    "Nos dois mercados há um fluxo real e um fluxo monetário em sentidos opostos."
+   "s": "Mercados do fluxo numa fábrica de móveis (I a IV)",
+   "d": "I",
+   "q": "Questão - Mercados no Fluxo Circular\nLeia o texto: \"Em uma cidade, uma fábrica de móveis contrata marceneiros, aluga um galpão de uma família e vende cadeiras para as famílias da região.\"\nLeia atentamente as afirmativas abaixo:\nI. A contratação dos marceneiros acontece no mercado de fatores de produção.\nII. O aluguel pago pelo galpão é renda da família dona do imóvel.\nIII. A venda das cadeiras acontece no mercado de bens e serviços.\nIV. Ao contratar marceneiros, a fábrica está ofertando fatores de produção às famílias.\nEstão corretas as afirmativas:",
+   "v": [
+    true,
+    true,
+    true,
+    false
    ],
-   "j": [
-    "Esta é a INCORRETA: no mercado de bens as empresas ofertam e as famílias demandam.",
-    "Verdadeira: famílias ofertam fatores.",
-    "Verdadeira: é a remuneração dos fatores.",
-    "Verdadeira: é a despesa de consumo.",
-    "Verdadeira: produto x pagamento; fator x renda."
+   "ex": [
+    "trabalho é fator",
+    "aluguel é remuneração da terra/imóvel",
+    "cadeira é bem final",
+    "a fábrica demanda fatores; quem oferta são as famílias"
    ],
-   "c": 0,
-   "p": "Bens: empresas ofertam. Fatores: famílias ofertam.",
+   "p": "Empresas demandam fatores e ofertam bens; famílias o contrário.",
    "ficha": {
     "titulo": "Fluxo Circular da Renda — papéis no mercado de bens e de fatores",
     "topicos": [
@@ -1377,19 +1384,24 @@
    }
   },
   {
-   "s": "Produto, renda e despesa (I, II, III)",
+   "s": "Produto, renda e despesa no fluxo",
    "d": "B",
-   "q": "Questão - Identidade Macroeconômica\nSobre as três formas de medir a atividade econômica no fluxo circular, avalie as frases:\nI. Pela ótica do produto, soma-se o valor dos bens e serviços finais produzidos.\nII. Pela ótica da renda, somam-se salários, juros, aluguéis e lucros.\nIII. Pela ótica da despesa, o resultado é sempre maior que o da renda.",
-   "v": [
-    true,
-    true,
-    false
+   "q": "Questão - Fluxo Circular e Agregados\nUm jornal publicou: \"O instituto de estatística calculou o PIB do país de três maneiras diferentes, e os três resultados foram iguais.\" Com base no fluxo circular da renda, é CORRETO afirmar que:",
+   "a": [
+    "Produção, renda e gasto total são três medidas do mesmo fluxo.",
+    "Os três resultados só foram iguais por coincidência, porque medem coisas diferentes.",
+    "O resultado pela despesa deveria ser maior, porque inclui o consumo e o investimento.",
+    "O resultado pela renda deveria ser menor, porque o lucro fica com as empresas.",
+    "O instituto deveria escolher só uma das maneiras, porque as outras duas contam repetido."
    ],
-   "ex": [
-    "é a ótica da produção",
-    "é a ótica da renda",
-    "as três óticas dão o mesmo valor"
+   "j": [
+    "Produto ≡ Renda ≡ Despesa: o que é produzido vira renda e é comprado por alguém.",
+    "Não é coincidência: é uma identidade.",
+    "A despesa é igual ao produto.",
+    "O lucro é renda das famílias donas das empresas.",
+    "As três óticas são formas de conferir o mesmo valor."
    ],
+   "c": 0,
    "p": "Produto ≡ Renda ≡ Despesa.",
    "ficha": {
     "titulo": "Medição da economia — óticas do produto, renda e despesa",
@@ -1435,19 +1447,25 @@
    }
   },
   {
-   "s": "Impostos como vazamento (isto porque)",
+   "s": "Aumento de impostos sem aumento de gastos",
    "d": "I",
-   "q": "Questão - Governo no Fluxo Circular\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nOs gastos do governo são um vazamento do fluxo circular da renda.\nISTO PORQUE\nOs impostos retiram parte da renda das famílias e das empresas do fluxo.",
-   "ip": [
-    false,
-    true,
-    false
+   "q": "Questão - Governo no Fluxo Circular\nSuponha que o governo aumente os impostos e não altere os seus gastos. Com base no fluxo circular da renda, é CORRETO afirmar que:",
+   "a": [
+    "Os vazamentos aumentam e, se nada mais mudar, o fluxo de renda tende a diminuir.",
+    "Os gastos do governo passam a ser um vazamento, porque o governo arrecada mais.",
+    "O fluxo de renda aumenta, porque o governo passa a ter mais dinheiro em caixa.",
+    "Os impostos viram injeção, porque o governo vai usar o dinheiro em algum momento.",
+    "Nada muda no fluxo, porque impostos não fazem parte do fluxo circular da renda."
    ],
-   "ex": [
-    "gastos do governo são injeção; quem é vazamento são os impostos",
-    "impostos são vazamento"
+   "j": [
+    "Impostos são vazamento. Mais vazamento sem mais injeção reduz o gasto e a renda.",
+    "Gastos do governo continuam sendo injeção.",
+    "Arrecadar mais sem gastar mais tira renda do fluxo.",
+    "Impostos são vazamento; só o gasto é injeção.",
+    "Impostos entram no fluxo ampliado como vazamento."
    ],
-   "p": "Impostos (T) = vazamento. Gastos do governo (G) = injeção.",
+   "c": 0,
+   "p": "T = vazamento; G = injeção. T sobe e G não → renda cai.",
    "ficha": {
     "titulo": "Fluxo Circular da Renda — impostos como vazamento vs. gastos do governo",
     "topicos": [
@@ -1560,7 +1578,7 @@
    "d": "B",
    "q": "Questão - Fluxo Circular da Renda\nPor que o modelo é chamado de \"circular\"?",
    "a": [
-    "Porque a renda das famílias volta às empresas como gasto e vira renda de novo.",
+    "Porque a renda volta às empresas como gasto e vira renda de novo.",
     "Porque o governo arrecada impostos e devolve tudo às famílias na mesma hora.",
     "Porque os preços dos produtos sobem e descem em ciclos durante o ano.",
     "Porque as empresas vendem só para outras empresas, em círculo fechado.",
@@ -1605,25 +1623,22 @@
    }
   },
   {
-   "s": "Aluguel: fator terra (cálculo de renda)",
-   "d": "I",
-   "q": "Questão - Remuneração dos Fatores\nNum mês, uma família recebeu: R$ 3.000,00 de salário, R$ 800,00 de aluguel de um imóvel que cede a uma empresa e R$ 200,00 de juros de um empréstimo feito a uma empresa. Qual foi a renda total da família e qual parte dela remunera o fator terra/imóvel, respectivamente?",
-   "a": [
-    "R$ 4.000,00; R$ 800,00",
-    "R$ 4.000,00; R$ 200,00",
-    "R$ 3.800,00; R$ 800,00",
-    "R$ 3.000,00; R$ 800,00",
-    "R$ 4.000,00; R$ 3.000,00"
+   "s": "Renda de uma família e os fatores (I a IV)",
+   "d": "B",
+   "q": "Questão - Remuneração dos Fatores\nLeia o texto: \"Num mês, uma família recebeu R$ 3.000,00 de salário, R$ 800,00 de aluguel de um imóvel cedido a uma empresa e R$ 200,00 de juros de um empréstimo feito a uma empresa.\"\nLeia atentamente as afirmativas abaixo:\nI. A renda total da família no mês foi de R$ 4.000,00.\nII. Os R$ 800,00 remuneram o fator terra (imóvel).\nIII. Os R$ 200,00 remuneram o fator capital.\nIV. Só o salário conta como renda, porque aluguel e juros são ganhos financeiros.\nEstão corretas as afirmativas:",
+   "v": [
+    true,
+    true,
+    true,
+    false
    ],
-   "j": [
-    "Renda = 3.000 + 800 + 200 = 4.000. O aluguel (800) remunera a terra/imóvel.",
-    "200 são juros, remuneração do capital.",
-    "Faltou somar os juros (200).",
-    "3.000 é só o salário.",
-    "3.000 é o salário, remuneração do trabalho."
+   "ex": [
+    "3.000 + 800 + 200",
+    "aluguel → terra/imóvel",
+    "juros → capital",
+    "aluguel e juros também são renda de fatores"
    ],
-   "c": 0,
-   "p": "Renda = soma de todas as remunerações. Aluguel = terra/imóvel.",
+   "p": "Renda = soma de todas as remunerações de fatores.",
    "ficha": {
     "titulo": "Remuneração dos Fatores de Produção — cálculo da renda e fator terra",
     "topicos": [

@@ -8833,36 +8833,36 @@
   "prova": "3",
   "assunto": "fluxo",
   "category": "Fluxo circular da renda",
-  "subcategory": "Remuneração de cada fator",
+  "subcategory": "Remuneração dos fatores numa família (I a IV)",
   "difficulty": "Básica",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, caps. 8 e 9 · modelo: prova antiga de Macro (questão 3, Figura 1 do fluxo circular).",
-  "prompt": "Questão - Remuneração dos Fatores\nNo fluxo circular, cada fator de produção recebe uma remuneração. Qual é a remuneração do trabalho, da terra e da capacidade empresarial, respectivamente?",
+  "prompt": "Questão - Remuneração dos Fatores de Produção\nLeia o texto: \"Numa família, a mãe trabalha como costureira em uma fábrica; o pai aluga um terreno para uma empresa de estacionamento; a avó emprestou dinheiro a uma loja e recebe juros; o tio é dono de uma pequena padaria.\"\nLeia atentamente as afirmativas abaixo:\nI. A mãe recebe salário, que é a remuneração do fator trabalho.\nII. O aluguel recebido pelo pai remunera o fator terra.\nIII. Os juros recebidos pela avó remuneram a capacidade empresarial.\nIV. O lucro da padaria do tio remunera a capacidade empresarial.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "Salários; juros; lucros.",
-    "rationale": "Incorreta. Juros remuneram o capital, não a terra."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (juros remuneram o capital)."
    },
    {
     "letter": "B",
-    "text": "Lucros; aluguéis; salários.",
-    "rationale": "Incorreta. Trocou trabalho e capacidade empresarial."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a IV, que é verdadeira (capacidade empresarial → lucro)."
    },
    {
     "letter": "C",
-    "text": "Juros; aluguéis; salários.",
-    "rationale": "Incorreta. Juros são do capital; salário é do trabalho."
+    "text": "I e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (terra → aluguel)."
    },
    {
     "letter": "D",
-    "text": "Salários; aluguéis; lucros.",
-    "rationale": "CORRETA. Trabalho → salários. Terra (e imóveis) → aluguéis. Capacidade empresarial → lucros. (Capital → juros.)"
+    "text": "I, II e IV.",
+    "rationale": "CORRETA. I (V): trabalho → salário II (V): terra → aluguel III (F): juros remuneram o capital IV (V): capacidade empresarial → lucro"
    },
    {
     "letter": "E",
-    "text": "Salários; lucros; aluguéis.",
-    "rationale": "Incorreta. Trocou terra e capacidade empresarial."
+    "text": "II e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (trabalho → salário)."
    }
   ],
   "correctLetter": "D",
@@ -9009,40 +9009,40 @@
   "prova": "3",
   "assunto": "fluxo",
   "category": "Fluxo circular da renda",
-  "subcategory": "Produto igual à renda (isto porque)",
+  "subcategory": "Produto igual à renda: o papel do lucro (I a IV)",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, caps. 8 e 9 · modelo: prova antiga de Macro (questão 3, Figura 1 do fluxo circular).",
-  "prompt": "Questão - Fluxo Circular da Renda\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nNo fluxo circular, o valor da produção é igual ao valor da renda.\nISTO PORQUE\nTudo o que as empresas recebem pela venda da produção é pago às famílias como remuneração dos fatores (salários, juros, aluguéis e lucros).",
+  "prompt": "Questão - Fluxo Circular da Renda\nLeia o texto: \"Em um país sem governo e sem setor externo, as empresas venderam R$ 500 bilhões em bens e serviços finais no ano. Pagaram R$ 300 bilhões em salários, R$ 40 bilhões em juros e R$ 60 bilhões em aluguéis. O restante ficou como lucro dos donos das empresas.\"\nLeia as afirmativas abaixo:\nI. O lucro dos donos das empresas foi de R$ 100 bilhões.\nII. A renda total recebida pelas famílias foi de R$ 500 bilhões.\nIII. Produto e renda são iguais porque o lucro, que é a sobra, também é renda das famílias.\nIV. A renda das famílias foi de R$ 400 bilhões, menor que o valor do produto.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "As duas são verdadeiras, mas não se complementam.",
-    "rationale": "Incorreta. Na verdade, a segunda explica, sim, a primeira."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a IV, que é falsa (esqueceu o lucro: a renda é 500)."
    },
    {
     "letter": "B",
-    "text": "A primeira é verdadeira e a segunda é falsa.",
-    "rationale": "Incorreta. Na verdade, a segunda é verdadeira."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a III, que é verdadeira (o lucro fecha a conta)."
    },
    {
     "letter": "C",
-    "text": "A primeira é falsa e a segunda é verdadeira.",
-    "rationale": "Incorreta. Na verdade, a primeira é verdadeira."
+    "text": "I e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (300 + 40 + 60 + 100 = 500)."
    },
    {
     "letter": "D",
-    "text": "As duas são falsas.",
-    "rationale": "Incorreta. Na verdade, a primeira é verdadeira e a segunda é verdadeira."
+    "text": "II e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (500 - 300 - 40 - 60 = 100)."
    },
    {
     "letter": "E",
-    "text": "As duas são verdadeiras e se complementam.",
-    "rationale": "CORRETA. 1ª (V): é a identidade produto = renda 2ª (V): o lucro fecha a conta: o que sobra depois de pagar os outros fatores é renda do empresário A segunda explica a primeira."
+    "text": "I, II e III.",
+    "rationale": "CORRETA. I (V): 500 - 300 - 40 - 60 = 100 II (V): 300 + 40 + 60 + 100 = 500 III (V): o lucro fecha a conta IV (F): esqueceu o lucro: a renda é 500"
    }
   ],
   "correctLetter": "E",
-  "clinicalPointers": "Produto = Renda = Despesa: o lucro é a sobra que garante a igualdade.",
+  "clinicalPointers": "Produto = Renda: o lucro é a sobra que também é renda.",
   "ficha": {
    "titulo": "Identidade contábil — por que o produto iguala a renda",
    "topicos": [
@@ -9082,40 +9082,40 @@
   "prova": "3",
   "assunto": "fluxo",
   "category": "Fluxo circular da renda",
-  "subcategory": "O governo no fluxo circular (I, II, III)",
+  "subcategory": "Governo no fluxo circular (I a IV)",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, caps. 8 e 9 · modelo: prova antiga de Macro (questão 3, Figura 1 do fluxo circular).",
-  "prompt": "Questão - Fluxo Circular com Governo\nQuando o governo é incluído no fluxo circular da renda, avalie as frases:\nI. O governo arrecada tributos (impostos) das famílias e das empresas.\nII. O governo devolve recursos à economia por meio de gastos públicos e transferências.\nIII. Com a entrada do governo, o fluxo deixa de ser circular.",
+  "prompt": "Questão - Fluxo Circular com Governo\nLeia o texto: \"O governo arrecadou impostos de famílias e empresas. Com esses recursos, pagou os salários dos professores da rede pública, construiu estradas e pagou aposentadorias.\"\nLeia atentamente as afirmativas abaixo:\nI. Os impostos arrecadados são um vazamento do fluxo circular.\nII. Os salários dos professores e a construção das estradas são gastos do governo, uma injeção no fluxo.\nIII. As aposentadorias são transferências: devolvem renda às famílias sem compra de bem ou serviço.\nIV. Com a entrada do governo, o fluxo da renda deixa de ser circular.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
     "text": "Todas as afirmativas são verdadeiras.",
-    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (o fluxo continua circular, só fica mais completo)."
+    "rationale": "Incorreta. Esta opção inclui a IV, que é falsa (o dinheiro volta como gastos e transferências)."
    },
    {
     "letter": "B",
-    "text": "Apenas I está correta.",
-    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (gastos e transferências voltam ao fluxo)."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a III, que é verdadeira (pagamento sem contrapartida de produção)."
    },
    {
     "letter": "C",
-    "text": "Apenas I e II estão corretas.",
-    "rationale": "CORRETA. I (V): impostos tiram renda do fluxo II (V): gastos e transferências voltam ao fluxo III (F): o fluxo continua circular, só fica mais completo"
+    "text": "I, II e III.",
+    "rationale": "CORRETA. I (V): tiram renda do fluxo II (V): compras de bens e serviços III (V): pagamento sem contrapartida de produção IV (F): o dinheiro volta como gastos e transferências"
    },
    {
     "letter": "D",
-    "text": "Apenas II está correta.",
-    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (impostos tiram renda do fluxo)."
+    "text": "I e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (compras de bens e serviços)."
    },
    {
     "letter": "E",
-    "text": "Apenas I e III estão corretas.",
-    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (gastos e transferências voltam ao fluxo); e inclui a III, que é falsa (o fluxo continua circular, só fica mais completo)."
+    "text": "II e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (tiram renda do fluxo)."
    }
   ],
   "correctLetter": "C",
-  "clinicalPointers": "Governo: impostos (saem do fluxo) e gastos/transferências (voltam ao fluxo).",
+  "clinicalPointers": "Impostos saem; gastos e transferências voltam: o fluxo continua circular.",
   "ficha": {
    "titulo": "Fluxo circular ampliado — o papel do governo",
    "topicos": [
@@ -9249,7 +9249,7 @@
   "options": [
    {
     "letter": "A",
-    "text": "Investimento, gastos do governo e exportações.",
+    "text": "Investimento, gastos públicos e exportações.",
     "rationale": "Incorreta. Essas são as injeções."
    },
    {
@@ -9349,7 +9349,7 @@
    },
    {
     "letter": "B",
-    "text": "Investimento, gastos do governo e exportações.",
+    "text": "Investimento, gastos públicos e exportações.",
     "rationale": "CORRETA. Investimento, gastos públicos e exportações são gastos que entram no fluxo além do consumo das famílias."
    },
    {
@@ -9426,40 +9426,40 @@
   "prova": "3",
   "assunto": "fluxo",
   "category": "Fluxo circular da renda",
-  "subcategory": "Poupança como vazamento (isto porque)",
+  "subcategory": "Mais poupança no fluxo circular",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, caps. 8 e 9 · modelo: prova antiga de Macro (questão 3, Figura 1 do fluxo circular).",
-  "prompt": "Questão - Poupança no Fluxo Circular\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nA poupança das famílias é um vazamento do fluxo circular da renda.\nISTO PORQUE\nA poupança é a parte da renda que as famílias não gastam com consumo.",
+  "prompt": "Questão - Poupança no Fluxo Circular\nNuma economia sem governo e sem setor externo, as famílias passaram a guardar no banco uma parte maior da sua renda. Com base no fluxo circular da renda, é CORRETO afirmar que:",
   "options": [
    {
     "letter": "A",
-    "text": "As duas são verdadeiras, mas não se complementam.",
-    "rationale": "Incorreta. Na verdade, a segunda explica, sim, a primeira."
+    "text": "A poupança é uma injeção, porque o dinheiro guardado no banco aumenta a renda do país.",
+    "rationale": "Incorreta. Guardar dinheiro não aumenta a renda; é vazamento."
    },
    {
     "letter": "B",
-    "text": "A primeira é verdadeira e a segunda é falsa.",
-    "rationale": "Incorreta. Na verdade, a segunda é verdadeira."
+    "text": "A poupança não afeta o fluxo, porque o dinheiro guardado continua dentro do próprio país.",
+    "rationale": "Incorreta. Se ninguém tomar emprestado e investir, a renda guardada não volta às empresas."
    },
    {
     "letter": "C",
-    "text": "A primeira é falsa e a segunda é verdadeira.",
-    "rationale": "Incorreta. Na verdade, a primeira é verdadeira."
+    "text": "A poupança aumenta o consumo das famílias no mesmo período em que é feita.",
+    "rationale": "Incorreta. Poupar é justamente consumir menos."
    },
    {
     "letter": "D",
-    "text": "As duas são falsas.",
-    "rationale": "Incorreta. Na verdade, a primeira é verdadeira e a segunda é verdadeira."
+    "text": "A poupança é paga às famílias pelas empresas como remuneração do fator trabalho.",
+    "rationale": "Incorreta. Remuneração do trabalho é salário."
    },
    {
     "letter": "E",
-    "text": "As duas são verdadeiras e se complementam.",
-    "rationale": "CORRETA. 1ª (V): ela sai do circuito de gastos 2ª (V): S = Y - C: renda não consumida A segunda explica a primeira."
+    "text": "A poupança é um vazamento; só volta ao fluxo se for emprestada para investir.",
+    "rationale": "CORRETA. Renda não consumida sai do circuito de gastos (vazamento); o sistema financeiro pode devolvê-la como investimento (injeção)."
    }
   ],
   "correctLetter": "E",
-  "clinicalPointers": "Poupança = renda não consumida → sai do circuito de gastos.",
+  "clinicalPointers": "Poupança = vazamento; volta ao fluxo como investimento, pelos bancos.",
   "ficha": {
    "titulo": "Poupança no fluxo circular — por que é um vazamento",
    "topicos": [
@@ -9576,40 +9576,40 @@
   "prova": "3",
   "assunto": "fluxo",
   "category": "Fluxo circular da renda",
-  "subcategory": "Fluxo e estoque (I, II, III)",
+  "subcategory": "Fluxo e estoque (I a IV)",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, caps. 8 e 9 · modelo: prova antiga de Macro (questão 3, Figura 1 do fluxo circular).",
-  "prompt": "Questão - Fluxo e Estoque\nSobre variáveis de fluxo e de estoque, avalie as frases:\nI. A renda nacional é uma variável de fluxo, medida em um período (por exemplo, um ano).\nII. O estoque de capital (máquinas e prédios) de um país é medido em uma data.\nIII. O PIB é uma variável de estoque, porque soma tudo o que já foi produzido no país.",
+  "prompt": "Questão - Fluxo e Estoque\nLeia atentamente as afirmativas abaixo:\nI. A renda nacional é uma variável de fluxo, medida ao longo de um período.\nII. O estoque de capital (máquinas e prédios) de um país é medido em uma data.\nIII. O investimento é um fluxo que, ao longo do tempo, aumenta o estoque de capital.\nIV. O PIB é uma variável de estoque, porque soma tudo o que o país já produziu.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "Apenas I e II estão corretas.",
-    "rationale": "CORRETA. I (V): renda é por período II (V): estoque é numa data III (F): o PIB é fluxo: só a produção de um período"
+    "text": "I, II e III.",
+    "rationale": "CORRETA. I (V): por período II (V): numa data III (V): fluxo que alimenta o estoque IV (F): o PIB é a produção de um período: fluxo"
    },
    {
     "letter": "B",
     "text": "Todas as afirmativas são verdadeiras.",
-    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (o PIB é fluxo: só a produção de um período)."
+    "rationale": "Incorreta. Esta opção inclui a IV, que é falsa (o PIB é a produção de um período: fluxo)."
    },
    {
     "letter": "C",
-    "text": "Apenas I está correta.",
-    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (estoque é numa data)."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a III, que é verdadeira (fluxo que alimenta o estoque)."
    },
    {
     "letter": "D",
-    "text": "Apenas II está correta.",
-    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (renda é por período)."
+    "text": "I e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (numa data)."
    },
    {
     "letter": "E",
-    "text": "Apenas I e III estão corretas.",
-    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (estoque é numa data); e inclui a III, que é falsa (o PIB é fluxo: só a produção de um período)."
+    "text": "II e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (por período)."
    }
   ],
   "correctLetter": "A",
-  "clinicalPointers": "Fluxo = por período (PIB, renda, investimento). Estoque = numa data (capital, riqueza).",
+  "clinicalPointers": "Fluxo = por período. Estoque = numa data.",
   "ficha": {
    "titulo": "Contabilidade Social — variáveis de fluxo e de estoque",
    "topicos": [
@@ -9662,40 +9662,40 @@
   "prova": "3",
   "assunto": "fluxo",
   "category": "Fluxo circular da renda",
-  "subcategory": "Mercados do fluxo (marque a incorreta)",
-  "difficulty": "Básica",
+  "subcategory": "Mercados do fluxo numa fábrica de móveis (I a IV)",
+  "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, caps. 8 e 9 · modelo: prova antiga de Macro (questão 3, Figura 1 do fluxo circular).",
-  "prompt": "Questão - Mercados no Fluxo Circular\nSobre os mercados do fluxo circular da renda, marque a opção INCORRETA:",
+  "prompt": "Questão - Mercados no Fluxo Circular\nLeia o texto: \"Em uma cidade, uma fábrica de móveis contrata marceneiros, aluga um galpão de uma família e vende cadeiras para as famílias da região.\"\nLeia atentamente as afirmativas abaixo:\nI. A contratação dos marceneiros acontece no mercado de fatores de produção.\nII. O aluguel pago pelo galpão é renda da família dona do imóvel.\nIII. A venda das cadeiras acontece no mercado de bens e serviços.\nIV. Ao contratar marceneiros, a fábrica está ofertando fatores de produção às famílias.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "No mercado de fatores, as famílias ofertam trabalho, capital e terra.",
-    "rationale": "Não é a resposta. Verdadeira: famílias ofertam fatores."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a IV, que é falsa (a fábrica demanda fatores; quem oferta são as famílias)."
    },
    {
     "letter": "B",
-    "text": "No mercado de fatores, as empresas pagam salários, juros, aluguéis e lucros.",
-    "rationale": "Não é a resposta. Verdadeira: é a remuneração dos fatores."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a III, que é verdadeira (cadeira é bem final)."
    },
    {
     "letter": "C",
-    "text": "No mercado de bens e serviços, as famílias pagam pelos produtos que compram.",
-    "rationale": "Não é a resposta. Verdadeira: é a despesa de consumo."
+    "text": "I e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (aluguel é remuneração da terra/imóvel)."
    },
    {
     "letter": "D",
-    "text": "No mercado de bens e serviços, as famílias ofertam e as empresas demandam.",
-    "rationale": "CORRETA. Esta é a INCORRETA: no mercado de bens as empresas ofertam e as famílias demandam."
+    "text": "I, II e III.",
+    "rationale": "CORRETA. I (V): trabalho é fator II (V): aluguel é remuneração da terra/imóvel III (V): cadeira é bem final IV (F): a fábrica demanda fatores; quem oferta são as famílias"
    },
    {
     "letter": "E",
-    "text": "Nos dois mercados há um fluxo real e um fluxo monetário em sentidos opostos.",
-    "rationale": "Não é a resposta. Verdadeira: produto x pagamento; fator x renda."
+    "text": "II e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (trabalho é fator)."
    }
   ],
   "correctLetter": "D",
-  "clinicalPointers": "Bens: empresas ofertam. Fatores: famílias ofertam.",
+  "clinicalPointers": "Empresas demandam fatores e ofertam bens; famílias o contrário.",
   "ficha": {
    "titulo": "Fluxo Circular da Renda — papéis no mercado de bens e de fatores",
    "topicos": [
@@ -10021,36 +10021,36 @@
   "prova": "3",
   "assunto": "fluxo",
   "category": "Fluxo circular da renda",
-  "subcategory": "Produto, renda e despesa (I, II, III)",
+  "subcategory": "Produto, renda e despesa no fluxo",
   "difficulty": "Básica",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, caps. 8 e 9 · modelo: prova antiga de Macro (questão 3, Figura 1 do fluxo circular).",
-  "prompt": "Questão - Identidade Macroeconômica\nSobre as três formas de medir a atividade econômica no fluxo circular, avalie as frases:\nI. Pela ótica do produto, soma-se o valor dos bens e serviços finais produzidos.\nII. Pela ótica da renda, somam-se salários, juros, aluguéis e lucros.\nIII. Pela ótica da despesa, o resultado é sempre maior que o da renda.",
+  "prompt": "Questão - Fluxo Circular e Agregados\nUm jornal publicou: \"O instituto de estatística calculou o PIB do país de três maneiras diferentes, e os três resultados foram iguais.\" Com base no fluxo circular da renda, é CORRETO afirmar que:",
   "options": [
    {
     "letter": "A",
-    "text": "Apenas I e II estão corretas.",
-    "rationale": "CORRETA. I (V): é a ótica da produção II (V): é a ótica da renda III (F): as três óticas dão o mesmo valor"
+    "text": "Produção, renda e gasto total são três medidas do mesmo fluxo.",
+    "rationale": "CORRETA. Produto ≡ Renda ≡ Despesa: o que é produzido vira renda e é comprado por alguém."
    },
    {
     "letter": "B",
-    "text": "Todas as afirmativas são verdadeiras.",
-    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (as três óticas dão o mesmo valor)."
+    "text": "Os três resultados só foram iguais por coincidência, porque medem coisas diferentes.",
+    "rationale": "Incorreta. Não é coincidência: é uma identidade."
    },
    {
     "letter": "C",
-    "text": "Apenas I está correta.",
-    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (é a ótica da renda)."
+    "text": "O resultado pela despesa deveria ser maior, porque inclui o consumo e o investimento.",
+    "rationale": "Incorreta. A despesa é igual ao produto."
    },
    {
     "letter": "D",
-    "text": "Apenas II está correta.",
-    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (é a ótica da produção)."
+    "text": "O resultado pela renda deveria ser menor, porque o lucro fica com as empresas.",
+    "rationale": "Incorreta. O lucro é renda das famílias donas das empresas."
    },
    {
     "letter": "E",
-    "text": "Apenas I e III estão corretas.",
-    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (é a ótica da renda); e inclui a III, que é falsa (as três óticas dão o mesmo valor)."
+    "text": "O instituto deveria escolher só uma das maneiras, porque as outras duas contam repetido.",
+    "rationale": "Incorreta. As três óticas são formas de conferir o mesmo valor."
    }
   ],
   "correctLetter": "A",
@@ -10106,40 +10106,40 @@
   "prova": "3",
   "assunto": "fluxo",
   "category": "Fluxo circular da renda",
-  "subcategory": "Impostos como vazamento (isto porque)",
+  "subcategory": "Aumento de impostos sem aumento de gastos",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, caps. 8 e 9 · modelo: prova antiga de Macro (questão 3, Figura 1 do fluxo circular).",
-  "prompt": "Questão - Governo no Fluxo Circular\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nOs gastos do governo são um vazamento do fluxo circular da renda.\nISTO PORQUE\nOs impostos retiram parte da renda das famílias e das empresas do fluxo.",
+  "prompt": "Questão - Governo no Fluxo Circular\nSuponha que o governo aumente os impostos e não altere os seus gastos. Com base no fluxo circular da renda, é CORRETO afirmar que:",
   "options": [
    {
     "letter": "A",
-    "text": "As duas são verdadeiras e se complementam.",
-    "rationale": "Incorreta. Na verdade, a primeira é falsa."
+    "text": "Os gastos do governo passam a ser um vazamento, porque o governo arrecada mais.",
+    "rationale": "Incorreta. Gastos do governo continuam sendo injeção."
    },
    {
     "letter": "B",
-    "text": "As duas são verdadeiras, mas não se complementam.",
-    "rationale": "Incorreta. Na verdade, a primeira é falsa."
+    "text": "O fluxo de renda aumenta, porque o governo passa a ter mais dinheiro em caixa.",
+    "rationale": "Incorreta. Arrecadar mais sem gastar mais tira renda do fluxo."
    },
    {
     "letter": "C",
-    "text": "A primeira é verdadeira e a segunda é falsa.",
-    "rationale": "Incorreta. Na verdade, a primeira é falsa e a segunda é verdadeira."
+    "text": "Os impostos viram injeção, porque o governo vai usar o dinheiro em algum momento.",
+    "rationale": "Incorreta. Impostos são vazamento; só o gasto é injeção."
    },
    {
     "letter": "D",
-    "text": "A primeira é falsa e a segunda é verdadeira.",
-    "rationale": "CORRETA. 1ª (F): gastos do governo são injeção; quem é vazamento são os impostos 2ª (V): impostos são vazamento"
+    "text": "Os vazamentos aumentam e, se nada mais mudar, o fluxo de renda tende a diminuir.",
+    "rationale": "CORRETA. Impostos são vazamento. Mais vazamento sem mais injeção reduz o gasto e a renda."
    },
    {
     "letter": "E",
-    "text": "As duas são falsas.",
-    "rationale": "Incorreta. Na verdade, a segunda é verdadeira."
+    "text": "Nada muda no fluxo, porque impostos não fazem parte do fluxo circular da renda.",
+    "rationale": "Incorreta. Impostos entram no fluxo ampliado como vazamento."
    }
   ],
   "correctLetter": "D",
-  "clinicalPointers": "Impostos (T) = vazamento. Gastos do governo (G) = injeção.",
+  "clinicalPointers": "T = vazamento; G = injeção. T sobe e G não → renda cai.",
   "ficha": {
    "titulo": "Fluxo Circular da Renda — impostos como vazamento vs. gastos do governo",
    "topicos": [
@@ -10311,7 +10311,7 @@
    },
    {
     "letter": "E",
-    "text": "Porque a renda das famílias volta às empresas como gasto e vira renda de novo.",
+    "text": "Porque a renda volta às empresas como gasto e vira renda de novo.",
     "rationale": "CORRETA. A renda paga às famílias (salários, lucros etc.) volta às empresas como consumo, que paga novamente os fatores: um circuito."
    }
   ],
@@ -10356,40 +10356,40 @@
   "prova": "3",
   "assunto": "fluxo",
   "category": "Fluxo circular da renda",
-  "subcategory": "Aluguel: fator terra (cálculo de renda)",
-  "difficulty": "Intermediária",
+  "subcategory": "Renda de uma família e os fatores (I a IV)",
+  "difficulty": "Básica",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, caps. 8 e 9 · modelo: prova antiga de Macro (questão 3, Figura 1 do fluxo circular).",
-  "prompt": "Questão - Remuneração dos Fatores\nNum mês, uma família recebeu: R$ 3.000,00 de salário, R$ 800,00 de aluguel de um imóvel que cede a uma empresa e R$ 200,00 de juros de um empréstimo feito a uma empresa. Qual foi a renda total da família e qual parte dela remunera o fator terra/imóvel, respectivamente?",
+  "prompt": "Questão - Remuneração dos Fatores\nLeia o texto: \"Num mês, uma família recebeu R$ 3.000,00 de salário, R$ 800,00 de aluguel de um imóvel cedido a uma empresa e R$ 200,00 de juros de um empréstimo feito a uma empresa.\"\nLeia atentamente as afirmativas abaixo:\nI. A renda total da família no mês foi de R$ 4.000,00.\nII. Os R$ 800,00 remuneram o fator terra (imóvel).\nIII. Os R$ 200,00 remuneram o fator capital.\nIV. Só o salário conta como renda, porque aluguel e juros são ganhos financeiros.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "R$ 4.000,00; R$ 200,00",
-    "rationale": "Incorreta. 200 são juros, remuneração do capital."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a IV, que é falsa (aluguel e juros também são renda de fatores)."
    },
    {
     "letter": "B",
-    "text": "R$ 3.800,00; R$ 800,00",
-    "rationale": "Incorreta. Faltou somar os juros (200)."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a III, que é verdadeira (juros → capital)."
    },
    {
     "letter": "C",
-    "text": "R$ 4.000,00; R$ 800,00",
-    "rationale": "CORRETA. Renda = 3.000 + 800 + 200 = 4.000. O aluguel (800) remunera a terra/imóvel."
+    "text": "I, II e III.",
+    "rationale": "CORRETA. I (V): 3.000 + 800 + 200 II (V): aluguel → terra/imóvel III (V): juros → capital IV (F): aluguel e juros também são renda de fatores"
    },
    {
     "letter": "D",
-    "text": "R$ 3.000,00; R$ 800,00",
-    "rationale": "Incorreta. 3.000 é só o salário."
+    "text": "I e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (aluguel → terra/imóvel)."
    },
    {
     "letter": "E",
-    "text": "R$ 4.000,00; R$ 3.000,00",
-    "rationale": "Incorreta. 3.000 é o salário, remuneração do trabalho."
+    "text": "II e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (3.000 + 800 + 200)."
    }
   ],
   "correctLetter": "C",
-  "clinicalPointers": "Renda = soma de todas as remunerações. Aluguel = terra/imóvel.",
+  "clinicalPointers": "Renda = soma de todas as remunerações de fatores.",
   "ficha": {
    "titulo": "Remuneração dos Fatores de Produção — cálculo da renda e fator terra",
    "topicos": [
@@ -10645,7 +10645,7 @@
    },
    {
     "letter": "B",
-    "text": "Bens, serviços e fatores de produção trocados entre famílias e empresas.",
+    "text": "Bens, serviços e fatores trocados entre famílias e empresas.",
     "rationale": "CORRETA. Fluxo real são coisas (produtos e fatores), não dinheiro."
    },
    {
@@ -10804,40 +10804,45 @@
   "prova": "3",
   "assunto": "realnominal",
   "category": "Fluxo real e fluxo nominal",
-  "subcategory": "Sentidos opostos (isto porque)",
+  "subcategory": "Figura: fluxo real e monetário em sentidos opostos",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questões 5 e 11: valores correntes x constantes) · modelo: prova antiga de Macro (Figura 1 do fluxo circular).",
-  "prompt": "Questão - Fluxo Real e Fluxo Monetário\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nNo fluxo circular, o fluxo real e o fluxo monetário correm em sentidos opostos.\nISTO PORQUE\nCada entrega de bem ou de fator de produção é paga com dinheiro que vai no sentido contrário.",
+  "prompt": "Questão - Fluxo Real e Fluxo Monetário\nA Figura 1 ilustra o Fluxo Circular da Renda. Aplique corretamente seu entendimento sobre fluxo real e fluxo monetário e assinale a alternativa verdadeira:",
+  "visual": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 560 360' xmlns='http://www.w3.org/2000/svg' style='width:100%;max-width:560px;height:auto;font-family:Arial,sans-serif'><defs><marker id='ah' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#334155'/></marker></defs><g fill='#f1f5f9' stroke='#334155' stroke-width='2'><rect x='190' y='18' width='180' height='52' rx='8'/><rect x='190' y='290' width='180' height='52' rx='8'/><rect x='14' y='155' width='132' height='50' rx='8'/><rect x='414' y='155' width='132' height='50' rx='8'/></g><g fill='#0f172a' font-size='14' text-anchor='middle'><text x='280' y='40'>Mercado de</text><text x='280' y='58'>Bens e Serviços</text><text x='280' y='312'>Mercado de</text><text x='280' y='330'>Fatores de Produção</text><text x='80' y='185' font-weight='bold'>Famílias</text><text x='480' y='185' font-weight='bold'>Empresas</text></g><g fill='none' stroke='#334155' stroke-width='2.2' marker-end='url(#ah)'><path d='M520,155 V44 H372'/><path d='M190,44 H40 V153'/><path d='M100,155 V86 H250 V72'/><path d='M310,72 V86 H460 V153'/><path d='M40,205 V316 H188'/><path d='M372,316 H520 V207'/><path d='M460,205 V272 H310 V288'/><path d='M250,290 V272 H100 V207'/></g><g font-size='15' font-weight='bold' fill='#b91c1c' text-anchor='middle'><circle cx='540' cy='100' r='12' fill='#fee2e2' stroke='#b91c1c'/><text x='540' y='105'>1</text><circle cx='20' cy='100' r='12' fill='#fee2e2' stroke='#b91c1c'/><text x='20' y='105'>1</text><circle cx='175' cy='104' r='12' fill='#fee2e2' stroke='#b91c1c'/><text x='175' y='109'>2</text><circle cx='385' cy='104' r='12' fill='#fee2e2' stroke='#b91c1c'/><text x='385' y='109'>2</text><circle cx='20' cy='260' r='12' fill='#fee2e2' stroke='#b91c1c'/><text x='20' y='265'>3</text><circle cx='540' cy='260' r='12' fill='#fee2e2' stroke='#b91c1c'/><text x='540' y='265'>3</text><circle cx='175' cy='256' r='12' fill='#fee2e2' stroke='#b91c1c'/><text x='175' y='261'>4</text><circle cx='385' cy='256' r='12' fill='#fee2e2' stroke='#b91c1c'/><text x='385' y='261'>4</text></g></svg>",
+   "caption": "Figura 1 – Fluxo circular da renda (economia com famílias e empresas). As setas estão numeradas de 1 a 4."
+  },
   "options": [
    {
     "letter": "A",
-    "text": "As duas são verdadeiras, mas não se complementam.",
-    "rationale": "Incorreta. Na verdade, a segunda explica, sim, a primeira."
+    "text": "As setas 1 e 3 são fluxos de dinheiro e as setas 2 e 4 são fluxos de bens e fatores.",
+    "rationale": "Incorreta. Inverteu: 1 e 3 são reais, 2 e 4 são monetários."
    },
    {
     "letter": "B",
-    "text": "A primeira é verdadeira e a segunda é falsa.",
-    "rationale": "Incorreta. Na verdade, a segunda é verdadeira."
+    "text": "O fluxo real e o monetário andam no mesmo sentido, das empresas para as famílias.",
+    "rationale": "Incorreta. Correm em sentidos opostos."
    },
    {
     "letter": "C",
-    "text": "As duas são verdadeiras e se complementam.",
-    "rationale": "CORRETA. 1ª (V): produtos vão às famílias e o dinheiro vai às empresas; fatores vão às empresas e a renda vai às famílias 2ª (V): toda troca tem a coisa num sentido e o pagamento no outro A segunda explica a primeira."
+    "text": "Para cada fluxo real há um fluxo monetário no sentido oposto, como as setas 1 e 2.",
+    "rationale": "CORRETA. Produto (1) vai às famílias e o pagamento (2) volta às empresas; fatores (3) vão às empresas e a renda (4) volta às famílias."
    },
    {
     "letter": "D",
-    "text": "A primeira é falsa e a segunda é verdadeira.",
-    "rationale": "Incorreta. Na verdade, a primeira é verdadeira."
+    "text": "A seta 4 mostra os fatores de produção que as empresas entregam às famílias.",
+    "rationale": "Incorreta. A seta 4 é a renda paga às famílias."
    },
    {
     "letter": "E",
-    "text": "As duas são falsas.",
-    "rationale": "Incorreta. Na verdade, a primeira é verdadeira e a segunda é verdadeira."
+    "text": "O fluxo monetário existe só no mercado de bens, e o real só no mercado de fatores.",
+    "rationale": "Incorreta. Os dois mercados têm fluxo real e monetário."
    }
   ],
   "correctLetter": "C",
-  "clinicalPointers": "Toda troca: a coisa vai num sentido, o dinheiro vem no outro.",
+  "clinicalPointers": "Toda troca: coisa num sentido, dinheiro no outro.",
   "ficha": {
    "titulo": "Fluxo Circular da Renda — sentidos opostos dos fluxos",
    "topicos": [
@@ -10976,40 +10981,40 @@
   "prova": "3",
   "assunto": "realnominal",
   "category": "Fluxo real e fluxo nominal",
-  "subcategory": "Classificar situações (respectivamente)",
+  "subcategory": "Compra de um sofá: real ou monetário (I a IV)",
   "difficulty": "Básica",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questões 5 e 11: valores correntes x constantes) · modelo: prova antiga de Macro (Figura 1 do fluxo circular).",
-  "prompt": "Questão - Fluxo Real e Fluxo Monetário\nClassifique, respectivamente, como fluxo real (R) ou fluxo monetário (M):\nI) As cadeiras que uma marcenaria vende às famílias.\nII) Os juros que uma empresa paga a uma família que lhe emprestou dinheiro.\nIII) O terreno que uma família aluga para uma empresa.\nIV) O pagamento das famílias pelas cadeiras.",
+  "prompt": "Questão - Fluxo Real e Fluxo Monetário\nLeia o texto: \"Uma família compra um sofá numa loja e paga em dinheiro. O vendedor da loja, que atendeu a família, recebe salário no fim do mês.\"\nLeia atentamente as afirmativas abaixo:\nI. O sofá entregue à família faz parte do fluxo real.\nII. O dinheiro pago pela família faz parte do fluxo monetário.\nIII. O salário do vendedor faz parte do fluxo real.\nIV. O trabalho do vendedor faz parte do fluxo real.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "M; M; R; R",
-    "rationale": "Incorreta. Cadeiras são produto (R); pagamento é dinheiro (M)."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (salário é dinheiro: monetário)."
    },
    {
     "letter": "B",
-    "text": "R; R; M; M",
-    "rationale": "Incorreta. Juros são dinheiro (M); terreno é fator (R)."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a IV, que é verdadeira (trabalho é fator)."
    },
    {
     "letter": "C",
-    "text": "R; M; M; M",
-    "rationale": "Incorreta. O terreno é fator de produção (R)."
+    "text": "I e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (pagamento em dinheiro)."
    },
    {
     "letter": "D",
-    "text": "R; M; R; M",
-    "rationale": "CORRETA. Cadeiras (produto) e terreno (fator) são reais; juros e pagamento são dinheiro."
+    "text": "I, II e IV.",
+    "rationale": "CORRETA. I (V): bem entregue II (V): pagamento em dinheiro III (F): salário é dinheiro: monetário IV (V): trabalho é fator"
    },
    {
     "letter": "E",
-    "text": "M; R; R; M",
-    "rationale": "Incorreta. Cadeiras são R e juros são M."
+    "text": "II e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (bem entregue)."
    }
   ],
   "correctLetter": "D",
-  "clinicalPointers": "Pergunte: é uma coisa (R) ou dinheiro (M)?",
+  "clinicalPointers": "Coisa ou serviço entregue = real. Dinheiro = monetário.",
   "ficha": {
    "titulo": "Fluxo circular da renda — classificação de transações (real vs. monetário)",
    "topicos": [
@@ -11225,40 +11230,40 @@
   "prova": "3",
   "assunto": "realnominal",
   "category": "Fluxo real e fluxo nominal",
-  "subcategory": "PIB nominal e PIB real (I, II, III)",
-  "difficulty": "Básica",
+  "subcategory": "Manchete sobre PIB nominal e inflação (I a IV)",
+  "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questões 5 e 11: valores correntes x constantes) · modelo: prova antiga de Macro (Figura 1 do fluxo circular).",
-  "prompt": "Questão - Produto Nominal e Real\nAvalie as frases:\nI. O PIB nominal é calculado com os preços do próprio ano (preços correntes).\nII. O PIB real é calculado com os preços de um ano-base (preços constantes) e tira o efeito da inflação.\nIII. Se o PIB nominal cresceu, a produção de bens e serviços certamente cresceu.",
+  "prompt": "Questão - Produto Nominal e Real\nSuponha a seguinte manchete: \"PIB a preços correntes sobe 10% no ano; inflação do período também foi de 10%.\"\nLeia atentamente as afirmativas abaixo:\nI. O PIB nominal cresceu 10% no ano.\nII. O PIB real ficou praticamente igual ao do ano anterior.\nIII. A manchete mostra que a produção de bens e serviços cresceu 10%.\nIV. Para saber se a produção cresceu, deve-se olhar o PIB real.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
     "text": "Todas as afirmativas são verdadeiras.",
-    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (o PIB nominal pode crescer só por aumento de preços)."
+    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (foi só inflação)."
    },
    {
     "letter": "B",
-    "text": "Apenas I está correta.",
-    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (é a definição de real)."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a IV, que é verdadeira (o real tira o efeito dos preços)."
    },
    {
     "letter": "C",
-    "text": "Apenas I e II estão corretas.",
-    "rationale": "CORRETA. I (V): é a definição de nominal II (V): é a definição de real III (F): o PIB nominal pode crescer só por aumento de preços"
+    "text": "I, II e IV.",
+    "rationale": "CORRETA. I (V): preços correntes II (V): o aumento foi todo de preços III (F): foi só inflação IV (V): o real tira o efeito dos preços"
    },
    {
     "letter": "D",
-    "text": "Apenas II está correta.",
-    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (é a definição de nominal)."
+    "text": "I e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (o aumento foi todo de preços)."
    },
    {
     "letter": "E",
-    "text": "Apenas I e III estão corretas.",
-    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (é a definição de real); e inclui a III, que é falsa (o PIB nominal pode crescer só por aumento de preços)."
+    "text": "II e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (preços correntes)."
    }
   ],
   "correctLetter": "C",
-  "clinicalPointers": "Para medir crescimento da produção, use o PIB real.",
+  "clinicalPointers": "Nominal = preço × quantidade. Crescimento da produção = PIB real.",
   "ficha": {
    "titulo": "PIB Nominal vs. PIB Real — qual mede o crescimento da produção",
    "topicos": [
@@ -11302,40 +11307,40 @@
   "prova": "3",
   "assunto": "realnominal",
   "category": "Fluxo real e fluxo nominal",
-  "subcategory": "Crescimento nominal sem crescimento real (cálculo)",
+  "subcategory": "PIB nominal e real com inflação de 20% (I a IV)",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questões 5 e 11: valores correntes x constantes) · modelo: prova antiga de Macro (Figura 1 do fluxo circular).",
-  "prompt": "Questão - Produto Nominal e Real\nO PIB nominal de um país passou de R$ 1.000 bilhões para R$ 1.200 bilhões em um ano. No mesmo período, os preços subiram 20%. Qual é o PIB real do segundo ano (a preços do primeiro ano) e qual foi o crescimento real, respectivamente?",
+  "prompt": "Questão - Produto Nominal e Real\nLeia o texto: \"O PIB nominal de um país passou de R$ 1.000 bilhões, em 2025, para R$ 1.200 bilhões, em 2026. No mesmo período, os preços subiram 20%.\"\nLeia atentamente as afirmativas abaixo:\nI. O PIB real de 2026, a preços de 2025, é de R$ 1.000 bilhões.\nII. O crescimento real da economia foi de 0%.\nIII. O crescimento nominal foi de 20%.\nIV. A população passou a ter 20% mais bens e serviços à disposição.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "R$ 1.000 bilhões; 0%",
-    "rationale": "CORRETA. PIB real = 1.200 ÷ 1,20 = 1.000. Igual ao do ano anterior: crescimento real de 0%. Todo o aumento foi preço."
+    "text": "I, II e III.",
+    "rationale": "CORRETA. I (V): 1.200 ÷ 1,2 II (V): real igual ao do ano anterior III (V): 1.000 → 1.200 IV (F): a quantidade de bens não mudou"
    },
    {
     "letter": "B",
-    "text": "R$ 1.200 bilhões; 20%",
-    "rationale": "Incorreta. 1.200 é o PIB nominal; 20% é o crescimento nominal."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a IV, que é falsa (a quantidade de bens não mudou)."
    },
    {
     "letter": "C",
-    "text": "R$ 1.000 bilhões; 20%",
-    "rationale": "Incorreta. O PIB real está certo, mas ele não cresceu."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a III, que é verdadeira (1.000 → 1.200)."
    },
    {
     "letter": "D",
-    "text": "R$ 960 bilhões; -4%",
-    "rationale": "Incorreta. Errou a conta: 1.200 ÷ 1,2 = 1.000."
+    "text": "I e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (real igual ao do ano anterior)."
    },
    {
     "letter": "E",
-    "text": "R$ 1.200 bilhões; 0%",
-    "rationale": "Incorreta. 1.200 é o nominal."
+    "text": "II e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (1.200 ÷ 1,2)."
    }
   ],
   "correctLetter": "A",
-  "clinicalPointers": "PIB real = PIB nominal ÷ (1 + inflação).",
+  "clinicalPointers": "PIB real = nominal ÷ (1 + inflação).",
   "ficha": {
    "titulo": "Deflação do PIB — crescimento nominal sem crescimento real",
    "topicos": [
@@ -11379,40 +11384,40 @@
   "prova": "3",
   "assunto": "realnominal",
   "category": "Fluxo real e fluxo nominal",
-  "subcategory": "PIB real pelo índice de preços (cálculo)",
+  "subcategory": "PIB real pelo índice de preços",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questões 5 e 11: valores correntes x constantes) · modelo: prova antiga de Macro (Figura 1 do fluxo circular).",
-  "prompt": "Questão - Produto Real\nO PIB nominal de um país em 2026 é de R$ 1.320 bilhões. O índice de preços de 2026 é 110, com base 100 em 2025. Qual é o PIB real de 2026, a preços de 2025?",
+  "prompt": "Questão - Produto Real\nO instituto de estatística de um país informou: PIB nominal de 2026 = R$ 1.320 bilhões; índice de preços de 2026 = 110 (base: 2025 = 100). Com base nessas informações, é CORRETO afirmar que:",
   "options": [
    {
     "letter": "A",
-    "text": "R$ 1.452 bilhões",
-    "rationale": "Incorreta. Multiplicou por 1,10 em vez de dividir."
+    "text": "O PIB de 2026 a preços de 2025 é R$ 1.452 bilhões, porque é preciso aplicar o índice de preços.",
+    "rationale": "Incorreta. Multiplicou pelo índice em vez de dividir."
    },
    {
     "letter": "B",
-    "text": "R$ 1.320 bilhões",
-    "rationale": "Incorreta. 1.320 é o nominal."
+    "text": "O PIB real é igual ao PIB nominal, porque o índice de preços só mede a inflação do período.",
+    "rationale": "Incorreta. O índice serve justamente para tirar a inflação do nominal."
    },
    {
     "letter": "C",
-    "text": "R$ 1.210 bilhões",
-    "rationale": "Incorreta. Subtraiu 110 de 1.320; a conta é divisão pelo índice."
+    "text": "Os preços subiram 110% entre 2025 e 2026, segundo o índice de preços informado.",
+    "rationale": "Incorreta. Índice 110 com base 100 significa alta de 10%."
    },
    {
     "letter": "D",
-    "text": "R$ 1.200 bilhões",
-    "rationale": "CORRETA. PIB real = 1.320 × 100 ÷ 110 = 1.200."
+    "text": "O PIB de 2026 a preços de 2025 é R$ 1.200 bi; os preços subiram 10%.",
+    "rationale": "CORRETA. Real = 1.320 × 100 ÷ 110 = 1.200. Índice 110 = preços 10% maiores."
    },
    {
     "letter": "E",
-    "text": "R$ 1.100 bilhões",
-    "rationale": "Incorreta. Não há base para esse valor."
+    "text": "O PIB real é R$ 1.210 bilhões, obtido subtraindo o valor do índice do PIB nominal.",
+    "rationale": "Incorreta. Não se subtrai o índice; divide-se."
    }
   ],
   "correctLetter": "D",
-  "clinicalPointers": "Real = Nominal × 100 ÷ índice de preços.",
+  "clinicalPointers": "Real = Nominal × 100 ÷ índice.",
   "ficha": {
    "titulo": "PIB Real — deflacionamento pelo índice de preços",
    "topicos": [
@@ -11465,40 +11470,40 @@
   "prova": "3",
   "assunto": "realnominal",
   "category": "Fluxo real e fluxo nominal",
-  "subcategory": "Salário real (cálculo)",
+  "subcategory": "Aumento de salário e poder de compra (I a IV)",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questões 5 e 11: valores correntes x constantes) · modelo: prova antiga de Macro (Figura 1 do fluxo circular).",
-  "prompt": "Questão - Salário Nominal e Real\nO salário mensal de uma trabalhadora passou de R$ 2.000,00 para R$ 2.400,00. No mesmo período, o índice de preços passou de 100 para 120. Qual é o salário real novo (a preços do período inicial) e o que aconteceu com o poder de compra dela, respectivamente?",
+  "prompt": "Questão - Salário Nominal e Real\nUm sindicato comemorou: \"O salário da categoria passou de R$ 2.000,00 para R$ 2.400,00!\" No mesmo período, o índice de preços passou de 100 para 120.\nLeia atentamente as afirmativas abaixo:\nI. O aumento nominal do salário foi de 20%.\nII. O salário real, a preços do período inicial, continua sendo R$ 2.000,00.\nIII. O poder de compra dos trabalhadores aumentou 20%.\nIV. A comemoração confunde valor nominal com valor real.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "R$ 2.400,00; aumentou 20%",
-    "rationale": "Incorreta. 2.400 é o salário nominal."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (os preços subiram na mesma proporção)."
    },
    {
     "letter": "B",
-    "text": "R$ 2.000,00; ficou igual",
-    "rationale": "CORRETA. Salário real = 2.400 × 100 ÷ 120 = 2.000. Igual ao inicial: o poder de compra não mudou (o livro faz a mesma conta)."
+    "text": "I, II e IV.",
+    "rationale": "CORRETA. I (V): 2.000 → 2.400 II (V): 2.400 × 100 ÷ 120 III (F): os preços subiram na mesma proporção IV (V): o ganho foi só nominal"
    },
    {
     "letter": "C",
-    "text": "R$ 2.880,00; aumentou 44%",
-    "rationale": "Incorreta. Multiplicou pelo índice em vez de dividir."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a IV, que é verdadeira (o ganho foi só nominal)."
    },
    {
     "letter": "D",
-    "text": "R$ 2.000,00; aumentou 20%",
-    "rationale": "Incorreta. O salário real ficou igual, então o poder de compra não aumentou."
+    "text": "I e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (2.400 × 100 ÷ 120)."
    },
    {
     "letter": "E",
-    "text": "R$ 1.666,67; diminuiu",
-    "rationale": "Incorreta. Dividiu 2.000 por 1,2; o certo é deflacionar o salário novo."
+    "text": "II e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (2.000 → 2.400)."
    }
   ],
   "correctLetter": "B",
-  "clinicalPointers": "Salário real = salário nominal × 100 ÷ índice de preços.",
+  "clinicalPointers": "Salário real = nominal × 100 ÷ índice.",
   "ficha": {
    "titulo": "Salário Real — poder de compra e índice de preços",
    "topicos": [
@@ -11547,66 +11552,40 @@
   "prova": "3",
   "assunto": "realnominal",
   "category": "Fluxo real e fluxo nominal",
-  "subcategory": "PIB nominal e real em tabela (cálculo)",
+  "subcategory": "PIB nominal e real de uma economia de pão e leite (I a IV)",
   "difficulty": "Avançada",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questões 5 e 11: valores correntes x constantes) · modelo: prova antiga de Macro (Figura 1 do fluxo circular).",
-  "prompt": "Questão - Produto Nominal e Real\nUma economia produz só pão e leite. Com base na tabela, calcule, respectivamente, o PIB nominal do Ano 2 e o PIB real do Ano 2 (a preços do Ano 1).",
-  "visual": {
-   "type": "table",
-   "headers": [
-    "Ano",
-    "Pão (qtd.)",
-    "Preço do pão (R$)",
-    "Leite (qtd.)",
-    "Preço do leite (R$)"
-   ],
-   "rows": [
-    [
-     "1",
-     "100",
-     "2,00",
-     "50",
-     "4,00"
-    ],
-    [
-     "2",
-     "110",
-     "3,00",
-     "50",
-     "5,00"
-    ]
-   ]
-  },
+  "prompt": "Questão - Produto Nominal e Real\nLeia o texto: \"Uma economia produz apenas pão e leite. No Ano 1, produziu 100 pães a R$ 2,00 e 50 litros de leite a R$ 4,00. No Ano 2, produziu 110 pães a R$ 3,00 e 50 litros de leite a R$ 5,00.\"\nLeia atentamente as afirmativas abaixo:\nI. O PIB do Ano 1 foi de R$ 400,00.\nII. O PIB nominal do Ano 2 foi de R$ 580,00.\nIII. O PIB real do Ano 2, a preços do Ano 1, foi de R$ 420,00.\nIV. A quantidade produzida cresceu 45% do Ano 1 para o Ano 2.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "420; 580",
-    "rationale": "Incorreta. Trocou nominal e real."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a IV, que é falsa (45% é o crescimento nominal; o real foi 5%)."
    },
    {
     "letter": "B",
-    "text": "580; 400",
-    "rationale": "Incorreta. 400 é o PIB do Ano 1."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a III, que é verdadeira (220 + 200)."
    },
    {
     "letter": "C",
-    "text": "400; 420",
-    "rationale": "Incorreta. 400 é o PIB do Ano 1; 580 é o nominal do Ano 2."
+    "text": "I e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (330 + 250)."
    },
    {
     "letter": "D",
-    "text": "580; 580",
-    "rationale": "Incorreta. O real usa os preços do Ano 1."
+    "text": "II e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (200 + 200)."
    },
    {
     "letter": "E",
-    "text": "580; 420",
-    "rationale": "CORRETA. Nominal Ano 2 = 110 × 3 + 50 × 5 = 330 + 250 = 580. Real Ano 2 = 110 × 2 + 50 × 4 = 220 + 200 = 420."
+    "text": "I, II e III.",
+    "rationale": "CORRETA. I (V): 200 + 200 II (V): 330 + 250 III (V): 220 + 200 IV (F): 45% é o crescimento nominal; o real foi 5%"
    }
   ],
   "correctLetter": "E",
-  "clinicalPointers": "Nominal: quantidades e preços do mesmo ano. Real: quantidades do ano, preços do ano-base.",
+  "clinicalPointers": "Nominal: preços do próprio ano. Real: preços do ano-base.",
   "ficha": {
    "titulo": "Cálculo do PIB Nominal e Real — passo a passo com tabela de preços e quantidades",
    "topicos": [
@@ -11655,66 +11634,40 @@
   "prova": "3",
   "assunto": "realnominal",
   "category": "Fluxo real e fluxo nominal",
-  "subcategory": "Crescimento nominal e real em tabela (cálculo)",
-  "difficulty": "Avançada",
+  "subcategory": "PIB nominal sobe muito e o real sobe pouco",
+  "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questões 5 e 11: valores correntes x constantes) · modelo: prova antiga de Macro (Figura 1 do fluxo circular).",
-  "prompt": "Questão - Crescimento Nominal e Real\nCom os dados da tabela (economia que produz só pão e leite), qual foi o crescimento NOMINAL e o crescimento REAL do Ano 1 para o Ano 2, respectivamente?",
-  "visual": {
-   "type": "table",
-   "headers": [
-    "Ano",
-    "Pão (qtd.)",
-    "Preço do pão (R$)",
-    "Leite (qtd.)",
-    "Preço do leite (R$)"
-   ],
-   "rows": [
-    [
-     "1",
-     "100",
-     "2,00",
-     "50",
-     "4,00"
-    ],
-    [
-     "2",
-     "110",
-     "3,00",
-     "50",
-     "5,00"
-    ]
-   ]
-  },
+  "prompt": "Questão - Crescimento Nominal e Real\nNum ano, o PIB nominal de um país cresceu 45%, enquanto o PIB real cresceu apenas 5%. Com base nessas informações, é CORRETO afirmar que:",
   "options": [
    {
     "letter": "A",
-    "text": "5% e 45%",
-    "rationale": "Incorreta. Trocou os dois."
+    "text": "A produção cresceu 45% no ano e os preços subiram apenas 5% no mesmo período.",
+    "rationale": "Incorreta. Inverteu: a produção cresceu 5%."
    },
    {
     "letter": "B",
-    "text": "45% e 45%",
-    "rationale": "Incorreta. O real tira o efeito dos preços: cresceu só 5%."
+    "text": "Como o PIB nominal cresceu muito, a inflação do país nesse ano foi igual a zero.",
+    "rationale": "Incorreta. A diferença entre 45% e 5% indica alta de preços."
    },
    {
     "letter": "C",
-    "text": "45% e 5%",
-    "rationale": "CORRETA. PIB Ano 1 = 400. Nominal Ano 2 = 580 → +45%. Real Ano 2 = 420 → +5%. Quase todo o aumento foi preço."
+    "text": "Quase todo o aumento nominal veio dos preços; a produção cresceu pouco.",
+    "rationale": "CORRETA. Nominal mistura preço e quantidade; o real (5%) mostra a produção. O resto do aumento foi preço."
    },
    {
     "letter": "D",
-    "text": "10% e 5%",
-    "rationale": "Incorreta. 10% foi o aumento da quantidade de pão, não do PIB."
+    "text": "O PIB real ficou maior que o PIB nominal no segundo ano, por causa da inflação.",
+    "rationale": "Incorreta. Com preços em alta, o nominal fica acima do real."
    },
    {
     "letter": "E",
-    "text": "45% e 10%",
-    "rationale": "Incorreta. 10% é só o pão; o leite não mudou."
+    "text": "O crescimento real e o crescimento nominal medem a mesma coisa de formas diferentes.",
+    "rationale": "Incorreta. Um mede valor em dinheiro corrente; o outro, a produção."
    }
   ],
   "correctLetter": "C",
-  "clinicalPointers": "Compare cada PIB do Ano 2 com o PIB do Ano 1 (400).",
+  "clinicalPointers": "Diferença entre crescimento nominal e real = efeito dos preços.",
   "ficha": {
    "titulo": "PIB nominal vs. PIB real — cálculo de crescimento em tabela",
    "topicos": [
@@ -11767,40 +11720,40 @@
   "prova": "3",
   "assunto": "realnominal",
   "category": "Fluxo real e fluxo nominal",
-  "subcategory": "PIB nominal sobe sem produção (isto porque)",
+  "subcategory": "Produto nominal (I a IV)",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questões 5 e 11: valores correntes x constantes) · modelo: prova antiga de Macro (Figura 1 do fluxo circular).",
-  "prompt": "Questão - Produto Nominal\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nO PIB nominal de um país pode aumentar mesmo sem aumento da quantidade produzida.\nISTO PORQUE\nO PIB nominal é calculado a preços correntes e sobe quando os preços sobem.",
+  "prompt": "Questão - Produto Nominal e Real\nLeia atentamente as afirmativas abaixo:\nI. O PIB nominal pode aumentar mesmo sem aumento da quantidade produzida.\nII. Isso acontece quando os preços sobem, porque o PIB nominal usa os preços correntes.\nIII. O PIB nominal é medido com os preços fixos de um ano-base.\nIV. Para comparar a produção de dois anos diferentes, usa-se o PIB real.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "As duas são verdadeiras e se complementam.",
-    "rationale": "CORRETA. 1ª (V): basta os preços subirem 2ª (V): nominal = preços correntes A segunda explica a primeira."
+    "text": "I, II e IV.",
+    "rationale": "CORRETA. I (V): basta os preços subirem II (V): preços correntes III (F): isso é o PIB real IV (V): o real tira o efeito dos preços"
    },
    {
     "letter": "B",
-    "text": "As duas são verdadeiras, mas não se complementam.",
-    "rationale": "Incorreta. Na verdade, a segunda explica, sim, a primeira."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (isso é o PIB real)."
    },
    {
     "letter": "C",
-    "text": "A primeira é verdadeira e a segunda é falsa.",
-    "rationale": "Incorreta. Na verdade, a segunda é verdadeira."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a IV, que é verdadeira (o real tira o efeito dos preços)."
    },
    {
     "letter": "D",
-    "text": "A primeira é falsa e a segunda é verdadeira.",
-    "rationale": "Incorreta. Na verdade, a primeira é verdadeira."
+    "text": "I e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (preços correntes)."
    },
    {
     "letter": "E",
-    "text": "As duas são falsas.",
-    "rationale": "Incorreta. Na verdade, a primeira é verdadeira e a segunda é verdadeira."
+    "text": "II e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (basta os preços subirem)."
    }
   ],
   "correctLetter": "A",
-  "clinicalPointers": "Nominal mistura preço e quantidade.",
+  "clinicalPointers": "Nominal: preços correntes. Real: preços constantes.",
   "ficha": {
    "titulo": "PIB nominal vs. PIB real — aumento sem produção",
    "topicos": [
@@ -11858,40 +11811,40 @@
   "prova": "3",
   "assunto": "realnominal",
   "category": "Fluxo real e fluxo nominal",
-  "subcategory": "Fluxo monetário e quantidades (isto porque)",
+  "subcategory": "Como se medem os fluxos real e monetário",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questões 5 e 11: valores correntes x constantes) · modelo: prova antiga de Macro (Figura 1 do fluxo circular).",
-  "prompt": "Questão - Fluxo Real e Fluxo Monetário\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nO fluxo monetário mostra as quantidades físicas de bens produzidos na economia.\nISTO PORQUE\nO fluxo monetário é medido em toneladas, unidades e horas de trabalho.",
+  "prompt": "Questão - Fluxo Real e Fluxo Monetário\nSobre como se medem os fluxos do fluxo circular da renda, é CORRETO afirmar que:",
   "options": [
    {
     "letter": "A",
-    "text": "As duas são verdadeiras e se complementam.",
-    "rationale": "Incorreta. Na verdade, a primeira é falsa e a segunda é falsa."
+    "text": "O fluxo monetário mostra as toneladas e as unidades de produtos fabricados no país.",
+    "rationale": "Incorreta. Quantidades físicas são o fluxo real."
    },
    {
     "letter": "B",
-    "text": "As duas são verdadeiras, mas não se complementam.",
-    "rationale": "Incorreta. Na verdade, a primeira é falsa e a segunda é falsa."
+    "text": "O fluxo real recebe esse nome porque é medido em reais, a moeda do país.",
+    "rationale": "Incorreta. \"Real\" quer dizer bens e fatores, não a moeda real."
    },
    {
     "letter": "C",
-    "text": "A primeira é verdadeira e a segunda é falsa.",
-    "rationale": "Incorreta. Na verdade, a primeira é falsa."
+    "text": "Os dois fluxos usam a mesma unidade de medida e correm no mesmo sentido.",
+    "rationale": "Incorreta. Têm naturezas diferentes e sentidos opostos."
    },
    {
     "letter": "D",
-    "text": "As duas são falsas.",
-    "rationale": "CORRETA. 1ª (F): quem mostra as quantidades é o fluxo real 2ª (F): o fluxo monetário é medido em dinheiro (R$)"
+    "text": "O real reúne bens, serviços e fatores; o monetário é em dinheiro.",
+    "rationale": "CORRETA. Real = coisas (produtos e fatores); monetário = pagamentos em dinheiro."
    },
    {
     "letter": "E",
-    "text": "A primeira é falsa e a segunda é verdadeira.",
-    "rationale": "Incorreta. Na verdade, a segunda é falsa."
+    "text": "O fluxo monetário só aparece na economia quando o governo entra no modelo.",
+    "rationale": "Incorreta. O fluxo monetário existe já no modelo simples (renda e despesa)."
    }
   ],
   "correctLetter": "D",
-  "clinicalPointers": "Monetário = em R$. Real = bens e fatores.",
+  "clinicalPointers": "Real = bens e fatores. Monetário = dinheiro.",
   "ficha": {
    "titulo": "Fluxo Monetário vs. Real — unidade de medida (R$ vs. quantidades físicas)",
    "topicos": [
@@ -12339,65 +12292,40 @@
   "prova": "3",
   "assunto": "agregados",
   "category": "Agregados macroeconômicos",
-  "subcategory": "Valor adicionado na cadeia do pão (cálculo)",
+  "subcategory": "Valor adicionado na cadeia do pão (I a IV)",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
-  "prompt": "Questão - Produto Agregado e Valor Adicionado\nO quadro abaixo mostra uma cadeia de produção. Qual é a contribuição dessa cadeia para o PIB e qual é o valor adicionado pelo moinho, respectivamente?",
-  "visual": {
-   "type": "table",
-   "headers": [
-    "Etapa",
-    "Compra de insumo (R$)",
-    "Venda (R$)"
-   ],
-   "rows": [
-    [
-     "Agricultor (trigo)",
-     "0",
-     "100"
-    ],
-    [
-     "Moinho (farinha)",
-     "100",
-     "160"
-    ],
-    [
-     "Padaria (pão ao consumidor)",
-     "160",
-     "250"
-    ]
-   ]
-  },
+  "prompt": "Questão - Produto Agregado e Valor Adicionado\nLeia o texto: \"Um agricultor vende trigo por R$ 100,00 a um moinho. O moinho vende a farinha por R$ 160,00 a uma padaria, que vende os pães aos consumidores por R$ 250,00.\"\nLeia atentamente as afirmativas abaixo:\nI. A contribuição dessa cadeia para o PIB é de R$ 250,00.\nII. O valor adicionado pelo moinho é de R$ 60,00.\nIII. Somar as vendas das três etapas (R$ 510,00) superestima o PIB.\nIV. A farinha comprada pela padaria deve ser somada ao valor do pão no PIB.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "510; 60",
-    "rationale": "Incorreta. 510 é a soma de todas as vendas: dupla contagem."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a IV, que é falsa (a farinha já está dentro do preço do pão)."
    },
    {
     "letter": "B",
-    "text": "250; 60",
-    "rationale": "CORRETA. PIB = valor do bem final (pão) = 250 = soma dos valores adicionados (100 + 60 + 90). Moinho: 160 - 100 = 60."
+    "text": "I, II e III.",
+    "rationale": "CORRETA. I (V): valor do bem final = 100 + 60 + 90 II (V): 160 - 100 III (V): é dupla contagem IV (F): a farinha já está dentro do preço do pão"
    },
    {
     "letter": "C",
-    "text": "250; 160",
-    "rationale": "Incorreta. 160 é a venda do moinho, não o que ele adicionou."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a III, que é verdadeira (é dupla contagem)."
    },
    {
     "letter": "D",
-    "text": "510; 160",
-    "rationale": "Incorreta. Dupla contagem e venda bruta."
+    "text": "I e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (160 - 100)."
    },
    {
     "letter": "E",
-    "text": "250; 90",
-    "rationale": "Incorreta. 90 é o valor adicionado pela padaria."
+    "text": "II e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (valor do bem final = 100 + 60 + 90)."
    }
   ],
   "correctLetter": "B",
-  "clinicalPointers": "Valor adicionado = venda - compra de insumos. PIB = soma dos valores adicionados = bem final.",
+  "clinicalPointers": "PIB = bem final = soma dos valores adicionados.",
   "ficha": {
    "titulo": "PIB e Valor Adicionado — cálculo na cadeia produtiva",
    "topicos": [
@@ -12446,40 +12374,40 @@
   "prova": "3",
   "assunto": "agregados",
   "category": "Agregados macroeconômicos",
-  "subcategory": "Valor adicionado na cadeia da camisa (cálculo)",
+  "subcategory": "Valor adicionado na cadeia da camisa",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
-  "prompt": "Questão - Valor Adicionado\nUm produtor vende algodão por R$ 40,00 a uma tecelagem. A tecelagem vende o tecido por R$ 100,00 a uma confecção, que vende a camisa ao consumidor por R$ 180,00. Qual é o valor adicionado pela confecção e a contribuição da cadeia para o PIB, respectivamente?",
+  "prompt": "Questão - Valor Adicionado\nLeia o texto: \"Um produtor vende algodão por R$ 40,00 a uma tecelagem. A tecelagem vende o tecido por R$ 100,00 a uma confecção, que vende a camisa ao consumidor por R$ 180,00.\" Com base nessas informações, é CORRETO afirmar que:",
   "options": [
    {
     "letter": "A",
-    "text": "R$ 180,00; R$ 320,00",
-    "rationale": "Incorreta. 180 é a venda da confecção; 320 é a soma das vendas (dupla contagem)."
+    "text": "A contribuição da cadeia para o PIB é R$ 320,00, a soma de todas as vendas feitas.",
+    "rationale": "Incorreta. Somar vendas é dupla contagem."
    },
    {
     "letter": "B",
-    "text": "R$ 60,00; R$ 180,00",
-    "rationale": "Incorreta. 60 é o valor adicionado pela tecelagem."
+    "text": "O valor adicionado pela confecção é R$ 180,00, o preço da camisa vendida.",
+    "rationale": "Incorreta. A confecção adicionou 180 - 100 = 80."
    },
    {
     "letter": "C",
-    "text": "R$ 80,00; R$ 320,00",
-    "rationale": "Incorreta. 320 é dupla contagem."
+    "text": "O algodão não gera valor no PIB, porque é um bem intermediário da cadeia.",
+    "rationale": "Incorreta. O produtor de algodão adicionou 40, que está dentro do preço final."
    },
    {
     "letter": "D",
-    "text": "R$ 100,00; R$ 180,00",
-    "rationale": "Incorreta. 100 é o que a confecção pagou pelo tecido."
+    "text": "A tecelagem adicionou R$ 100,00 ao produto, o valor da sua venda de tecido.",
+    "rationale": "Incorreta. A tecelagem adicionou 100 - 40 = 60."
    },
    {
     "letter": "E",
-    "text": "R$ 80,00; R$ 180,00",
-    "rationale": "CORRETA. Confecção: 180 - 100 = 80. PIB = bem final = 180 (= 40 + 60 + 80)."
+    "text": "A cadeia contribui com R$ 180,00 para o PIB (soma dos VAs).",
+    "rationale": "CORRETA. Bem final = 180 = 40 + 60 + 80 (valores adicionados)."
    }
   ],
   "correctLetter": "E",
-  "clinicalPointers": "VA = venda - insumo. Some os VAs ou pegue o preço do bem final.",
+  "clinicalPointers": "VA = venda - insumos. Soma dos VA = bem final.",
   "ficha": {
    "titulo": "Contabilidade Social — valor adicionado na cadeia produtiva",
    "topicos": [
@@ -12523,40 +12451,40 @@
   "prova": "3",
   "assunto": "agregados",
   "category": "Agregados macroeconômicos",
-  "subcategory": "PIB pela ótica da despesa (cálculo)",
+  "subcategory": "PIB pela ótica da despesa (I a IV)",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
-  "prompt": "Questão - Despesa Agregada\nUma economia tem os seguintes dados (em bilhões de R$): Consumo das famílias (C) = 500; Investimento (I) = 150; Gastos do governo (G) = 200; Exportações (X) = 80; Importações (M) = 60. Qual é o PIB pela ótica da despesa?",
+  "prompt": "Questão - Despesa Agregada\nLeia o texto: \"Um país registrou no ano (em bilhões de R$): consumo das famílias de 500; investimento de 150; gastos do governo de 200; exportações de 80 e importações de 60.\"\nLeia atentamente as afirmativas abaixo:\nI. O PIB pela ótica da despesa é de R$ 870 bilhões.\nII. O país teve saldo externo positivo de R$ 20 bilhões.\nIII. As importações devem ser somadas ao PIB, porque também são gastos do país.\nIV. O investimento corresponde a cerca de 17% do PIB.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "990",
-    "rationale": "Incorreta. Somou as importações em vez de subtrair."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (importações subtraem)."
    },
    {
     "letter": "B",
-    "text": "930",
-    "rationale": "Incorreta. Esqueceu de subtrair as importações (somou só X)."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a IV, que é verdadeira (150 ÷ 870 ≈ 17%)."
    },
    {
     "letter": "C",
-    "text": "870",
-    "rationale": "CORRETA. PIB = C + I + G + (X - M) = 500 + 150 + 200 + (80 - 60) = 870."
+    "text": "I, II e IV.",
+    "rationale": "CORRETA. I (V): 500 + 150 + 200 + 20 II (V): 80 - 60 III (F): importações subtraem IV (V): 150 ÷ 870 ≈ 17%"
    },
    {
     "letter": "D",
-    "text": "850",
-    "rationale": "Incorreta. Subtraiu as exportações e somou as importações."
+    "text": "I e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (80 - 60)."
    },
    {
     "letter": "E",
-    "text": "810",
-    "rationale": "Incorreta. Esqueceu o saldo externo e tirou 40."
+    "text": "II e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (500 + 150 + 200 + 20)."
    }
   ],
   "correctLetter": "C",
-  "clinicalPointers": "Despesa agregada = C + I + G + (X - M).",
+  "clinicalPointers": "PIB = C + I + G + (X - M).",
   "ficha": {
    "titulo": "PIB pela ótica da despesa — Componentes do dispêndio agregado",
    "topicos": [
@@ -12609,40 +12537,40 @@
   "prova": "3",
   "assunto": "agregados",
   "category": "Agregados macroeconômicos",
-  "subcategory": "PIB pela ótica da renda (cálculo)",
+  "subcategory": "PIB pela ótica da renda",
   "difficulty": "Básica",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
-  "prompt": "Questão - Renda Agregada\nNuma economia simples (sem governo e sem exterior), as famílias receberam no ano (em bilhões de R$): salários = 400; juros = 60; aluguéis = 40; lucros = 150. Qual é a renda agregada dessa economia?",
+  "prompt": "Questão - Renda Agregada\nNum país sem governo e sem setor externo, as famílias receberam no ano (em bilhões de R$): salários de 400; juros de 60; aluguéis de 40 e lucros de 150. Com base nessas informações, é CORRETO afirmar que:",
   "options": [
    {
     "letter": "A",
-    "text": "650",
-    "rationale": "CORRETA. Renda = salários + juros + aluguéis + lucros = 400 + 60 + 40 + 150 = 650."
+    "text": "A renda agregada e o PIB desse país são de R$ 650 bilhões.",
+    "rationale": "CORRETA. Renda = 400 + 60 + 40 + 150 = 650 = PIB (produto ≡ renda)."
    },
    {
     "letter": "B",
-    "text": "500",
-    "rationale": "Incorreta. Esqueceu os lucros."
+    "text": "A renda agregada é de R$ 500 bilhões, porque os lucros ficam com as empresas.",
+    "rationale": "Incorreta. Lucro é renda dos donos das empresas."
    },
    {
     "letter": "C",
-    "text": "610",
-    "rationale": "Incorreta. Esqueceu os aluguéis."
+    "text": "A renda agregada é de R$ 650 bilhões, mas o PIB é maior, porque inclui impostos.",
+    "rationale": "Incorreta. Sem governo, não há impostos."
    },
    {
     "letter": "D",
-    "text": "550",
-    "rationale": "Incorreta. Esqueceu juros e aluguéis."
+    "text": "A renda agregada é de R$ 460 bilhões, a soma dos salários com os juros pagos.",
+    "rationale": "Incorreta. Faltam aluguéis e lucros."
    },
    {
     "letter": "E",
-    "text": "460",
-    "rationale": "Incorreta. Somou só salários e juros."
+    "text": "Não é possível saber o PIB do país sem conhecer o consumo das famílias.",
+    "rationale": "Incorreta. Pela identidade, renda = produto."
    }
   ],
   "correctLetter": "A",
-  "clinicalPointers": "Renda agregada = soma de todas as remunerações dos fatores.",
+  "clinicalPointers": "Renda = salários + juros + aluguéis + lucros = PIB.",
   "ficha": {
    "titulo": "Contabilidade Social — PIB pela ótica da renda (cálculo)",
    "topicos": [
@@ -13223,7 +13151,7 @@
    },
    {
     "letter": "B",
-    "text": "O PIB mede a produção no território; o PNB, a renda dos fatores dos residentes.",
+    "text": "PIB: produção no território; PNB: renda dos residentes.",
     "rationale": "CORRETA. Interno = território. Nacional = fatores dos residentes. PNB = PIB - renda líquida enviada ao exterior (RLEE)."
    },
    {
@@ -13296,40 +13224,40 @@
   "prova": "3",
   "assunto": "agregados",
   "category": "Agregados macroeconômicos",
-  "subcategory": "PNB a partir do PIB (cálculo)",
+  "subcategory": "PIB e PNB de um país que envia renda ao exterior",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
-  "prompt": "Questão - Produto Interno e Produto Nacional\nUm país tem PIB de R$ 1.000 bilhões. No ano, ele enviou R$ 80 bilhões de renda (lucros, juros) ao exterior e recebeu R$ 30 bilhões do exterior. Qual é a renda líquida enviada ao exterior (RLEE) e o PNB, respectivamente?",
+  "prompt": "Questão - Produto Interno e Produto Nacional\nSuponha que um país tenha PIB de R$ 1.000 bilhões, envie R$ 80 bilhões em lucros e juros a estrangeiros e receba R$ 30 bilhões de renda do exterior. Com base nessas informações, é CORRETO afirmar que:",
   "options": [
    {
     "letter": "A",
-    "text": "R$ 50 bilhões; R$ 1.050 bilhões",
-    "rationale": "Incorreta. Somou a RLEE em vez de subtrair."
+    "text": "O PNB é R$ 1.050 bilhões, maior que o PIB, porque o país recebe renda do exterior.",
+    "rationale": "Incorreta. A renda líquida é enviada, não recebida: o PNB fica menor."
    },
    {
     "letter": "B",
-    "text": "R$ 110 bilhões; R$ 890 bilhões",
-    "rationale": "Incorreta. Somou enviado e recebido."
+    "text": "PIB e PNB são iguais, porque a renda enviada ao exterior não é produção do país.",
+    "rationale": "Incorreta. A renda enviada pertence a estrangeiros: separa PIB de PNB."
    },
    {
     "letter": "C",
-    "text": "R$ 80 bilhões; R$ 920 bilhões",
-    "rationale": "Incorreta. Esqueceu o que foi recebido."
+    "text": "O PNB é R$ 920 bilhões, porque só se desconta a renda enviada ao exterior.",
+    "rationale": "Incorreta. Faltou abater a renda recebida (30)."
    },
    {
     "letter": "D",
-    "text": "R$ 30 bilhões; R$ 970 bilhões",
-    "rationale": "Incorreta. Usou só o que foi recebido."
+    "text": "A diferença entre PIB e PNB é o saldo das exportações e importações do país.",
+    "rationale": "Incorreta. A diferença é a renda líquida de fatores, não X - M."
    },
    {
     "letter": "E",
-    "text": "R$ 50 bilhões; R$ 950 bilhões",
-    "rationale": "CORRETA. RLEE = 80 - 30 = 50. PNB = PIB - RLEE = 1.000 - 50 = 950."
+    "text": "O PNB é R$ 950 bi, menor que o PIB: o país envia mais renda.",
+    "rationale": "CORRETA. RLEE = 80 - 30 = 50; PNB = 1.000 - 50 = 950."
    }
   ],
   "correctLetter": "E",
-  "clinicalPointers": "RLEE = enviada - recebida. PNB = PIB - RLEE.",
+  "clinicalPointers": "PNB = PIB - RLEE.",
   "ficha": {
    "titulo": "Contabilidade Social — conversão do PIB em PNB",
    "topicos": [
@@ -13450,36 +13378,36 @@
   "prova": "3",
   "assunto": "agregados",
   "category": "Agregados macroeconômicos",
-  "subcategory": "Preço de mercado x custo de fatores (cálculo)",
+  "subcategory": "Preço de mercado e custo de fatores (I a IV)",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
-  "prompt": "Questão - Agregados a Preços de Mercado e a Custo de Fatores\nO PIB a preços de mercado de um país é R$ 1.000 bilhões. Os impostos indiretos somam R$ 120 bilhões e os subsídios, R$ 20 bilhões. Qual é o PIB a custo de fatores?",
+  "prompt": "Questão - Agregados a Preços de Mercado e a Custo de Fatores\nLeia o texto: \"O PIB a preços de mercado de um país foi de R$ 1.000 bilhões. Os impostos indiretos somaram R$ 120 bilhões e os subsídios do governo, R$ 20 bilhões.\"\nLeia atentamente as afirmativas abaixo:\nI. O PIB a custo de fatores é de R$ 900 bilhões.\nII. Os impostos indiretos tornam o preço de mercado maior que o custo de fatores.\nIII. Os subsídios tornam o preço de mercado menor que o custo de fatores.\nIV. Para chegar ao custo de fatores, subtraem-se os impostos diretos, como o imposto de renda.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "R$ 900 bilhões",
-    "rationale": "CORRETA. PIBcf = PIBpm - impostos indiretos + subsídios = 1.000 - 120 + 20 = 900."
+    "text": "I, II e III.",
+    "rationale": "CORRETA. I (V): 1.000 - 120 + 20 II (V): impostos sobre vendas entram no preço III (V): subsídios barateiam o preço IV (F): são os impostos indiretos"
    },
    {
     "letter": "B",
-    "text": "R$ 1.100 bilhões",
-    "rationale": "Incorreta. Somou os impostos e subtraiu os subsídios (caminho inverso)."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a IV, que é falsa (são os impostos indiretos)."
    },
    {
     "letter": "C",
-    "text": "R$ 860 bilhões",
-    "rationale": "Incorreta. Subtraiu os subsídios também."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a III, que é verdadeira (subsídios barateiam o preço)."
    },
    {
     "letter": "D",
-    "text": "R$ 880 bilhões",
-    "rationale": "Incorreta. Esqueceu de somar os subsídios."
+    "text": "I e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (impostos sobre vendas entram no preço)."
    },
    {
     "letter": "E",
-    "text": "R$ 1.140 bilhões",
-    "rationale": "Incorreta. Somou os dois."
+    "text": "II e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (1.000 - 120 + 20)."
    }
   ],
   "correctLetter": "A",
@@ -13536,36 +13464,36 @@
   "prova": "3",
   "assunto": "agregados",
   "category": "Agregados macroeconômicos",
-  "subcategory": "Bruto x líquido (cálculo)",
+  "subcategory": "Produto bruto e líquido",
   "difficulty": "Básica",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
-  "prompt": "Questão - Produto Bruto e Líquido\nO PIB de um país é R$ 1.000 bilhões e a depreciação do capital (desgaste de máquinas e prédios) no ano foi de R$ 70 bilhões. Qual é o Produto Interno Líquido (PIL)?",
+  "prompt": "Questão - Produto Bruto e Líquido\nUm país produziu R$ 1.000 bilhões em bens e serviços finais no ano, e o desgaste de suas máquinas e prédios foi de R$ 70 bilhões. Com base nessas informações, é CORRETO afirmar que:",
   "options": [
    {
     "letter": "A",
-    "text": "R$ 1.070 bilhões",
-    "rationale": "Incorreta. Somou a depreciação."
+    "text": "O Produto Interno Líquido é R$ 1.070 bilhões, porque a depreciação soma ao produto.",
+    "rationale": "Incorreta. A depreciação é subtraída."
    },
    {
     "letter": "B",
-    "text": "R$ 1.000 bilhões",
-    "rationale": "Incorreta. Esqueceu a depreciação."
+    "text": "O produto bruto e o produto líquido diferem pelos impostos indiretos pagos no ano.",
+    "rationale": "Incorreta. Bruto x líquido é depreciação; impostos são pm x cf."
    },
    {
     "letter": "C",
-    "text": "R$ 700 bilhões",
-    "rationale": "Incorreta. Não há base para essa conta."
+    "text": "A depreciação de R$ 70 bilhões é a renda que o país enviou ao exterior no ano.",
+    "rationale": "Incorreta. Depreciação é desgaste do capital."
    },
    {
     "letter": "D",
-    "text": "R$ 930 bilhões",
+    "text": "O PIL é R$ 930 bilhões: o líquido desconta a depreciação.",
     "rationale": "CORRETA. PIL = PIB - depreciação = 1.000 - 70 = 930."
    },
    {
     "letter": "E",
-    "text": "R$ 70 bilhões",
-    "rationale": "Incorreta. 70 é a depreciação."
+    "text": "O Produto Interno Líquido é sempre maior que o Produto Interno Bruto do país.",
+    "rationale": "Incorreta. O líquido é menor ou igual ao bruto."
    }
   ],
   "correctLetter": "D",
@@ -13772,69 +13700,36 @@
   "prova": "3",
   "assunto": "agregados",
   "category": "Agregados macroeconômicos",
-  "subcategory": "Completar a tabela da despesa (cálculo)",
+  "subcategory": "Componentes da despesa de um país (I a IV)",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
-  "prompt": "Questão - Despesa Agregada\nA tabela mostra os componentes da despesa agregada de um país (em bilhões de R$). Calcule, respectivamente, os gastos do governo (G) e o saldo externo (X - M).",
-  "visual": {
-   "type": "table",
-   "headers": [
-    "Componente",
-    "Valor"
-   ],
-   "rows": [
-    [
-     "PIB",
-     "1.000"
-    ],
-    [
-     "Consumo das famílias (C)",
-     "600"
-    ],
-    [
-     "Investimento (I)",
-     "150"
-    ],
-    [
-     "Gastos do governo (G)",
-     ""
-    ],
-    [
-     "Exportações (X)",
-     "100"
-    ],
-    [
-     "Importações (M)",
-     "80"
-    ]
-   ]
-  },
+  "prompt": "Questão - Despesa Agregada\nLeia o texto: \"O PIB de um país foi de R$ 1.000 bilhões. O consumo das famílias foi de R$ 600 bilhões, o investimento de R$ 150 bilhões, as exportações de R$ 100 bilhões e as importações de R$ 80 bilhões.\"\nLeia atentamente as afirmativas abaixo:\nI. Os gastos do governo foram de R$ 230 bilhões.\nII. O saldo externo do país foi positivo em R$ 20 bilhões.\nIII. As importações entram somando no cálculo do PIB pela despesa.\nIV. O consumo das famílias é o maior componente da despesa desse país.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "250; 20",
-    "rationale": "Incorreta. Esqueceu de descontar o saldo externo."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (importações subtraem)."
    },
    {
     "letter": "B",
-    "text": "230; 180",
-    "rationale": "Incorreta. Somou X e M."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a IV, que é verdadeira (600 de 1.000)."
    },
    {
     "letter": "C",
-    "text": "230; 20",
-    "rationale": "CORRETA. X - M = 100 - 80 = 20. G = 1.000 - 600 - 150 - 20 = 230."
+    "text": "I, II e IV.",
+    "rationale": "CORRETA. I (V): 1.000 - 600 - 150 - 20 II (V): 100 - 80 III (F): importações subtraem IV (V): 600 de 1.000"
    },
    {
     "letter": "D",
-    "text": "210; -20",
-    "rationale": "Incorreta. Inverteu o saldo (M - X)."
+    "text": "I e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (100 - 80)."
    },
    {
     "letter": "E",
-    "text": "250; -20",
-    "rationale": "Incorreta. Errou os dois."
+    "text": "II e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (1.000 - 600 - 150 - 20)."
    }
   ],
   "correctLetter": "C",
@@ -13887,40 +13782,40 @@
   "prova": "3",
   "assunto": "agregados",
   "category": "Agregados macroeconômicos",
-  "subcategory": "Importações com sinal negativo (isto porque)",
+  "subcategory": "Por que as importações subtraem",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
-  "prompt": "Questão - Despesa Agregada\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nNo cálculo do PIB pela ótica da despesa, as importações entram com sinal negativo.\nISTO PORQUE\nAs importações são bens e serviços produzidos fora do país, que já estão contados no consumo, no investimento ou no gasto do governo.",
+  "prompt": "Questão - Despesa Agregada\nNo cálculo do PIB pela ótica da despesa, PIB = C + I + G + (X - M). Por que as importações (M) entram com sinal negativo? Marque a alternativa CORRETA:",
   "options": [
    {
     "letter": "A",
-    "text": "As duas são verdadeiras e se complementam.",
-    "rationale": "CORRETA. 1ª (V): PIB = C + I + G + X - M 2ª (V): C, I e G incluem gastos com produtos importados, que precisam ser retirados A segunda explica a primeira."
+    "text": "Porque C, I e G incluem compras de produtos feitos no exterior.",
+    "rationale": "CORRETA. O PIB mede só o produzido no território; os gastos com importados precisam ser retirados."
    },
    {
     "letter": "B",
-    "text": "As duas são verdadeiras, mas não se complementam.",
-    "rationale": "Incorreta. Na verdade, a segunda explica, sim, a primeira."
+    "text": "Porque importar é sempre prejudicial à economia do país que compra do exterior.",
+    "rationale": "Incorreta. Não é um juízo de valor sobre importar."
    },
    {
     "letter": "C",
-    "text": "A primeira é verdadeira e a segunda é falsa.",
-    "rationale": "Incorreta. Na verdade, a segunda é verdadeira."
+    "text": "Porque as importações pagam impostos ao governo, e esses impostos saem do PIB.",
+    "rationale": "Incorreta. Impostos não são o motivo."
    },
    {
     "letter": "D",
-    "text": "A primeira é falsa e a segunda é verdadeira.",
-    "rationale": "Incorreta. Na verdade, a primeira é verdadeira."
+    "text": "Porque todos os produtos importados são bens intermediários e não bens finais.",
+    "rationale": "Incorreta. Há importados finais (celular, carro)."
    },
    {
     "letter": "E",
-    "text": "As duas são falsas.",
-    "rationale": "Incorreta. Na verdade, a primeira é verdadeira e a segunda é verdadeira."
+    "text": "Porque as importações aumentam a renda que o país envia ao exterior como lucros.",
+    "rationale": "Incorreta. Isso é renda de fatores, outro conceito."
    }
   ],
   "correctLetter": "A",
-  "clinicalPointers": "M sai porque C, I e G incluem compras de produtos estrangeiros.",
+  "clinicalPointers": "- M tira os produtos estrangeiros já contados em C, I e G.",
   "ficha": {
    "titulo": "PIB pela ótica da despesa — por que subtrair as importações (M)",
    "topicos": [
@@ -13964,40 +13859,40 @@
   "prova": "3",
   "assunto": "agregados",
   "category": "Agregados macroeconômicos",
-  "subcategory": "Bem usado no PIB (isto porque)",
+  "subcategory": "Venda de imóvel usado e o PIB (I a IV)",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
-  "prompt": "Questão - Produto Agregado\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nA venda de um apartamento usado, construído há dez anos, entra no PIB do ano em que foi vendido.\nISTO PORQUE\nO PIB mede apenas o que foi produzido no próprio período.",
+  "prompt": "Questão - Produto Agregado\nLeia o texto: \"Em 2026, uma família vendeu um apartamento construído em 2010, com ajuda de um corretor que recebeu comissão. No mesmo ano, uma construtora terminou e vendeu um prédio novo.\"\nLeia atentamente as afirmativas abaixo:\nI. O valor do apartamento usado não entra no PIB de 2026.\nII. A comissão do corretor entra no PIB de 2026.\nIII. O prédio novo entra no PIB de 2026.\nIV. Se o apartamento usado foi vendido com lucro, esse ganho entra no PIB de 2026.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "As duas são verdadeiras e se complementam.",
-    "rationale": "Incorreta. Na verdade, a primeira é falsa."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a IV, que é falsa (valorização de bem antigo não é produção)."
    },
    {
     "letter": "B",
-    "text": "As duas são verdadeiras, mas não se complementam.",
-    "rationale": "Incorreta. Na verdade, a primeira é falsa."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a III, que é verdadeira (produção do ano)."
    },
    {
     "letter": "C",
-    "text": "A primeira é verdadeira e a segunda é falsa.",
-    "rationale": "Incorreta. Na verdade, a primeira é falsa e a segunda é verdadeira."
+    "text": "I e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (serviço prestado no ano)."
    },
    {
     "letter": "D",
-    "text": "A primeira é falsa e a segunda é verdadeira.",
-    "rationale": "CORRETA. 1ª (F): o apartamento foi contado no PIB do ano em que foi construído 2ª (V): PIB = produção do período"
+    "text": "I, II e III.",
+    "rationale": "CORRETA. I (V): já foi contado em 2010 II (V): serviço prestado no ano III (V): produção do ano IV (F): valorização de bem antigo não é produção"
    },
    {
     "letter": "E",
-    "text": "As duas são falsas.",
-    "rationale": "Incorreta. Na verdade, a segunda é verdadeira."
+    "text": "II e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (já foi contado em 2010)."
    }
   ],
   "correctLetter": "D",
-  "clinicalPointers": "Usado = produção de outro ano. Só a comissão do corretor (serviço) entra.",
+  "clinicalPointers": "PIB = só o que foi produzido no período.",
   "ficha": {
    "titulo": "PIB e bens usados — critério do período corrente",
    "topicos": [
@@ -14132,40 +14027,40 @@
   "prova": "3",
   "assunto": "agregados",
   "category": "Agregados macroeconômicos",
-  "subcategory": "Macroeconomia e agregados (I, II, III)",
+  "subcategory": "Variáveis micro e macro numa charge",
   "difficulty": "Básica",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
-  "prompt": "Questão - Agregados Macroeconômicos\nAvalie as frases:\nI. A macroeconomia estuda a economia como um todo, por meio de grandes agregados.\nII. PIB, inflação e desemprego são exemplos de variáveis macroeconômicas.\nIII. O preço do tomate numa feira é um exemplo de variável macroeconômica.",
+  "prompt": "Questão - Variáveis Macroeconômicas\nUma charge mostra um ministro comemorando na televisão: \"O PIB do país cresceu!\". Na frente da TV, uma dona de casa reclama: \"Mas o preço do tomate na feira subiu!\". Com base nas falas, é CORRETO afirmar que:",
   "options": [
    {
     "letter": "A",
-    "text": "Todas as afirmativas são verdadeiras.",
-    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (é preço de um mercado específico: micro)."
+    "text": "Os dois falam de variáveis macroeconômicas, porque ambas afetam toda a população.",
+    "rationale": "Incorreta. Preço de um produto é micro."
    },
    {
     "letter": "B",
-    "text": "Apenas I está correta.",
-    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (são agregados)."
+    "text": "Os dois falam de variáveis microeconômicas, porque tratam do dia a dia das pessoas.",
+    "rationale": "Incorreta. PIB é macro."
    },
    {
     "letter": "C",
-    "text": "Apenas II está correta.",
-    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (é a definição de macro)."
+    "text": "O ministro fala de uma variável microeconômica e a dona de casa, de uma macroeconômica.",
+    "rationale": "Incorreta. Inverteu."
    },
    {
     "letter": "D",
-    "text": "Apenas I e III estão corretas.",
-    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (são agregados); e inclui a III, que é falsa (é preço de um mercado específico: micro)."
+    "text": "O preço do tomate é macroeconômico, porque o tomate é vendido no país inteiro.",
+    "rationale": "Incorreta. Preço de um bem específico é micro; macro seria o nível geral de preços."
    },
    {
     "letter": "E",
-    "text": "Apenas I e II estão corretas.",
-    "rationale": "CORRETA. I (V): é a definição de macro II (V): são agregados III (F): é preço de um mercado específico: micro"
+    "text": "O ministro fala de uma variável macroeconômica e a dona de casa, de uma microeconômica.",
+    "rationale": "CORRETA. PIB é agregado (macro); preço de um bem num mercado é micro."
    }
   ],
   "correctLetter": "E",
-  "clinicalPointers": "Macro = todo; micro = partes.",
+  "clinicalPointers": "Macro = agregados (PIB, inflação). Micro = um mercado, um preço.",
   "ficha": {
    "titulo": "Macroeconomia — estudo dos grandes agregados",
    "topicos": [
@@ -14300,69 +14195,40 @@
   "prova": "3",
   "assunto": "agregados",
   "category": "Agregados macroeconômicos",
-  "subcategory": "PIB pela produção com consumo intermediário (cálculo)",
+  "subcategory": "PIB pelos setores e consumo intermediário (I a IV)",
   "difficulty": "Avançada",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
-  "prompt": "Questão - Produto Agregado\nA tabela mostra o valor bruto da produção (VBP) e o consumo intermediário (CI) de cada setor de uma economia (em bilhões de R$). Calcule, respectivamente, o PIB e o valor adicionado pela indústria.",
-  "visual": {
-   "type": "table",
-   "headers": [
-    "Setor",
-    "VBP",
-    "Consumo intermediário",
-    "Valor adicionado"
-   ],
-   "rows": [
-    [
-     "Agropecuária",
-     "200",
-     "50",
-     "150"
-    ],
-    [
-     "Indústria",
-     "500",
-     "200",
-     ""
-    ],
-    [
-     "Serviços",
-     "400",
-     "100",
-     "300"
-    ]
-   ]
-  },
+  "prompt": "Questão - Produto Agregado\nLeia o texto: \"Num ano, a agropecuária de um país produziu R$ 200 bilhões e gastou R$ 50 bilhões com insumos; a indústria produziu R$ 500 bilhões e gastou R$ 200 bilhões com insumos; os serviços produziram R$ 400 bilhões e gastaram R$ 100 bilhões com insumos.\"\nLeia atentamente as afirmativas abaixo:\nI. O valor adicionado pela indústria foi de R$ 300 bilhões.\nII. O PIB do país foi de R$ 750 bilhões.\nIII. Somar a produção dos três setores (R$ 1.100 bilhões) dá o PIB.\nIV. O setor de serviços adicionou R$ 300 bilhões.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "750; 300",
-    "rationale": "CORRETA. Indústria: 500 - 200 = 300. PIB = 150 + 300 + 300 = 750."
+    "text": "I, II e IV.",
+    "rationale": "CORRETA. I (V): 500 - 200 II (V): 150 + 300 + 300 III (F): é dupla contagem IV (V): 400 - 100"
    },
    {
     "letter": "B",
-    "text": "1.100; 300",
-    "rationale": "Incorreta. 1.100 é a soma dos VBP (dupla contagem)."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (é dupla contagem)."
    },
    {
     "letter": "C",
-    "text": "750; 500",
-    "rationale": "Incorreta. 500 é o VBP da indústria, não o valor adicionado."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a IV, que é verdadeira (400 - 100)."
    },
    {
     "letter": "D",
-    "text": "1.100; 500",
-    "rationale": "Incorreta. Dupla contagem e VBP."
+    "text": "I e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (150 + 300 + 300)."
    },
    {
     "letter": "E",
-    "text": "350; 300",
-    "rationale": "Incorreta. 350 é a soma do consumo intermediário."
+    "text": "II e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (500 - 200)."
    }
   ],
   "correctLetter": "A",
-  "clinicalPointers": "VA = VBP - consumo intermediário. PIB = soma dos VA.",
+  "clinicalPointers": "VA = produção - insumos. PIB = soma dos VA.",
   "ficha": {
    "titulo": "PIB pela ótica da produção — Valor adicionado e consumo intermediário",
    "topicos": [
@@ -14411,40 +14277,40 @@
   "prova": "3",
   "assunto": "agregados",
   "category": "Agregados macroeconômicos",
-  "subcategory": "Gastos do governo (I, II, III)",
+  "subcategory": "Gastos do governo e transferências (I a IV)",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
-  "prompt": "Questão - Despesa Agregada\nSobre os gastos do governo (G) na despesa agregada, avalie as frases:\nI. O salário pago a uma professora da rede pública entra em G.\nII. A aposentadoria paga pelo INSS entra em G.\nIII. A compra de vacinas pelo Ministério da Saúde entra em G.",
+  "prompt": "Questão - Despesa Agregada\nSobre os gastos do governo (G) no cálculo do PIB, leia atentamente as afirmativas abaixo:\nI. O salário pago a uma professora da rede pública entra em G.\nII. A aposentadoria paga pelo INSS entra em G.\nIII. A compra de vacinas pelo Ministério da Saúde entra em G.\nIV. Os gastos das empresas estatais entram como gastos do governo.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "Todas as afirmativas são verdadeiras.",
-    "rationale": "Incorreta. Esta opção inclui a II, que é falsa (é transferência, sem contrapartida de produção)."
+    "text": "I, II e III.",
+    "rationale": "Incorreta. Esta opção inclui a II, que é falsa (transferência, sem contrapartida de produção)."
    },
    {
     "letter": "B",
-    "text": "Apenas I está correta.",
-    "rationale": "Incorreta. Esta opção deixa de fora a III, que é verdadeira (compra de bens)."
+    "text": "I, III e IV.",
+    "rationale": "Incorreta. Esta opção inclui a IV, que é falsa (estatais são tratadas como empresas)."
    },
    {
     "letter": "C",
-    "text": "Apenas III está correta.",
-    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (paga um serviço prestado)."
+    "text": "Apenas a I.",
+    "rationale": "Incorreta. Esta opção deixa de fora a III, que é verdadeira (compra de bens)."
    },
    {
     "letter": "D",
-    "text": "Apenas I e III estão corretas.",
-    "rationale": "CORRETA. I (V): paga um serviço prestado II (F): é transferência, sem contrapartida de produção III (V): compra de bens"
+    "text": "I e III.",
+    "rationale": "CORRETA. I (V): serviço prestado II (F): transferência, sem contrapartida de produção III (V): compra de bens IV (F): estatais são tratadas como empresas"
    },
    {
     "letter": "E",
-    "text": "Apenas I e II estão corretas.",
-    "rationale": "Incorreta. Esta opção inclui a II, que é falsa (é transferência, sem contrapartida de produção); e deixa de fora a III, que é verdadeira (compra de bens)."
+    "text": "Apenas a III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (serviço prestado)."
    }
   ],
   "correctLetter": "D",
-  "clinicalPointers": "G = compras de bens e serviços. Transferências ficam fora.",
+  "clinicalPointers": "G = compras de bens e serviços. Transferências e estatais ficam fora.",
   "ficha": {
    "titulo": "Gastos do governo (G) — compras vs. transferências",
    "topicos": [
@@ -14493,40 +14359,40 @@
   "prova": "3",
   "assunto": "agregados",
   "category": "Agregados macroeconômicos",
-  "subcategory": "Dupla contagem (isto porque)",
-  "difficulty": "Intermediária",
+  "subcategory": "Dupla contagem num cálculo de estudante",
+  "difficulty": "Básica",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
-  "prompt": "Questão - Produto Agregado\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nSomar o valor das vendas do trigo, da farinha e do pão superestima o PIB.\nISTO PORQUE\nO valor do trigo já está incluído no preço da farinha, e o da farinha já está incluído no preço do pão.",
+  "prompt": "Questão - Produto Agregado\nUm estudante somou as vendas do trigo (R$ 100,00), da farinha (R$ 160,00) e do pão (R$ 250,00) e afirmou que a contribuição dessa cadeia para o PIB é de R$ 510,00. Sobre esse cálculo, é CORRETO afirmar que:",
   "options": [
    {
     "letter": "A",
-    "text": "As duas são verdadeiras, mas não se complementam.",
-    "rationale": "Incorreta. Na verdade, a segunda explica, sim, a primeira."
+    "text": "O estudante acertou, porque todas as vendas da cadeia geram renda para alguém no país.",
+    "rationale": "Incorreta. Vendas intermediárias não são renda nova: o valor repete."
    },
    {
     "letter": "B",
-    "text": "As duas são verdadeiras e se complementam.",
-    "rationale": "CORRETA. 1ª (V): é a dupla contagem 2ª (V): é o motivo da dupla contagem A segunda explica a primeira."
+    "text": "Houve dupla contagem; o certo é R$ 250,00, o valor do pão.",
+    "rationale": "CORRETA. O trigo está na farinha e a farinha no pão; o PIB conta só o bem final (250 = 100 + 60 + 90)."
    },
    {
     "letter": "C",
-    "text": "A primeira é verdadeira e a segunda é falsa.",
-    "rationale": "Incorreta. Na verdade, a segunda é verdadeira."
+    "text": "O certo seria R$ 100,00, porque só o produto agrícola é produção de verdade.",
+    "rationale": "Incorreta. Moinho e padaria também adicionam valor."
    },
    {
     "letter": "D",
-    "text": "A primeira é falsa e a segunda é verdadeira.",
-    "rationale": "Incorreta. Na verdade, a primeira é verdadeira."
+    "text": "O certo seria R$ 160,00, porque a farinha é o produto do meio da cadeia.",
+    "rationale": "Incorreta. O valor final é o do pão."
    },
    {
     "letter": "E",
-    "text": "As duas são falsas.",
-    "rationale": "Incorreta. Na verdade, a primeira é verdadeira e a segunda é verdadeira."
+    "text": "O certo seria R$ 410,00, porque o trigo é matéria-prima e não conta.",
+    "rationale": "Incorreta. Errou a lógica: o trigo adicionou 100, que está dentro do pão."
    }
   ],
   "correctLetter": "B",
-  "clinicalPointers": "Somar vendas de toda a cadeia = contar insumos mais de uma vez.",
+  "clinicalPointers": "Somar vendas de toda a cadeia = dupla contagem.",
   "ficha": {
    "titulo": "Cálculo do PIB — o problema da dupla contagem",
    "topicos": [
@@ -14579,36 +14445,36 @@
   "prova": "3",
   "assunto": "agregados",
   "category": "Agregados macroeconômicos",
-  "subcategory": "Renda agregada (marque a incorreta)",
+  "subcategory": "Componentes da renda agregada (I a IV)",
   "difficulty": "Básica",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
-  "prompt": "Questão - Renda Agregada\nSobre a renda agregada, marque a opção INCORRETA:",
+  "prompt": "Questão - Renda Agregada\nLeia atentamente as afirmativas abaixo:\nI. Os lucros das empresas fazem parte da renda agregada.\nII. A aposentadoria paga pelo INSS é remuneração de um fator de produção.\nIII. Salários, juros, aluguéis e lucros compõem a renda agregada.\nIV. A renda agregada é igual ao produto agregado da economia.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "Os salários pagos aos trabalhadores fazem parte da renda agregada.",
-    "rationale": "Não é a resposta. Verdadeira."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a II, que é falsa (é transferência)."
    },
    {
     "letter": "B",
-    "text": "Os aluguéis pagos pelo uso de imóveis fazem parte da renda agregada.",
-    "rationale": "Não é a resposta. Verdadeira."
+    "text": "I e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a IV, que é verdadeira (produto ≡ renda)."
    },
    {
     "letter": "C",
-    "text": "Os juros pagos pelo uso do capital fazem parte da renda agregada.",
-    "rationale": "Não é a resposta. Verdadeira."
+    "text": "I e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a III, que é verdadeira (as quatro remunerações)."
    },
    {
     "letter": "D",
-    "text": "A renda agregada é igual ao produto agregado da economia.",
-    "rationale": "Não é a resposta. Verdadeira: produto ≡ renda."
+    "text": "III e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (remuneração da capacidade empresarial)."
    },
    {
     "letter": "E",
-    "text": "Os lucros das empresas não fazem parte da renda agregada.",
-    "rationale": "CORRETA. Esta é a INCORRETA: lucro é a remuneração da capacidade empresarial e faz parte da renda."
+    "text": "I, III e IV.",
+    "rationale": "CORRETA. I (V): remuneração da capacidade empresarial II (F): é transferência III (V): as quatro remunerações IV (V): produto ≡ renda"
    }
   ],
   "correctLetter": "E",
@@ -14656,36 +14522,36 @@
   "prova": "3",
   "assunto": "agregados",
   "category": "Agregados macroeconômicos",
-  "subcategory": "Identidade produto = renda = despesa (cálculo)",
+  "subcategory": "Identidade produto, renda e despesa",
   "difficulty": "Básica",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
-  "prompt": "Questão - Agregados Macroeconômicos\nO produto agregado de uma economia, medido pela ótica da produção (soma dos valores adicionados), foi de R$ 800 bilhões no ano. Quanto valem, respectivamente, a renda agregada e a despesa agregada desse ano?",
+  "prompt": "Questão - Agregados Macroeconômicos\nO instituto de estatística informou que o valor adicionado de todos os setores de um país somou R$ 800 bilhões no ano. Com base nessa informação, é CORRETO afirmar que:",
   "options": [
    {
     "letter": "A",
-    "text": "R$ 800 bilhões; R$ 1.600 bilhões",
-    "rationale": "Incorreta. A despesa é igual ao produto."
+    "text": "A renda agregada é de R$ 400 bilhões e a despesa agregada, de R$ 400 bilhões.",
+    "rationale": "Incorreta. O produto não se divide entre renda e despesa."
    },
    {
     "letter": "B",
-    "text": "R$ 400 bilhões; R$ 400 bilhões",
-    "rationale": "Incorreta. Não se divide o produto entre renda e despesa."
+    "text": "A despesa agregada é maior que R$ 800 bilhões, porque inclui os impostos.",
+    "rationale": "Incorreta. As três óticas dão o mesmo valor."
    },
    {
     "letter": "C",
-    "text": "R$ 800 bilhões; R$ 800 bilhões",
-    "rationale": "CORRETA. Pela identidade produto ≡ renda ≡ despesa, os três valem 800."
+    "text": "A renda agregada e a despesa agregada também somam R$ 800 bilhões no ano.",
+    "rationale": "CORRETA. Produto ≡ Renda ≡ Despesa."
    },
    {
     "letter": "D",
-    "text": "Não dá para saber sem mais dados",
-    "rationale": "Incorreta. A identidade garante os valores."
+    "text": "Não dá para saber a renda agregada sem os dados dos salários pagos.",
+    "rationale": "Incorreta. A identidade garante o valor."
    },
    {
     "letter": "E",
-    "text": "R$ 1.600 bilhões; R$ 800 bilhões",
-    "rationale": "Incorreta. A renda é igual ao produto."
+    "text": "A renda agregada é menor que R$ 800 bilhões, porque parte vira lucro.",
+    "rationale": "Incorreta. Lucro também é renda."
    }
   ],
   "correctLetter": "C",
@@ -14746,40 +14612,40 @@
   "prova": "3",
   "assunto": "agregados",
   "category": "Agregados macroeconômicos",
-  "subcategory": "PIB com saldo externo negativo (cálculo)",
+  "subcategory": "País que importa mais do que exporta (I a IV)",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
-  "prompt": "Questão - Despesa Agregada\nUm país tem (em bilhões de R$): C = 700; I = 200; G = 250; X = 150; M = 300. Qual é o PIB e o saldo externo (X - M), respectivamente?",
+  "prompt": "Questão - Despesa Agregada\nLeia o texto: \"Num país, o consumo das famílias foi de R$ 700 bilhões, o investimento de R$ 200 bilhões, os gastos do governo de R$ 250 bilhões, as exportações de R$ 150 bilhões e as importações de R$ 300 bilhões.\"\nLeia atentamente as afirmativas abaixo:\nI. O PIB do país foi de R$ 1.000 bilhões.\nII. O saldo externo foi negativo em R$ 150 bilhões.\nIII. Como o país importa mais do que exporta, o PIB pela despesa fica maior.\nIV. O consumo das famílias representou 70% do PIB.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "1.000; -150",
-    "rationale": "CORRETA. X - M = 150 - 300 = -150. PIB = 700 + 200 + 250 - 150 = 1.000."
+    "text": "I, II e IV.",
+    "rationale": "CORRETA. I (V): 700 + 200 + 250 - 150 II (V): 150 - 300 III (F): saldo negativo reduz o PIB pela despesa IV (V): 700 de 1.000"
    },
    {
     "letter": "B",
-    "text": "1.300; 150",
-    "rationale": "Incorreta. Inverteu o saldo."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (saldo negativo reduz o PIB pela despesa)."
    },
    {
     "letter": "C",
-    "text": "1.600; -150",
-    "rationale": "Incorreta. Somou X e M."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a IV, que é verdadeira (700 de 1.000)."
    },
    {
     "letter": "D",
-    "text": "1.000; 150",
-    "rationale": "Incorreta. O saldo é negativo."
+    "text": "I e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (150 - 300)."
    },
    {
     "letter": "E",
-    "text": "1.150; -150",
-    "rationale": "Incorreta. Esqueceu o saldo externo."
+    "text": "II e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (700 + 200 + 250 - 150)."
    }
   ],
   "correctLetter": "A",
-  "clinicalPointers": "Saldo externo negativo reduz o PIB pela ótica da despesa.",
+  "clinicalPointers": "Saldo externo negativo reduz o PIB pela despesa.",
   "ficha": {
    "titulo": "PIB pela ótica da despesa — Efeito do saldo externo negativo",
    "topicos": [
@@ -14828,40 +14694,40 @@
   "prova": "3",
   "assunto": "agregados",
   "category": "Agregados macroeconômicos",
-  "subcategory": "Produto per capita (cálculo)",
-  "difficulty": "Básica",
+  "subcategory": "PIB total, PIB per capita e IDH",
+  "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (Contabilidade Social) · modelo: prova antiga de Macro (questão 1: óticas do PIB; questão 2: variáveis micro e macro).",
-  "prompt": "Questão - Produto Agregado\nUm país tem PIB de R$ 2.000 bilhões e população de 200 milhões de pessoas. Qual é o PIB per capita?",
+  "prompt": "Questão - Produto Agregado e Desenvolvimento\nSuponha que um relatório internacional mostre um país em 8º lugar no mundo em PIB total, em 60º lugar em PIB per capita e em 75º lugar no IDH (Índice de Desenvolvimento Humano). Considerando esses dados, conclui-se que:",
   "options": [
    {
     "letter": "A",
-    "text": "R$ 1.000,00",
-    "rationale": "Incorreta. Errou as casas."
+    "text": "O PIB total é o melhor indicador do padrão de vida da população desse país.",
+    "rationale": "Incorreta. O PIB total não considera o tamanho da população nem a qualidade de vida."
    },
    {
     "letter": "B",
-    "text": "R$ 100.000,00",
-    "rationale": "Incorreta. Errou as casas."
+    "text": "O PIB per capita mostra como a renda está distribuída entre os habitantes do país.",
+    "rationale": "Incorreta. É uma média; não mostra distribuição."
    },
    {
     "letter": "C",
-    "text": "R$ 10,00",
-    "rationale": "Incorreta. Dividiu bilhões por milhões sem converter."
+    "text": "O IDH mede apenas a renda por habitante, por isso coincide com o PIB per capita.",
+    "rationale": "Incorreta. O IDH considera também saúde e educação."
    },
    {
     "letter": "D",
-    "text": "R$ 10.000,00",
-    "rationale": "CORRETA. PIB per capita = 2.000.000.000.000 ÷ 200.000.000 = 10.000."
+    "text": "O país produz muito, mas a renda por pessoa e a qualidade de vida são menores.",
+    "rationale": "CORRETA. PIB total alto com per capita e IDH mais baixos indica muita população e/ou condições de vida piores."
    },
    {
     "letter": "E",
-    "text": "R$ 400.000,00",
-    "rationale": "Incorreta. Multiplicou em vez de dividir."
+    "text": "Um PIB total alto garante um alto nível de desenvolvimento humano para o país.",
+    "rationale": "Incorreta. Crescimento e tamanho da economia não garantem desenvolvimento."
    }
   ],
   "correctLetter": "D",
-  "clinicalPointers": "Per capita = total ÷ população.",
+  "clinicalPointers": "PIB total ≠ padrão de vida; per capita é média; IDH inclui saúde e educação.",
   "ficha": {
    "titulo": "Indicadores Agregados — produto per capita (cálculo e leitura)",
    "topicos": [
@@ -15218,40 +15084,40 @@
   "prova": "3",
   "assunto": "invpoup",
   "category": "Investimento e poupança agregada",
-  "subcategory": "Investimento bruto e líquido (cálculo)",
+  "subcategory": "Investimento bruto e líquido (I a IV)",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questão 1 e adicional 1) e cap. 10 (questão 2) · modelo: provas antigas da disciplina.",
-  "prompt": "Questão - Investimento\nNum ano, as empresas de um país fizeram R$ 200 bilhões de formação bruta de capital fixo e aumentaram seus estoques em R$ 30 bilhões. A depreciação do capital foi de R$ 50 bilhões. Qual é o investimento bruto e o investimento líquido, respectivamente?",
+  "prompt": "Questão - Investimento\nLeia o texto: \"Num ano, as empresas de um país gastaram R$ 200 bilhões em máquinas e construções e aumentaram seus estoques em R$ 30 bilhões. O desgaste do capital (depreciação) foi de R$ 50 bilhões.\"\nLeia atentamente as afirmativas abaixo:\nI. O investimento bruto foi de R$ 230 bilhões.\nII. O investimento líquido foi de R$ 180 bilhões.\nIII. O aumento dos estoques não entra no investimento, porque não é máquina.\nIV. A formação de capital do país corresponde ao investimento líquido.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "R$ 200 bilhões; R$ 150 bilhões",
-    "rationale": "Incorreta. Faltou a variação de estoques."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (variação de estoques é investimento)."
    },
    {
     "letter": "B",
-    "text": "R$ 230 bilhões; R$ 280 bilhões",
-    "rationale": "Incorreta. Somou a depreciação em vez de subtrair."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a IV, que é verdadeira (resposta do livro)."
    },
    {
     "letter": "C",
-    "text": "R$ 180 bilhões; R$ 230 bilhões",
-    "rationale": "Incorreta. Trocou bruto e líquido."
+    "text": "I e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (230 - 50)."
    },
    {
     "letter": "D",
-    "text": "R$ 230 bilhões; R$ 180 bilhões",
-    "rationale": "CORRETA. Bruto = FBCF + estoques = 200 + 30 = 230. Líquido = 230 - 50 = 180."
+    "text": "I, II e IV.",
+    "rationale": "CORRETA. I (V): 200 + 30 II (V): 230 - 50 III (F): variação de estoques é investimento IV (V): resposta do livro"
    },
    {
     "letter": "E",
-    "text": "R$ 280 bilhões; R$ 230 bilhões",
-    "rationale": "Incorreta. Somou a depreciação ao bruto."
+    "text": "II e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (200 + 30)."
    }
   ],
   "correctLetter": "D",
-  "clinicalPointers": "Bruto = FBCF + Δestoques. Líquido = bruto - depreciação.",
+  "clinicalPointers": "Bruto = FBCF + estoques. Líquido = bruto - depreciação.",
   "ficha": {
    "titulo": "Contabilidade Social — cálculo de investimento bruto e líquido",
    "topicos": [
@@ -15295,36 +15161,36 @@
   "prova": "3",
   "assunto": "invpoup",
   "category": "Investimento e poupança agregada",
-  "subcategory": "Investimento igual à depreciação (isto porque)",
+  "subcategory": "Investimento só repõe o desgaste",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questão 1 e adicional 1) e cap. 10 (questão 2) · modelo: provas antigas da disciplina.",
-  "prompt": "Questão - Investimento\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nSe o investimento bruto de um ano é igual à depreciação, o estoque de capital do país não aumenta.\nISTO PORQUE\nNesse caso, o investimento líquido é igual a zero: o investimento só repõe o capital desgastado.",
+  "prompt": "Questão - Investimento\nSuponha que, num ano, o investimento bruto de um país seja exatamente igual à depreciação do seu capital. Com base nessa situação, é CORRETO afirmar que:",
   "options": [
    {
     "letter": "A",
-    "text": "As duas são verdadeiras, mas não se complementam.",
-    "rationale": "Incorreta. Na verdade, a segunda explica, sim, a primeira."
+    "text": "O estoque de capital cresce no mesmo valor do investimento bruto feito no ano.",
+    "rationale": "Incorreta. Cresceria só com investimento líquido positivo."
    },
    {
     "letter": "B",
-    "text": "As duas são verdadeiras e se complementam.",
-    "rationale": "CORRETA. 1ª (V): o estoque fica igual 2ª (V): líquido = bruto - depreciação = 0 A segunda explica a primeira."
+    "text": "O estoque de capital fica igual: o investimento só repôs o desgaste.",
+    "rationale": "CORRETA. Investimento líquido = bruto - depreciação = 0: só reposição."
    },
    {
     "letter": "C",
-    "text": "A primeira é verdadeira e a segunda é falsa.",
-    "rationale": "Incorreta. Na verdade, a segunda é verdadeira."
+    "text": "O investimento líquido é igual ao investimento bruto, porque a depreciação foi paga.",
+    "rationale": "Incorreta. Líquido = bruto - depreciação = 0."
    },
    {
     "letter": "D",
-    "text": "A primeira é falsa e a segunda é verdadeira.",
-    "rationale": "Incorreta. Na verdade, a primeira é verdadeira."
+    "text": "A depreciação deixa de existir, porque o investimento a cobriu por completo.",
+    "rationale": "Incorreta. O desgaste aconteceu; o investimento só o compensou."
    },
    {
     "letter": "E",
-    "text": "As duas são falsas.",
-    "rationale": "Incorreta. Na verdade, a primeira é verdadeira e a segunda é verdadeira."
+    "text": "O país não fez nenhum investimento, porque o investimento bruto foi anulado.",
+    "rationale": "Incorreta. Houve investimento bruto (de reposição)."
    }
   ],
   "correctLetter": "B",
@@ -15445,40 +15311,40 @@
   "prova": "3",
   "assunto": "invpoup",
   "category": "Investimento e poupança agregada",
-  "subcategory": "Poupança e investimento (cálculo)",
+  "subcategory": "Poupança e investimento numa economia simples",
   "difficulty": "Básica",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questão 1 e adicional 1) e cap. 10 (questão 2) · modelo: provas antigas da disciplina.",
-  "prompt": "Questão - Poupança e Investimento\nNuma economia fechada e sem governo, a renda é de R$ 800 bilhões e o consumo, de R$ 600 bilhões. Qual é a poupança e o investimento, respectivamente?",
+  "prompt": "Questão - Poupança e Investimento\nNuma economia fechada e sem governo, a renda do ano foi de R$ 800 bilhões e o consumo, de R$ 600 bilhões. Com base nessas informações, é CORRETO afirmar que:",
   "options": [
    {
     "letter": "A",
-    "text": "R$ 200 bilhões; R$ 600 bilhões",
+    "text": "A poupança foi de R$ 200 bilhões, e o investimento foi de R$ 600 bilhões.",
     "rationale": "Incorreta. 600 é o consumo."
    },
    {
     "letter": "B",
-    "text": "R$ 600 bilhões; R$ 200 bilhões",
-    "rationale": "Incorreta. Trocou: 600 é consumo."
+    "text": "A poupança foi de R$ 600 bilhões, igual ao valor do consumo das famílias.",
+    "rationale": "Incorreta. Poupança é renda menos consumo."
    },
    {
     "letter": "C",
-    "text": "R$ 200 bilhões; R$ 200 bilhões",
-    "rationale": "CORRETA. S = 800 - 600 = 200. Em economia fechada e sem governo, I = S = 200."
+    "text": "Poupança e investimento foram, os dois, de R$ 200 bilhões.",
+    "rationale": "CORRETA. S = Y - C = 200 e, sem governo e exterior, I = S."
    },
    {
     "letter": "D",
-    "text": "R$ 1.400 bilhões; R$ 200 bilhões",
-    "rationale": "Incorreta. Somou renda e consumo."
+    "text": "O investimento foi de R$ 800 bilhões, igual ao valor da renda do país.",
+    "rationale": "Incorreta. Investimento é a parte da produção não consumida."
    },
    {
     "letter": "E",
-    "text": "R$ 200 bilhões; R$ 800 bilhões",
-    "rationale": "Incorreta. 800 é a renda."
+    "text": "A poupança foi de R$ 200 bilhões, mas o investimento pode ter qualquer valor.",
+    "rationale": "Incorreta. Na contabilidade, I = S nessa economia."
    }
   ],
   "correctLetter": "C",
-  "clinicalPointers": "Fechada e sem governo: I = S = Y - C.",
+  "clinicalPointers": "Economia fechada e sem governo: I = S = Y - C.",
   "ficha": {
    "titulo": "Poupança e investimento — economia fechada e sem governo",
    "topicos": [
@@ -15522,40 +15388,40 @@
   "prova": "3",
   "assunto": "invpoup",
   "category": "Investimento e poupança agregada",
-  "subcategory": "Identidade I = S (isto porque)",
+  "subcategory": "Por que I = S (I a IV)",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questão 1 e adicional 1) e cap. 10 (questão 2) · modelo: provas antigas da disciplina.",
-  "prompt": "Questão - Poupança e Investimento\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nNuma economia fechada e sem governo, o investimento é igual à poupança.\nISTO PORQUE\nA parte da produção que não é consumida é o investimento, e a parte da renda que não é consumida é a poupança; como produto = renda, as duas são iguais.",
+  "prompt": "Questão - Poupança e Investimento\nNuma economia fechada e sem governo, leia atentamente as afirmativas abaixo:\nI. Pela ótica do produto, a produção é igual a consumo mais investimento (Y = C + I).\nII. Pela ótica da renda, a renda é igual a consumo mais poupança (Y = C + S).\nIII. Como produto e renda são iguais, o investimento é igual à poupança.\nIV. A igualdade I = S vale do mesmo jeito em uma economia com governo e setor externo.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "As duas são verdadeiras e se complementam.",
-    "rationale": "CORRETA. 1ª (V): é a identidade I = S 2ª (V): Y = C + I e Y = C + S, logo I = S A segunda explica a primeira."
+    "text": "I, II e III.",
+    "rationale": "CORRETA. I (V): produção não consumida é investimento II (V): renda não consumida é poupança III (V): C + I = C + S IV (F): entram poupança do governo e externa"
    },
    {
     "letter": "B",
-    "text": "As duas são verdadeiras, mas não se complementam.",
-    "rationale": "Incorreta. Na verdade, a segunda explica, sim, a primeira."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a IV, que é falsa (entram poupança do governo e externa)."
    },
    {
     "letter": "C",
-    "text": "A primeira é verdadeira e a segunda é falsa.",
-    "rationale": "Incorreta. Na verdade, a segunda é verdadeira."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a III, que é verdadeira (C + I = C + S)."
    },
    {
     "letter": "D",
-    "text": "A primeira é falsa e a segunda é verdadeira.",
-    "rationale": "Incorreta. Na verdade, a primeira é verdadeira."
+    "text": "I e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (renda não consumida é poupança)."
    },
    {
     "letter": "E",
-    "text": "As duas são falsas.",
-    "rationale": "Incorreta. Na verdade, a primeira é verdadeira e a segunda é verdadeira."
+    "text": "II e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (produção não consumida é investimento)."
    }
   ],
   "correctLetter": "A",
-  "clinicalPointers": "Y = C + I (produto) e Y = C + S (renda) → I = S.",
+  "clinicalPointers": "Y = C + I e Y = C + S → I = S (fechada, sem governo).",
   "ficha": {
    "titulo": "Contas Nacionais e Renda — identidade entre investimento e poupança (I = S)",
    "topicos": [
@@ -15609,36 +15475,36 @@
   "prova": "3",
   "assunto": "invpoup",
   "category": "Investimento e poupança agregada",
-  "subcategory": "Poupança privada, do governo e investimento (cálculo)",
+  "subcategory": "Poupança privada, do governo e investimento (I a IV)",
   "difficulty": "Avançada",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questão 1 e adicional 1) e cap. 10 (questão 2) · modelo: provas antigas da disciplina.",
-  "prompt": "Questão - Poupança Agregada\nNuma economia fechada com governo (em bilhões de R$): renda (Y) = 1.000; consumo (C) = 600; impostos (T) = 200; gastos do governo (G) = 250. Calcule, respectivamente, a poupança privada, a poupança do governo e o investimento.",
+  "prompt": "Questão - Poupança Agregada\nLeia o texto: \"Numa economia fechada com governo, a renda foi de R$ 1.000 bilhões, o consumo de R$ 600 bilhões, os impostos de R$ 200 bilhões e os gastos do governo de R$ 250 bilhões.\"\nLeia atentamente as afirmativas abaixo:\nI. A poupança privada foi de R$ 200 bilhões.\nII. A poupança do governo foi negativa em R$ 50 bilhões (déficit).\nIII. O investimento da economia foi de R$ 250 bilhões.\nIV. O déficit do governo reduz a poupança total disponível para investir.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "400; -50; 350",
-    "rationale": "Incorreta. Esqueceu de tirar os impostos da renda das famílias."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (I = 200 + (-50) = 150)."
    },
    {
     "letter": "B",
-    "text": "200; 50; 250",
-    "rationale": "Incorreta. Sg é T - G = -50 (déficit)."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a IV, que é verdadeira (Sg negativa diminui a soma)."
    },
    {
     "letter": "C",
-    "text": "400; 50; 450",
-    "rationale": "Incorreta. Errou Sp e o sinal de Sg."
+    "text": "I e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (200 - 250)."
    },
    {
     "letter": "D",
-    "text": "200; -50; 150",
-    "rationale": "CORRETA. Sp = Y - T - C = 1.000 - 200 - 600 = 200. Sg = T - G = 200 - 250 = -50. I = Sp + Sg = 150."
+    "text": "I, II e IV.",
+    "rationale": "CORRETA. I (V): 1.000 - 200 - 600 II (V): 200 - 250 III (F): I = 200 + (-50) = 150 IV (V): Sg negativa diminui a soma"
    },
    {
     "letter": "E",
-    "text": "200; -50; 250",
-    "rationale": "Incorreta. I = 200 + (-50) = 150."
+    "text": "II e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (1.000 - 200 - 600)."
    }
   ],
   "correctLetter": "D",
@@ -15691,36 +15557,36 @@
   "prova": "3",
   "assunto": "invpoup",
   "category": "Investimento e poupança agregada",
-  "subcategory": "Poupança externa (I, II, III)",
+  "subcategory": "Poupança externa (I a IV)",
   "difficulty": "Avançada",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questão 1 e adicional 1) e cap. 10 (questão 2) · modelo: provas antigas da disciplina.",
-  "prompt": "Questão - Poupança Agregada\nNuma economia aberta, avalie as frases:\nI. O investimento pode ser financiado pela poupança privada, pela poupança do governo e pela poupança externa.\nII. A poupança externa aparece quando o país gasta mais com o exterior do que recebe (déficit externo).\nIII. O investimento só pode ser financiado pela poupança das famílias do próprio país.",
+  "prompt": "Questão - Poupança Agregada\nNuma economia aberta e com governo, leia atentamente as afirmativas abaixo:\nI. O investimento pode ser financiado pela poupança privada, pela do governo e pela externa.\nII. A poupança externa aparece quando o país gasta mais com o exterior do que recebe dele.\nIII. O investimento só pode ser financiado pela poupança das famílias do próprio país.\nIV. Um superávit do governo aumenta a poupança disponível para investir.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
     "text": "Todas as afirmativas são verdadeiras.",
-    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (governo e exterior também financiam)."
+    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (há também governo e exterior)."
    },
    {
     "letter": "B",
-    "text": "Apenas I e II estão corretas.",
-    "rationale": "CORRETA. I (V): I = Sp + Sg + Sext II (V): o resto do mundo financia o país III (F): governo e exterior também financiam"
+    "text": "I, II e IV.",
+    "rationale": "CORRETA. I (V): I = Sp + Sg + Sext II (V): o resto do mundo financia o país III (F): há também governo e exterior IV (V): Sg positiva soma à poupança"
    },
    {
     "letter": "C",
-    "text": "Apenas I está correta.",
-    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (o resto do mundo financia o país)."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a IV, que é verdadeira (Sg positiva soma à poupança)."
    },
    {
     "letter": "D",
-    "text": "Apenas II está correta.",
-    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (I = Sp + Sg + Sext)."
+    "text": "I e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (o resto do mundo financia o país)."
    },
    {
     "letter": "E",
-    "text": "Apenas I e III estão corretas.",
-    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (o resto do mundo financia o país); e inclui a III, que é falsa (governo e exterior também financiam)."
+    "text": "II e IV.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (I = Sp + Sg + Sext)."
    }
   ],
   "correctLetter": "B",
@@ -15850,36 +15716,36 @@
   "prova": "3",
   "assunto": "invpoup",
   "category": "Investimento e poupança agregada",
-  "subcategory": "Variação de estoques (cálculo)",
+  "subcategory": "Geladeiras não vendidas e o investimento",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questão 1 e adicional 1) e cap. 10 (questão 2) · modelo: provas antigas da disciplina.",
-  "prompt": "Questão - Investimento\nUma fábrica produziu 100 geladeiras no ano, cada uma valendo R$ 2.000,00, e vendeu 80. As 20 que sobraram ficaram em estoque. Qual é o valor da produção da fábrica no ano e quanto dela é investimento em estoques, respectivamente?",
+  "prompt": "Questão - Investimento\nUma fábrica produziu 100 geladeiras no ano, cada uma valendo R$ 2.000,00, e vendeu 80 delas às famílias. As outras 20 ficaram no estoque. Com base nessas informações, é CORRETO afirmar que:",
   "options": [
    {
     "letter": "A",
-    "text": "R$ 160.000,00; R$ 40.000,00",
-    "rationale": "Incorreta. O PIB mede a produção (100), não só as vendas."
+    "text": "Só os R$ 160 mil vendidos entram no PIB, porque as geladeiras paradas não foram vendidas.",
+    "rationale": "Incorreta. O PIB mede produção, não só vendas."
    },
    {
     "letter": "B",
-    "text": "R$ 200.000,00; R$ 0,00",
-    "rationale": "Incorreta. O estoque acumulado é investimento."
+    "text": "As 20 geladeiras paradas são consumo das famílias, porque um dia serão vendidas a elas.",
+    "rationale": "Incorreta. Ainda não foram compradas: são estoque."
    },
    {
     "letter": "C",
-    "text": "R$ 200.000,00; R$ 40.000,00",
-    "rationale": "CORRETA. Produção = 100 × 2.000 = 200.000. O que não foi vendido (20 × 2.000 = 40.000) é investimento em estoques."
+    "text": "Entram R$ 200 mil no PIB; os R$ 40 mil parados são investimento.",
+    "rationale": "CORRETA. O PIB mede a produção; o que não foi vendido entra como variação de estoques (investimento)."
    },
    {
     "letter": "D",
-    "text": "R$ 160.000,00; R$ 0,00",
-    "rationale": "Incorreta. Errou os dois."
+    "text": "O valor das geladeiras paradas é descontado do PIB do ano como prejuízo da fábrica.",
+    "rationale": "Incorreta. Estoque não é desconto: é investimento."
    },
    {
     "letter": "E",
-    "text": "R$ 200.000,00; R$ 160.000,00",
-    "rationale": "Incorreta. 160.000 são as vendas (consumo)."
+    "text": "As geladeiras paradas só entram no PIB do ano seguinte, quando forem vendidas.",
+    "rationale": "Incorreta. Foram produzidas neste ano; entram neste ano."
    }
   ],
   "correctLetter": "C",
@@ -16000,40 +15866,40 @@
   "prova": "3",
   "assunto": "invpoup",
   "category": "Investimento e poupança agregada",
-  "subcategory": "Quem poupa e quem investe (I, II, III)",
-  "difficulty": "Avançada",
+  "subcategory": "Poupança, banco e investimento (I a IV)",
+  "difficulty": "Básica",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questão 1 e adicional 1) e cap. 10 (questão 2) · modelo: provas antigas da disciplina.",
-  "prompt": "Questão - Poupança e Investimento\nAvalie as frases:\nI. Quem decide poupar são, principalmente, as famílias.\nII. Quem decide investir são, principalmente, as empresas.\nIII. Como poupança e investimento são decididos sempre pelas mesmas pessoas, os valores planejados são sempre iguais.",
+  "prompt": "Questão - Poupança e Investimento\nLeia o texto: \"Famílias guardam parte do salário no banco. O banco empresta esse dinheiro a uma indústria, que compra máquinas novas.\"\nLeia atentamente as afirmativas abaixo:\nI. As famílias estão poupando.\nII. A indústria está investindo.\nIII. O banco faz a ponte entre a poupança e o investimento.\nIV. A compra das máquinas é uma aplicação financeira, e não um investimento.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
     "text": "Todas as afirmativas são verdadeiras.",
-    "rationale": "Incorreta. Esta opção inclui a III, que é falsa (são decididos por agentes diferentes; o planejado pode diferir, só o realizado se iguala)."
+    "rationale": "Incorreta. Esta opção inclui a IV, que é falsa (máquina nova é investimento)."
    },
    {
     "letter": "B",
-    "text": "Apenas I está correta.",
-    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (investimento é decisão das empresas)."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a III, que é verdadeira (intermediação financeira)."
    },
    {
     "letter": "C",
-    "text": "Apenas II está correta.",
-    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (poupança vem da renda das famílias)."
+    "text": "I e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (compra de bens de capital)."
    },
    {
     "letter": "D",
-    "text": "Apenas I e II estão corretas.",
-    "rationale": "CORRETA. I (V): poupança vem da renda das famílias II (V): investimento é decisão das empresas III (F): são decididos por agentes diferentes; o planejado pode diferir, só o realizado se iguala"
+    "text": "I, II e III.",
+    "rationale": "CORRETA. I (V): renda não consumida II (V): compra de bens de capital III (V): intermediação financeira IV (F): máquina nova é investimento"
    },
    {
     "letter": "E",
-    "text": "Apenas I e III estão corretas.",
-    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (investimento é decisão das empresas); e inclui a III, que é falsa (são decididos por agentes diferentes; o planejado pode diferir, só o realizado se iguala)."
+    "text": "II e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (renda não consumida)."
    }
   ],
   "correctLetter": "D",
-  "clinicalPointers": "Agentes diferentes poupam e investem; o sistema financeiro faz a ponte.",
+  "clinicalPointers": "Famílias poupam, empresas investem, bancos ligam os dois.",
   "ficha": {
    "titulo": "Poupança e Investimento — agentes e sistema financeiro",
    "topicos": [
@@ -16245,61 +16111,40 @@
   "prova": "3",
   "assunto": "invpoup",
   "category": "Investimento e poupança agregada",
-  "subcategory": "Estoque de capital no fim do ano (cálculo)",
+  "subcategory": "Estoque de capital no fim do ano",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questão 1 e adicional 1) e cap. 10 (questão 2) · modelo: provas antigas da disciplina.",
-  "prompt": "Questão - Investimento\nA tabela mostra dados de um país (em bilhões de R$). Calcule, respectivamente, o investimento líquido e o estoque de capital no fim do ano.",
-  "visual": {
-   "type": "table",
-   "headers": [
-    "Item",
-    "Valor"
-   ],
-   "rows": [
-    [
-     "Estoque de capital no início do ano",
-     "1.000"
-    ],
-    [
-     "Investimento bruto no ano",
-     "150"
-    ],
-    [
-     "Depreciação no ano",
-     "60"
-    ]
-   ]
-  },
+  "prompt": "Questão - Investimento\nUm país começou o ano com estoque de capital de R$ 1.000 bilhões. No ano, fez investimento bruto de R$ 150 bilhões, e a depreciação foi de R$ 60 bilhões. Com base nessas informações, é CORRETO afirmar que:",
   "options": [
    {
     "letter": "A",
-    "text": "150; 1.150",
-    "rationale": "Incorreta. Esqueceu a depreciação."
+    "text": "O estoque de capital terminou o ano em R$ 1.150 bilhões, aumentado pelo investimento bruto.",
+    "rationale": "Incorreta. Parte do bruto só repõe o desgaste."
    },
    {
     "letter": "B",
-    "text": "90; 1.150",
-    "rationale": "Incorreta. O estoque cresce pelo investimento líquido, não pelo bruto."
+    "text": "O estoque de capital terminou o ano em R$ 940 bilhões, porque a depreciação foi descontada.",
+    "rationale": "Incorreta. Esqueceu de somar o investimento."
    },
    {
     "letter": "C",
-    "text": "90; 1.090",
-    "rationale": "CORRETA. Líquido = 150 - 60 = 90. Estoque final = 1.000 + 90 = 1.090."
+    "text": "O estoque terminou em R$ 1.090 bilhões, pelo investimento líquido.",
+    "rationale": "CORRETA. Líquido = 150 - 60 = 90; estoque = 1.000 + 90 = 1.090."
    },
    {
     "letter": "D",
-    "text": "210; 1.210",
-    "rationale": "Incorreta. Somou a depreciação."
+    "text": "O estoque de capital não mudou, porque investimento é fluxo e não altera estoques.",
+    "rationale": "Incorreta. O investimento (fluxo) muda o estoque de capital."
    },
    {
     "letter": "E",
-    "text": "60; 1.060",
-    "rationale": "Incorreta. 60 é a depreciação."
+    "text": "O estoque de capital terminou o ano em R$ 1.210 bilhões, somando investimento e depreciação.",
+    "rationale": "Incorreta. A depreciação reduz, não aumenta."
    }
   ],
   "correctLetter": "C",
-  "clinicalPointers": "Estoque final = estoque inicial + investimento líquido.",
+  "clinicalPointers": "Estoque final = inicial + investimento líquido.",
   "ficha": {
    "titulo": "Estoque de capital — cálculo com investimento líquido",
    "topicos": [
@@ -16339,40 +16184,40 @@
   "prova": "3",
   "assunto": "invpoup",
   "category": "Investimento e poupança agregada",
-  "subcategory": "Ações e investimento (isto porque)",
+  "subcategory": "Manchete sobre ações e investimento (I a IV)",
   "difficulty": "Intermediária",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questão 1 e adicional 1) e cap. 10 (questão 2) · modelo: provas antigas da disciplina.",
-  "prompt": "Questão - Conceito de Investimento\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nComprar ações de uma empresa na bolsa de valores é investimento no sentido macroeconômico.\nISTO PORQUE\nA compra de ações na bolsa aumenta diretamente o estoque de máquinas do país.",
+  "prompt": "Questão - Conceito de Investimento\nSuponha a manchete: \"Compra de ações na Bolsa cresce 30% no ano.\"\nLeia atentamente as afirmativas abaixo:\nI. Para a contabilidade social, a compra de ações não é investimento.\nII. A compra de ações na Bolsa apenas transfere a propriedade de papéis entre pessoas.\nIII. Investimento, em macroeconomia, é gasto em máquinas, construções e estoques.\nIV. A manchete mostra que o investimento agregado do país cresceu 30%.\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "As duas são falsas.",
-    "rationale": "CORRETA. 1ª (F): é aplicação financeira, não investimento 2ª (F): só troca a posse de um papel entre pessoas"
+    "text": "I, II e III.",
+    "rationale": "CORRETA. I (V): é aplicação financeira II (V): não cria capital físico III (V): é a definição IV (F): aplicação financeira não é investimento agregado"
    },
    {
     "letter": "B",
-    "text": "As duas são verdadeiras e se complementam.",
-    "rationale": "Incorreta. Na verdade, a primeira é falsa e a segunda é falsa."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a IV, que é falsa (aplicação financeira não é investimento agregado)."
    },
    {
     "letter": "C",
-    "text": "As duas são verdadeiras, mas não se complementam.",
-    "rationale": "Incorreta. Na verdade, a primeira é falsa e a segunda é falsa."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a III, que é verdadeira (é a definição)."
    },
    {
     "letter": "D",
-    "text": "A primeira é verdadeira e a segunda é falsa.",
-    "rationale": "Incorreta. Na verdade, a primeira é falsa."
+    "text": "I e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (não cria capital físico)."
    },
    {
     "letter": "E",
-    "text": "A primeira é falsa e a segunda é verdadeira.",
-    "rationale": "Incorreta. Na verdade, a segunda é falsa."
+    "text": "II e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (é aplicação financeira)."
    }
   ],
   "correctLetter": "A",
-  "clinicalPointers": "Bolsa = troca de papéis. Investimento = capital físico novo.",
+  "clinicalPointers": "Ações = aplicação financeira. Investimento = capital físico novo.",
   "ficha": {
    "titulo": "Investimento macroeconômico — ações e mercado financeiro",
    "topicos": [
@@ -16421,36 +16266,36 @@
   "prova": "3",
   "assunto": "invpoup",
   "category": "Investimento e poupança agregada",
-  "subcategory": "Taxa de poupança (cálculo)",
+  "subcategory": "Poupança e taxa de poupança (I a IV)",
   "difficulty": "Básica",
   "origem": "nova",
   "sourceLabel": "Vasconcellos, Economia Micro e Macro, cap. 9 (questão 1 e adicional 1) e cap. 10 (questão 2) · modelo: provas antigas da disciplina.",
-  "prompt": "Questão - Poupança Agregada\nNuma economia, a renda é de R$ 1.000 bilhões e o consumo, de R$ 800 bilhões. Qual é a poupança e a taxa de poupança (propensão a poupar), respectivamente?",
+  "prompt": "Questão - Poupança Agregada\nLeia o texto: \"Num país, a renda do ano foi de R$ 1.000 bilhões e o consumo das famílias, de R$ 800 bilhões.\"\nLeia atentamente as afirmativas abaixo:\nI. A poupança foi de R$ 200 bilhões.\nII. A taxa de poupança (propensão a poupar) foi de 20%.\nIII. A propensão a consumir foi de 80%.\nIV. A taxa de poupança é a poupança dividida pelo consumo (25%).\nEstão corretas as afirmativas:",
   "options": [
    {
     "letter": "A",
-    "text": "R$ 800 bilhões; 80%",
-    "rationale": "Incorreta. 800 é o consumo; 80% é a propensão a consumir."
+    "text": "Todas as afirmativas são verdadeiras.",
+    "rationale": "Incorreta. Esta opção inclui a IV, que é falsa (divide-se pela renda, não pelo consumo)."
    },
    {
     "letter": "B",
-    "text": "R$ 200 bilhões; 25%",
-    "rationale": "Incorreta. Dividiu pela poupança pelo consumo (200/800); o certo é pela renda."
+    "text": "I e II.",
+    "rationale": "Incorreta. Esta opção deixa de fora a III, que é verdadeira (800 ÷ 1.000)."
    },
    {
     "letter": "C",
-    "text": "R$ 1.800 bilhões; 20%",
-    "rationale": "Incorreta. Somou renda e consumo."
+    "text": "I e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a II, que é verdadeira (200 ÷ 1.000)."
    },
    {
     "letter": "D",
-    "text": "R$ 200 bilhões; 20%",
-    "rationale": "CORRETA. S = 1.000 - 800 = 200. Taxa = 200 ÷ 1.000 = 20%."
+    "text": "I, II e III.",
+    "rationale": "CORRETA. I (V): 1.000 - 800 II (V): 200 ÷ 1.000 III (V): 800 ÷ 1.000 IV (F): divide-se pela renda, não pelo consumo"
    },
    {
     "letter": "E",
-    "text": "R$ 200 bilhões; 80%",
-    "rationale": "Incorreta. 80% é a parte consumida."
+    "text": "II e III.",
+    "rationale": "Incorreta. Esta opção deixa de fora a I, que é verdadeira (1.000 - 800)."
    }
   ],
   "correctLetter": "D",

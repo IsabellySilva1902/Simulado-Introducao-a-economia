@@ -137,7 +137,7 @@
    "d": "B",
    "q": "Questão - Fluxo Real\nO fluxo real da economia é formado por:",
    "a": [
-    "Bens, serviços e fatores de produção trocados entre famílias e empresas.",
+    "Bens, serviços e fatores trocados entre famílias e empresas.",
     "Salários, juros, aluguéis e lucros pagos pelas empresas às famílias.",
     "Os gastos das famílias com a compra de bens e serviços de consumo.",
     "O dinheiro que circula na economia depois de descontada a inflação.",
@@ -259,19 +259,26 @@
    }
   },
   {
-   "s": "Sentidos opostos (isto porque)",
+   "s": "Figura: fluxo real e monetário em sentidos opostos",
    "d": "I",
-   "q": "Questão - Fluxo Real e Fluxo Monetário\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nNo fluxo circular, o fluxo real e o fluxo monetário correm em sentidos opostos.\nISTO PORQUE\nCada entrega de bem ou de fator de produção é paga com dinheiro que vai no sentido contrário.",
-   "ip": [
-    true,
-    true,
-    true
+   "fig": "fluxo",
+   "q": "Questão - Fluxo Real e Fluxo Monetário\nA Figura 1 ilustra o Fluxo Circular da Renda. Aplique corretamente seu entendimento sobre fluxo real e fluxo monetário e assinale a alternativa verdadeira:",
+   "a": [
+    "Para cada fluxo real há um fluxo monetário no sentido oposto, como as setas 1 e 2.",
+    "As setas 1 e 3 são fluxos de dinheiro e as setas 2 e 4 são fluxos de bens e fatores.",
+    "O fluxo real e o monetário andam no mesmo sentido, das empresas para as famílias.",
+    "A seta 4 mostra os fatores de produção que as empresas entregam às famílias.",
+    "O fluxo monetário existe só no mercado de bens, e o real só no mercado de fatores."
    ],
-   "ex": [
-    "produtos vão às famílias e o dinheiro vai às empresas; fatores vão às empresas e a renda vai às famílias",
-    "toda troca tem a coisa num sentido e o pagamento no outro"
+   "j": [
+    "Produto (1) vai às famílias e o pagamento (2) volta às empresas; fatores (3) vão às empresas e a renda (4) volta às famílias.",
+    "Inverteu: 1 e 3 são reais, 2 e 4 são monetários.",
+    "Correm em sentidos opostos.",
+    "A seta 4 é a renda paga às famílias.",
+    "Os dois mercados têm fluxo real e monetário."
    ],
-   "p": "Toda troca: a coisa vai num sentido, o dinheiro vem no outro.",
+   "c": 0,
+   "p": "Toda troca: coisa num sentido, dinheiro no outro.",
    "ficha": {
     "titulo": "Fluxo Circular da Renda — sentidos opostos dos fluxos",
     "topicos": [
@@ -376,25 +383,22 @@
    }
   },
   {
-   "s": "Classificar situações (respectivamente)",
+   "s": "Compra de um sofá: real ou monetário (I a IV)",
    "d": "B",
-   "q": "Questão - Fluxo Real e Fluxo Monetário\nClassifique, respectivamente, como fluxo real (R) ou fluxo monetário (M):\nI) As cadeiras que uma marcenaria vende às famílias.\nII) Os juros que uma empresa paga a uma família que lhe emprestou dinheiro.\nIII) O terreno que uma família aluga para uma empresa.\nIV) O pagamento das famílias pelas cadeiras.",
-   "a": [
-    "R; M; R; M",
-    "M; M; R; R",
-    "R; R; M; M",
-    "R; M; M; M",
-    "M; R; R; M"
+   "q": "Questão - Fluxo Real e Fluxo Monetário\nLeia o texto: \"Uma família compra um sofá numa loja e paga em dinheiro. O vendedor da loja, que atendeu a família, recebe salário no fim do mês.\"\nLeia atentamente as afirmativas abaixo:\nI. O sofá entregue à família faz parte do fluxo real.\nII. O dinheiro pago pela família faz parte do fluxo monetário.\nIII. O salário do vendedor faz parte do fluxo real.\nIV. O trabalho do vendedor faz parte do fluxo real.\nEstão corretas as afirmativas:",
+   "v": [
+    true,
+    true,
+    false,
+    true
    ],
-   "j": [
-    "Cadeiras (produto) e terreno (fator) são reais; juros e pagamento são dinheiro.",
-    "Cadeiras são produto (R); pagamento é dinheiro (M).",
-    "Juros são dinheiro (M); terreno é fator (R).",
-    "O terreno é fator de produção (R).",
-    "Cadeiras são R e juros são M."
+   "ex": [
+    "bem entregue",
+    "pagamento em dinheiro",
+    "salário é dinheiro: monetário",
+    "trabalho é fator"
    ],
-   "c": 0,
-   "p": "Pergunte: é uma coisa (R) ou dinheiro (M)?",
+   "p": "Coisa ou serviço entregue = real. Dinheiro = monetário.",
    "ficha": {
     "titulo": "Fluxo circular da renda — classificação de transações (real vs. monetário)",
     "topicos": [
@@ -555,20 +559,22 @@
    }
   },
   {
-   "s": "PIB nominal e PIB real (I, II, III)",
-   "d": "B",
-   "q": "Questão - Produto Nominal e Real\nAvalie as frases:\nI. O PIB nominal é calculado com os preços do próprio ano (preços correntes).\nII. O PIB real é calculado com os preços de um ano-base (preços constantes) e tira o efeito da inflação.\nIII. Se o PIB nominal cresceu, a produção de bens e serviços certamente cresceu.",
+   "s": "Manchete sobre PIB nominal e inflação (I a IV)",
+   "d": "I",
+   "q": "Questão - Produto Nominal e Real\nSuponha a seguinte manchete: \"PIB a preços correntes sobe 10% no ano; inflação do período também foi de 10%.\"\nLeia atentamente as afirmativas abaixo:\nI. O PIB nominal cresceu 10% no ano.\nII. O PIB real ficou praticamente igual ao do ano anterior.\nIII. A manchete mostra que a produção de bens e serviços cresceu 10%.\nIV. Para saber se a produção cresceu, deve-se olhar o PIB real.\nEstão corretas as afirmativas:",
    "v": [
     true,
     true,
-    false
+    false,
+    true
    ],
    "ex": [
-    "é a definição de nominal",
-    "é a definição de real",
-    "o PIB nominal pode crescer só por aumento de preços"
+    "preços correntes",
+    "o aumento foi todo de preços",
+    "foi só inflação",
+    "o real tira o efeito dos preços"
    ],
-   "p": "Para medir crescimento da produção, use o PIB real.",
+   "p": "Nominal = preço × quantidade. Crescimento da produção = PIB real.",
    "ficha": {
     "titulo": "PIB Nominal vs. PIB Real — qual mede o crescimento da produção",
     "topicos": [
@@ -603,25 +609,22 @@
    }
   },
   {
-   "s": "Crescimento nominal sem crescimento real (cálculo)",
+   "s": "PIB nominal e real com inflação de 20% (I a IV)",
    "d": "I",
-   "q": "Questão - Produto Nominal e Real\nO PIB nominal de um país passou de R$ 1.000 bilhões para R$ 1.200 bilhões em um ano. No mesmo período, os preços subiram 20%. Qual é o PIB real do segundo ano (a preços do primeiro ano) e qual foi o crescimento real, respectivamente?",
-   "a": [
-    "R$ 1.000 bilhões; 0%",
-    "R$ 1.200 bilhões; 20%",
-    "R$ 1.000 bilhões; 20%",
-    "R$ 960 bilhões; -4%",
-    "R$ 1.200 bilhões; 0%"
+   "q": "Questão - Produto Nominal e Real\nLeia o texto: \"O PIB nominal de um país passou de R$ 1.000 bilhões, em 2025, para R$ 1.200 bilhões, em 2026. No mesmo período, os preços subiram 20%.\"\nLeia atentamente as afirmativas abaixo:\nI. O PIB real de 2026, a preços de 2025, é de R$ 1.000 bilhões.\nII. O crescimento real da economia foi de 0%.\nIII. O crescimento nominal foi de 20%.\nIV. A população passou a ter 20% mais bens e serviços à disposição.\nEstão corretas as afirmativas:",
+   "v": [
+    true,
+    true,
+    true,
+    false
    ],
-   "j": [
-    "PIB real = 1.200 ÷ 1,20 = 1.000. Igual ao do ano anterior: crescimento real de 0%. Todo o aumento foi preço.",
-    "1.200 é o PIB nominal; 20% é o crescimento nominal.",
-    "O PIB real está certo, mas ele não cresceu.",
-    "Errou a conta: 1.200 ÷ 1,2 = 1.000.",
-    "1.200 é o nominal."
+   "ex": [
+    "1.200 ÷ 1,2",
+    "real igual ao do ano anterior",
+    "1.000 → 1.200",
+    "a quantidade de bens não mudou"
    ],
-   "c": 0,
-   "p": "PIB real = PIB nominal ÷ (1 + inflação).",
+   "p": "PIB real = nominal ÷ (1 + inflação).",
    "ficha": {
     "titulo": "Deflação do PIB — crescimento nominal sem crescimento real",
     "topicos": [
@@ -656,25 +659,25 @@
    }
   },
   {
-   "s": "PIB real pelo índice de preços (cálculo)",
+   "s": "PIB real pelo índice de preços",
    "d": "I",
-   "q": "Questão - Produto Real\nO PIB nominal de um país em 2026 é de R$ 1.320 bilhões. O índice de preços de 2026 é 110, com base 100 em 2025. Qual é o PIB real de 2026, a preços de 2025?",
+   "q": "Questão - Produto Real\nO instituto de estatística de um país informou: PIB nominal de 2026 = R$ 1.320 bilhões; índice de preços de 2026 = 110 (base: 2025 = 100). Com base nessas informações, é CORRETO afirmar que:",
    "a": [
-    "R$ 1.200 bilhões",
-    "R$ 1.452 bilhões",
-    "R$ 1.320 bilhões",
-    "R$ 1.210 bilhões",
-    "R$ 1.100 bilhões"
+    "O PIB de 2026 a preços de 2025 é R$ 1.200 bi; os preços subiram 10%.",
+    "O PIB de 2026 a preços de 2025 é R$ 1.452 bilhões, porque é preciso aplicar o índice de preços.",
+    "O PIB real é igual ao PIB nominal, porque o índice de preços só mede a inflação do período.",
+    "Os preços subiram 110% entre 2025 e 2026, segundo o índice de preços informado.",
+    "O PIB real é R$ 1.210 bilhões, obtido subtraindo o valor do índice do PIB nominal."
    ],
    "j": [
-    "PIB real = 1.320 × 100 ÷ 110 = 1.200.",
-    "Multiplicou por 1,10 em vez de dividir.",
-    "1.320 é o nominal.",
-    "Subtraiu 110 de 1.320; a conta é divisão pelo índice.",
-    "Não há base para esse valor."
+    "Real = 1.320 × 100 ÷ 110 = 1.200. Índice 110 = preços 10% maiores.",
+    "Multiplicou pelo índice em vez de dividir.",
+    "O índice serve justamente para tirar a inflação do nominal.",
+    "Índice 110 com base 100 significa alta de 10%.",
+    "Não se subtrai o índice; divide-se."
    ],
    "c": 0,
-   "p": "Real = Nominal × 100 ÷ índice de preços.",
+   "p": "Real = Nominal × 100 ÷ índice.",
    "ficha": {
     "titulo": "PIB Real — deflacionamento pelo índice de preços",
     "topicos": [
@@ -719,25 +722,22 @@
    }
   },
   {
-   "s": "Salário real (cálculo)",
+   "s": "Aumento de salário e poder de compra (I a IV)",
    "d": "I",
-   "q": "Questão - Salário Nominal e Real\nO salário mensal de uma trabalhadora passou de R$ 2.000,00 para R$ 2.400,00. No mesmo período, o índice de preços passou de 100 para 120. Qual é o salário real novo (a preços do período inicial) e o que aconteceu com o poder de compra dela, respectivamente?",
-   "a": [
-    "R$ 2.000,00; ficou igual",
-    "R$ 2.400,00; aumentou 20%",
-    "R$ 2.880,00; aumentou 44%",
-    "R$ 2.000,00; aumentou 20%",
-    "R$ 1.666,67; diminuiu"
+   "q": "Questão - Salário Nominal e Real\nUm sindicato comemorou: \"O salário da categoria passou de R$ 2.000,00 para R$ 2.400,00!\" No mesmo período, o índice de preços passou de 100 para 120.\nLeia atentamente as afirmativas abaixo:\nI. O aumento nominal do salário foi de 20%.\nII. O salário real, a preços do período inicial, continua sendo R$ 2.000,00.\nIII. O poder de compra dos trabalhadores aumentou 20%.\nIV. A comemoração confunde valor nominal com valor real.\nEstão corretas as afirmativas:",
+   "v": [
+    true,
+    true,
+    false,
+    true
    ],
-   "j": [
-    "Salário real = 2.400 × 100 ÷ 120 = 2.000. Igual ao inicial: o poder de compra não mudou (o livro faz a mesma conta).",
-    "2.400 é o salário nominal.",
-    "Multiplicou pelo índice em vez de dividir.",
-    "O salário real ficou igual, então o poder de compra não aumentou.",
-    "Dividiu 2.000 por 1,2; o certo é deflacionar o salário novo."
+   "ex": [
+    "2.000 → 2.400",
+    "2.400 × 100 ÷ 120",
+    "os preços subiram na mesma proporção",
+    "o ganho foi só nominal"
    ],
-   "c": 0,
-   "p": "Salário real = salário nominal × 100 ÷ índice de preços.",
+   "p": "Salário real = nominal × 100 ÷ índice.",
    "ficha": {
     "titulo": "Salário Real — poder de compra e índice de preços",
     "topicos": [
@@ -776,50 +776,22 @@
    }
   },
   {
-   "s": "PIB nominal e real em tabela (cálculo)",
+   "s": "PIB nominal e real de uma economia de pão e leite (I a IV)",
    "d": "A",
-   "q": "Questão - Produto Nominal e Real\nUma economia produz só pão e leite. Com base na tabela, calcule, respectivamente, o PIB nominal do Ano 2 e o PIB real do Ano 2 (a preços do Ano 1).",
-   "t": {
-    "headers": [
-     "Ano",
-     "Pão (qtd.)",
-     "Preço do pão (R$)",
-     "Leite (qtd.)",
-     "Preço do leite (R$)"
-    ],
-    "rows": [
-     [
-      "1",
-      "100",
-      "2,00",
-      "50",
-      "4,00"
-     ],
-     [
-      "2",
-      "110",
-      "3,00",
-      "50",
-      "5,00"
-     ]
-    ]
-   },
-   "a": [
-    "580; 420",
-    "420; 580",
-    "580; 400",
-    "400; 420",
-    "580; 580"
+   "q": "Questão - Produto Nominal e Real\nLeia o texto: \"Uma economia produz apenas pão e leite. No Ano 1, produziu 100 pães a R$ 2,00 e 50 litros de leite a R$ 4,00. No Ano 2, produziu 110 pães a R$ 3,00 e 50 litros de leite a R$ 5,00.\"\nLeia atentamente as afirmativas abaixo:\nI. O PIB do Ano 1 foi de R$ 400,00.\nII. O PIB nominal do Ano 2 foi de R$ 580,00.\nIII. O PIB real do Ano 2, a preços do Ano 1, foi de R$ 420,00.\nIV. A quantidade produzida cresceu 45% do Ano 1 para o Ano 2.\nEstão corretas as afirmativas:",
+   "v": [
+    true,
+    true,
+    true,
+    false
    ],
-   "j": [
-    "Nominal Ano 2 = 110 × 3 + 50 × 5 = 330 + 250 = 580. Real Ano 2 = 110 × 2 + 50 × 4 = 220 + 200 = 420.",
-    "Trocou nominal e real.",
-    "400 é o PIB do Ano 1.",
-    "400 é o PIB do Ano 1; 580 é o nominal do Ano 2.",
-    "O real usa os preços do Ano 1."
+   "ex": [
+    "200 + 200",
+    "330 + 250",
+    "220 + 200",
+    "45% é o crescimento nominal; o real foi 5%"
    ],
-   "c": 0,
-   "p": "Nominal: quantidades e preços do mesmo ano. Real: quantidades do ano, preços do ano-base.",
+   "p": "Nominal: preços do próprio ano. Real: preços do ano-base.",
    "ficha": {
     "titulo": "Cálculo do PIB Nominal e Real — passo a passo com tabela de preços e quantidades",
     "topicos": [
@@ -858,50 +830,25 @@
    }
   },
   {
-   "s": "Crescimento nominal e real em tabela (cálculo)",
-   "d": "A",
-   "q": "Questão - Crescimento Nominal e Real\nCom os dados da tabela (economia que produz só pão e leite), qual foi o crescimento NOMINAL e o crescimento REAL do Ano 1 para o Ano 2, respectivamente?",
-   "t": {
-    "headers": [
-     "Ano",
-     "Pão (qtd.)",
-     "Preço do pão (R$)",
-     "Leite (qtd.)",
-     "Preço do leite (R$)"
-    ],
-    "rows": [
-     [
-      "1",
-      "100",
-      "2,00",
-      "50",
-      "4,00"
-     ],
-     [
-      "2",
-      "110",
-      "3,00",
-      "50",
-      "5,00"
-     ]
-    ]
-   },
+   "s": "PIB nominal sobe muito e o real sobe pouco",
+   "d": "I",
+   "q": "Questão - Crescimento Nominal e Real\nNum ano, o PIB nominal de um país cresceu 45%, enquanto o PIB real cresceu apenas 5%. Com base nessas informações, é CORRETO afirmar que:",
    "a": [
-    "45% e 5%",
-    "5% e 45%",
-    "45% e 45%",
-    "10% e 5%",
-    "45% e 10%"
+    "Quase todo o aumento nominal veio dos preços; a produção cresceu pouco.",
+    "A produção cresceu 45% no ano e os preços subiram apenas 5% no mesmo período.",
+    "Como o PIB nominal cresceu muito, a inflação do país nesse ano foi igual a zero.",
+    "O PIB real ficou maior que o PIB nominal no segundo ano, por causa da inflação.",
+    "O crescimento real e o crescimento nominal medem a mesma coisa de formas diferentes."
    ],
    "j": [
-    "PIB Ano 1 = 400. Nominal Ano 2 = 580 → +45%. Real Ano 2 = 420 → +5%. Quase todo o aumento foi preço.",
-    "Trocou os dois.",
-    "O real tira o efeito dos preços: cresceu só 5%.",
-    "10% foi o aumento da quantidade de pão, não do PIB.",
-    "10% é só o pão; o leite não mudou."
+    "Nominal mistura preço e quantidade; o real (5%) mostra a produção. O resto do aumento foi preço.",
+    "Inverteu: a produção cresceu 5%.",
+    "A diferença entre 45% e 5% indica alta de preços.",
+    "Com preços em alta, o nominal fica acima do real.",
+    "Um mede valor em dinheiro corrente; o outro, a produção."
    ],
    "c": 0,
-   "p": "Compare cada PIB do Ano 2 com o PIB do Ano 1 (400).",
+   "p": "Diferença entre crescimento nominal e real = efeito dos preços.",
    "ficha": {
     "titulo": "PIB nominal vs. PIB real — cálculo de crescimento em tabela",
     "topicos": [
@@ -946,19 +893,22 @@
    }
   },
   {
-   "s": "PIB nominal sobe sem produção (isto porque)",
+   "s": "Produto nominal (I a IV)",
    "d": "I",
-   "q": "Questão - Produto Nominal\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nO PIB nominal de um país pode aumentar mesmo sem aumento da quantidade produzida.\nISTO PORQUE\nO PIB nominal é calculado a preços correntes e sobe quando os preços sobem.",
-   "ip": [
+   "q": "Questão - Produto Nominal e Real\nLeia atentamente as afirmativas abaixo:\nI. O PIB nominal pode aumentar mesmo sem aumento da quantidade produzida.\nII. Isso acontece quando os preços sobem, porque o PIB nominal usa os preços correntes.\nIII. O PIB nominal é medido com os preços fixos de um ano-base.\nIV. Para comparar a produção de dois anos diferentes, usa-se o PIB real.\nEstão corretas as afirmativas:",
+   "v": [
     true,
     true,
+    false,
     true
    ],
    "ex": [
     "basta os preços subirem",
-    "nominal = preços correntes"
+    "preços correntes",
+    "isso é o PIB real",
+    "o real tira o efeito dos preços"
    ],
-   "p": "Nominal mistura preço e quantidade.",
+   "p": "Nominal: preços correntes. Real: preços constantes.",
    "ficha": {
     "titulo": "PIB nominal vs. PIB real — aumento sem produção",
     "topicos": [
@@ -1007,19 +957,25 @@
    }
   },
   {
-   "s": "Fluxo monetário e quantidades (isto porque)",
+   "s": "Como se medem os fluxos real e monetário",
    "d": "I",
-   "q": "Questão - Fluxo Real e Fluxo Monetário\nAnalise as duas assertivas abaixo e, em seguida, escolha a opção CORRETA:\nO fluxo monetário mostra as quantidades físicas de bens produzidos na economia.\nISTO PORQUE\nO fluxo monetário é medido em toneladas, unidades e horas de trabalho.",
-   "ip": [
-    false,
-    false,
-    false
+   "q": "Questão - Fluxo Real e Fluxo Monetário\nSobre como se medem os fluxos do fluxo circular da renda, é CORRETO afirmar que:",
+   "a": [
+    "O real reúne bens, serviços e fatores; o monetário é em dinheiro.",
+    "O fluxo monetário mostra as toneladas e as unidades de produtos fabricados no país.",
+    "O fluxo real recebe esse nome porque é medido em reais, a moeda do país.",
+    "Os dois fluxos usam a mesma unidade de medida e correm no mesmo sentido.",
+    "O fluxo monetário só aparece na economia quando o governo entra no modelo."
    ],
-   "ex": [
-    "quem mostra as quantidades é o fluxo real",
-    "o fluxo monetário é medido em dinheiro (R$)"
+   "j": [
+    "Real = coisas (produtos e fatores); monetário = pagamentos em dinheiro.",
+    "Quantidades físicas são o fluxo real.",
+    "\"Real\" quer dizer bens e fatores, não a moeda real.",
+    "Têm naturezas diferentes e sentidos opostos.",
+    "O fluxo monetário existe já no modelo simples (renda e despesa)."
    ],
-   "p": "Monetário = em R$. Real = bens e fatores.",
+   "c": 0,
+   "p": "Real = bens e fatores. Monetário = dinheiro.",
    "ficha": {
     "titulo": "Fluxo Monetário vs. Real — unidade de medida (R$ vs. quantidades físicas)",
     "topicos": [
